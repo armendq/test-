@@ -69,9 +69,11 @@ Pivot rules, applied from the day after the read:
 7. Talewend on 2026-12-13: under 100 long-form watch hours and under 30 subscribers means The Night Bus pauses after a closing episode, and its capacity moves to CutSignal.
 8. 2027-01-10: under 450 subscribers or under 1,600 hours means the ad tier before 2027-02-01 is out of reach. Keep two long-forms a week at full quality toward the new bar (1,000 subscribers plus 8,000 hours), cut the rest, notify the owner.
 9. 90% of the full tier (900 subscribers and 3,600 hours): notify the owner to turn on 2-Step Verification and link AdSense, so the application goes in the day both thresholds are met.
+10. Real media (PLAYBOOK point 12): after at least 4 Where It Goes Shorts with real photos or footage and 4 without in the same period, compare median stayed-to-watch and median views at 48 hours. Keep real media if it wins or ties on stayed-to-watch, otherwise stop it and log why.
 
 Strategy log (decision and the rule behind it; numbers stay in the private project):
 - 2026-11-28: Strategy v2 adopted after the owner's 10:58 message and the three-AI review.
+- 2026-11-29: owner, 11:31: "Please one suggestion, combine the animation with real images and videos of poasible so it will attract users more. if you can and if they turn out to be great? and usually i dont like the ending, its vague, it does not raise curiosity, and its repetative, so try to.make.better ending, especially on cutsignal". New ending rules (PLAYBOOK point 11) apply from the 2026-11-29 film. Real photos and footage for Where It Goes (PLAYBOOK point 12, pivot rule 10) wait for the owner to allow four media hosts in the cloud environment.
 
 ## 60-day sprint (owner, 2026-11-28 09:56): one YouTube Partner Program threshold by 2027-01-27
 
