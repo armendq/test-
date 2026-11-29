@@ -105,3 +105,38 @@ def qmarks(c, pts, t, t0, col=WHITE, size=120):
         k = eback(seg(t, t0 + i * 0.25, t0 + 0.3 + i * 0.25))
         if k > 0.01:
             c.save(); c.translate(x, y); c.rotate(r); c.scale(k, k); txt(c, "?", 0, size * 0.36, size, col); c.restore()
+
+
+# ---- real photos (PLAYBOOK "Voice and audience" point 12) ----
+import os as _os
+_PSURF = {}
+
+
+def psurf(name):
+    """photos/<name>.jpg or .png in the film folder as a cairo surface (decoded with Pillow, data only)."""
+    if name not in _PSURF:
+        from PIL import Image
+        d = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'photos')
+        fn = next(_os.path.join(d, name + e) for e in ('.png', '.jpg', '.jpeg') if _os.path.exists(_os.path.join(d, name + e)))
+        im = Image.open(fn).convert('RGBA'); w, h = im.size
+        buf = bytearray(im.tobytes('raw', 'BGRA'))
+        _PSURF[name] = (cairo.ImageSurface.create_for_data(buf, cairo.FORMAT_ARGB32, w, h, w * 4), buf)
+    return _PSURF[name][0]
+
+
+def photo(c, name, x, y, w, h, z=1.0, r=40, fx=0.5, fy=0.5, outline=True, a=1.0):
+    """Real photo, cover-fitted into the rounded box (x, y, w, h) and zoomed by z around the focal point (fx, fy).
+    Card: r=40 with the ink outline. Full screen: photo(c, name, 0, 0, W, H, z, r=0, outline=False)."""
+    sf = psurf(name); sw, sh = sf.get_width(), sf.get_height()
+    kk = max(w / sw, h / sh) * z
+    c.save(); rrect(c, x, y, w, h, r); c.clip()
+    c.translate(x + w * fx - sw * kk * fx, y + h * fy - sh * kk * fy); c.scale(kk, kk)
+    c.set_source_surface(sf, 0, 0); c.get_source().set_filter(cairo.FILTER_BEST); c.paint_with_alpha(a)
+    c.restore()
+    if outline:
+        rrect(c, x, y, w, h, r); rgb(c, INK); c.set_line_width(9); c.stroke()
+
+
+def real_tag(c, x, y, k, text="REAL PHOTO"):
+    """Gold tag for every real shot. k is the pop-in amount, for example eback(seg(t, 0.4, 0.7))."""
+    sign(c, x, y, text, GOLD, INK, size=46, rot=-0.05, padx=26, k=k, lw=7)

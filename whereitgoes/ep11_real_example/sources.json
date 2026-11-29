@@ -1,0 +1,33 @@
+[
+ {
+  "file": "rack.jpg",
+  "use": "card at 8.3 s",
+  "title": "File:Meiji Shrine - Flickr - GregTheBusker (1).jpg",
+  "author": "Greg Schechter",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Meiji_Shrine_-_Flickr_-_GregTheBusker_(1).jpg",
+  "crop": "(560, 8, 1654, 1272) of the 1920 px download, resized to 1000x1156"
+ },
+ {
+  "file": "wall.jpg and wall_bg.jpg",
+  "use": "card at 17.9 s over its own blurred copy",
+  "title": "File:Meiji Jingu 03.jpg",
+  "author": "Douglas Perkins",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Meiji_Jingu_03.jpg",
+  "crop": "(560, 0, 3760, 2880) of the 3840 px download, resized to 1200x1080; backdrop (1100, 0, 2720, 2880) at 540x960, Gaussian blur 14, brightness 0.55"
+ },
+ {
+  "file": "horse.jpg",
+  "use": "full screen at 20.9 s (kicker)",
+  "title": "File:Sacred horse @ Toshogu Shrine @ Nikko (13992283195).jpg",
+  "author": "Guilhem Vellut",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sacred_horse_@_Toshogu_Shrine_@_Nikko_(13992283195).jpg",
+  "crop": "(470, 0, 1280, 1440) of the 1920 px download, resized to 1188x2112 with a light unsharp mask"
+ },
+ {
+  "fact": "The word ema means picture of a horse; devotees once donated horses to shrines",
+  "source": "Japan Tourism Agency multilingual database, Meiji Jingu sign text (FY2018), https://www.mlit.go.jp/tagengo-db/en/H30-00534.html"
+ }
+]
