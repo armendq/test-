@@ -74,6 +74,10 @@ Pivot rules, applied from the day after the read:
 Strategy log (decision and the rule behind it; numbers stay in the private project):
 - 2026-11-28: Strategy v2 adopted after the owner's 10:58 message and the three-AI review.
 - 2026-11-29: owner, 11:31: "Please one suggestion, combine the animation with real images and videos of poasible so it will attract users more. if you can and if they turn out to be great? and usually i dont like the ending, its vague, it does not raise curiosity, and its repetative, so try to.make.better ending, especially on cutsignal". New ending rules (PLAYBOOK point 11) apply from the 2026-11-29 film. Real photos and footage for Where It Goes (PLAYBOOK point 12, pivot rule 10) wait for the owner to allow four media hosts in the cloud environment.
+- 2026-11-29 12:38 run: real media blocked (upload.wikimedia.org, commons.wikimedia.org, images-api.nasa.gov and images-assets.nasa.gov all returned 000). Episode 13 is animation only. Pivot rule 10 cannot start until the hosts open.
+- 2026-11-29 12:38 run: Shorts now serve as trailers for the long-forms. Long-form 1 (2026-12-02 01:00) is locked to the Rockefeller Center Christmas tree (see "Long-form topics locked" below). Episode 13 is its first trailer. Rule: Strategy v2, "each Short works as a trailer".
+- 2026-11-29 12:38 run, observation, no change yet: in Studio, The Night Bus YouTube Shorts 6, 7 and 9 to 12 show almost no views, while 1 to 5 and 8 reached the usual first test audience. Episodes 6 and 7 stalled before the made-for-kids switch, so the label alone does not explain it. Cause unknown. Pivot rule 7 on 2026-12-13 weighs it together with the compilation. Figures sit in the private Posting project.
+- 2026-11-29 12:38 run: winner check (pivot rule 6) found no winner on either channel.
 
 ## 60-day sprint (owner, 2026-11-28 09:56): one YouTube Partner Program threshold by 2027-01-27
 
@@ -106,7 +110,7 @@ Earlier extension by the owner on 2026-11-27 16:47 ("make the call"): one film p
 
 | Date | Where It Goes Short 19:00 | The Night Bus 23:00 | Long-form | Built by |
 |---|---|---|---|---|
-| 2026-11-29 Sun | open, loop ending | none | none | run at 12:38 |
+| 2026-11-29 Sun | ep 13, scheduled (Instagram and YouTube), loop ending | none | none | run at 12:38 |
 | 2026-11-30 Mon | open, standard ending | open | Talewend compilation built for 2026-12-01 01:00 | 12:38 Shorts, 16:38 compilation |
 | 2026-12-01 Tue | open, loop ending | none | compilation out at 01:00. CutSignal long-form 1 built for 2026-12-02 01:00 | 12:38 Short, 16:38 long-form |
 | 2026-12-02 Wed | open, standard ending | open | CutSignal long-form 1 out at 01:00 | 12:38, then the decision check |
@@ -143,6 +147,11 @@ Audience note: CutSignal HQ has no country of residence set. YouTube does not us
 | 10 | The message in a bottle | scheduled 2026-11-28 15:00 | media/where_it_goes_ep10_message_in_a_bottle_vo.mp4 (narrated, replaced in the same post at 17:09 on 11-27) | Sources: Guinness World Records, Oldest message in a bottle (released 30 Nov 1906, found on Amrum 17 Apr 2015, 108 years 138 days, shilling paid); National Geographic and Smithsonian Magazine (1,020 weighted bottles 1904 to 1906, about 55% returned per the MBA). 24.0 s. Frame 0: frightened bottle above the North Sea, caption THIS BOTTLE WAS AT SEA FOR 108 YEARS. |
 | 11 | The wish plaque (ema) you hang at Meiji Jingu, Tokyo | scheduled 2026-11-28 19:00 | media/where_it_goes_ep11_wish_plaque_vo.mp4 (narrated, replaced in the same post at 17:09 on 11-27) | Sources: Meiji Jingu, Ema & Goshuin (500 yen, 1,000 yen at New Year, hung around the camphor tree in front of the main shrine); Japan Tourism Agency multilingual database, Meiji Jingu sign text 2018 (offered by priests at the morning rite, later burned in a ritual fire); National Geographic, Dec 2021 (most ema burned in rites called ema kuyo). 24.0 s. Frame 0: frightened plaque on the rack with a fire glow, caption YOUR WISH PLAQUE ENDS UP IN A FIRE. |
 | 12 | The plastic bottle you recycle (US) | scheduled 2026-11-28 23:00 | media/where_it_goes_ep12_plastic_bottle_vo.mp4 (narrated, replaced in the same post at 17:09 on 11-27) | Sources: NAPCOR 2025 PET Recycling Report via Plastics Today and Resource Recycling (69% of PET recycled in the US and Canada went into new bottles in 2025; US PET bottle recycling rate 29.0% by weight, 1,821 of 6,286 million pounds); North Carolina DEQ, Recycling Loop (truck, sorting, bale, wash, flake). 24.0 s. Frame 0: frightened bottle above an open recycling cart, caption MOST RECYCLED PET BECOMES NEW BOTTLES. |
+| 13 | The Rockefeller Center Christmas tree becomes Habitat for Humanity lumber | scheduled 2026-11-29 19:00 | media/where_it_goes_ep13_rockefeller_tree.mp4 | Ending type: loop (odd date; the last line "part of a family's new home starts as" runs into the first line "seventy-six feet of spruce, rolling into Manhattan on a truck"). Real media: none (blocked). Trailer for long-form 1. Sources in `whereitgoes/ep13/sources.md`: NBC New York (Oct 26, 2026; Mar 2025, updated May 2026), Habitat for Humanity, 6sqft, WCBS via KPTV. 26.0 s, seven scenes, night truck opening with the spruce lying on a flatbed. Frame 0 caption: WHERE DOES THIS TREE GO IN JANUARY? |
+
+## Long-form topics locked
+
+1. 2026-12-02 01:00 (built by the 2026-12-01 16:38 run): the Rockefeller Center Christmas tree, from a spruce on a property upstate to beams in a Habitat for Humanity home. 8 to 12 minutes, 4 to 6 chapters (how the tree is found and cut, the 200-mile ride, the plaza and the lighting on Dec. 2, the history since the 1930s, the teardown and the New Jersey mill, the Habitat homes since 2007). Research started 2026-11-29: sources in `whereitgoes/ep13/sources.md`. Before building, check YouTube search suggestions in the server browser for the title phrase, and verify the history chapter against Rockefeller Center and Habitat pages. Trailer Shorts: episode 13 (2026-11-29). After it goes live, point episode 13's related video to it.
 
 Next topics, in order. Each one is the aftermath of something the viewer did.
 
@@ -207,6 +216,13 @@ Night Bus arc, fixed so the episodes join up:
 - Episode 10 (run at 20:38 on 11-26): opens on the string at the windscreen. Passenger: the kite with a broken string. Otto's collection then holds, after the ghost's peg: the episode 6 souvenir, the raindrop jar, the coat button and the snowflake.
 
 Episode 6 is done (scheduled 2026-11-26 23:00). Its brief, kept for reference: it opens on the tiny music and the small light under seat 7 while Otto bends down with wide eyes. Default passenger: twin mice with tiny fiddles on their way to a concert (mice is the first vote option). Otto's collection by the seat now holds the snail's ticket, the cub's drawing, the owl's feather, the hedgehog's luggage tag and the ghost's clothes peg. The peg is pinned below the feather and the tag, left of his head in the cabin view (`collection` and `cabin` in `nightbus/ep05/scenes.py`). Seat 7 is the seat with the number plate in the rear view (`bench7`). Later passengers: crickets, a moth that follows the bus light, a tortoise on its first bus ride, a small cloud that fell, a scarecrow going home, a snowman who must be home before sunrise, a kite with a broken string.
+
+## Build notes from episode 13 (run at 12:38 on 2026-11-29)
+
+- Work folder from `python3 engine/prepare.py whereitgoes 12 <folder>` plus `narrate.py`; the ep 12 scenes and audio were moved aside and new ones written. `whereitgoes/ep13/scenes.py` starts with `from kit import *` and adds `spruce` (hero Norway spruce with `lights`, `star`, `rot`; the face stays upright when the tree lies down), `rig` (flatbed truck), `skyline`, `tower`, `bez` and `mini_truck` (map route), `sawblade`, `log_side`, `plank`, `mark` (generic tree stamp, no logo), `beam`. `audio.py` is new music (celesta arpeggio, D Bm G A, 104 bpm, sleigh-bell shakes), not the ep 12 bed.
+- Voice: narr.json written first and measured at af_heart 1.1, then the scene times set to the voice. All seven lines fit at speed 1.10 with pauses of 0.3 s or more.
+- Loop ending: the film ends 0.4 s after the last word, and the music fades only to 60%, so the restart reads as one sentence.
+- Wall time: about 15 minutes of research (three web-fetch agents), 20 minutes of build and checks.
 
 ## Build notes from episode 6 (chat session, 2026-11-26 21:00 to 21:16)
 
