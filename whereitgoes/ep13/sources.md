@@ -1,6 +1,6 @@
 # Where It Goes, episode 13: the Rockefeller Center Christmas tree
 
-Ending type: loop (odd date). Real media: blocked (all four media hosts returned 000 on 2026-11-29).
+Ending type: loop (odd date). Real media: none. The 12:39 test returned 000 on all four hosts. The 13:03 retest reached them, but Wikimedia Commons had no photo of the tree under public domain, CC0 or CC BY.
 
 Every claim in the film and caption, with its source (read 2026-11-29):
 
