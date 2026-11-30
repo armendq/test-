@@ -1,0 +1,62 @@
+[
+ {
+  "i": 1,
+  "text": "Someone left a lantern at the bus stop.",
+  "t0": 0.12,
+  "t1": 2.079
+ },
+ {
+  "i": 2,
+  "text": "A tiny voice calls from the grass.",
+  "t0": 2.529,
+  "t1": 4.406
+ },
+ {
+  "i": 3,
+  "text": "It is a gnome! The lantern is his.",
+  "t0": 4.666,
+  "t1": 6.851
+ },
+ {
+  "i": 4,
+  "text": "Otto gives him a ride home.",
+  "t0": 7.201,
+  "t1": 8.744
+ },
+ {
+  "i": 5,
+  "text": "He pays with a tiny silver bell.",
+  "t0": 9.004,
+  "t1": 10.817
+ },
+ {
+  "i": 6,
+  "text": "Next stop: the mushroom by the old oak.",
+  "t0": 11.217,
+  "t1": 13.865
+ },
+ {
+  "i": 7,
+  "text": "Home, safe and glowing.",
+  "t0": 14.215,
+  "t1": 15.785
+ },
+ {
+  "i": 8,
+  "text": "Every passenger gets home.",
+  "t0": 16.185,
+  "t1": 17.649
+ },
+ {
+  "i": 9,
+  "text": "But then, something chirps on the back seat.",
+  "t0": 18.199,
+  "t1": 20.474
+ },
+ {
+  "i": 10,
+  "text": "The chirping goes on and on.",
+  "t0": 20.874,
+  "t1": 22.303
+ }
+]
