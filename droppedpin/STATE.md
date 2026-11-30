@@ -9,10 +9,10 @@ Owner, 2026-11-30 09:52: "create a full strategy as similar to the youtube chann
 Positioning: true stories from odd places, told as 60-second 3D cartoons, ending on a postcard. Every fact real and sourced. Own cast (the traveler in the yellow raincoat, Toon in core.js), own ending (postcard() in `ep01_point_nemo/film.js`).
 
 Script rules
-1. 58 to 65 seconds, 180 to 205 words, about 3.0 to 3.3 words a second (Kokoro af_bella at 1.15 to 1.2, pauses 0.15 to 0.3 s).
+1. 58 to 65 seconds, 180 to 205 words, about 3.0 to 3.3 words a second. Voice: `python3 ../../engine/voice3d.py oddpostcards` (ElevenLabs narrator and dialogue voice from engine/voices.json, automatic Kokoro fallback for the whole film, pauses 0.15 to 0.3 s in voice.json).
 2. Sentence one, 14 words or fewer, spoken on frame 0: a person doing something that looks wrong, or an impossible rule with a "but". The person and the odd act are visible in the first frame, with the opening caption. The globe and pin drop is a one-second cut after sentence one, or left out.
 3. Sentence two sets the stakes: who wins, who loses, what it costs.
-4. Seconds 10 to 45: an opponent (official, rival, crowd) and two turns. One or two lines of dialogue in a second voice (am_michael or bm_george).
+4. Seconds 10 to 45: an opponent (official, rival, crowd) and two turns. One or two lines of dialogue in the second voice (`{"text": "...", "who": "dialogue"}` in script.json).
 5. A time jump, then the reversal.
 6. The real mechanism or rule comes in the last 10 to 15 seconds.
 7. Last line: a short, concrete claim a viewer wants to answer. No question, no "comment", no "follow". The postcard card appears over the last words and holds 1.5 s at most.
@@ -54,3 +54,7 @@ Tests, one variable at a time: week 1 (12-01 to 12-07) story format against epis
 - Fresh session: `sh engine/setup3d.sh` from the repo root first.
 - Start from the last episode folder: copy core.js, render.py, voice.py, align.py, caps.py, audio.py, film.html and the parts of sets.js you need, then write script.json, the shots in film.js and sources.md. Install three with `npm i three@0.170.0`.
 - Steps and checks: `whereitgoes/ep14_3d/README.md` and STATE.md "3D engine". Full render of a 60-second film takes about 12 minutes. Render in two parts if a run risks a timeout.
+
+## Visual signature (locked 2026-11-30, see STATE.md Strategy v3)
+
+Cast: the tall traveler in the yellow raincoat. Palette: ocean teal, sand and warm paper. Captions: one or two words, white with yellow key words, at 0.60 of the height. Camera: dives from the globe into a miniature place, map-like overheads. Signature: pin drop and postcard end card. Never use the Where It Goes object heroes, the orange workers, the yellow tape captions or the Night Bus cast.

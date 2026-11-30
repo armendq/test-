@@ -33,9 +33,55 @@ The owner asked for three posts a day on both channels through 2026-11-28. On 20
 | 2026-11-28 | 19:00 | ep 11, scheduled (Instagram and YouTube) | ep 11, scheduled (Instagram, TikTok and YouTube) | chat session, 09:47 on 11-27 |
 | 2026-11-28 | 23:00 | ep 12, scheduled (Instagram and YouTube) | ep 12, scheduled (Instagram, TikTok and YouTube) | chat session, 09:55 on 11-27 |
 
+## Strategy v3 (2026-11-30 12:30): story Shorts on every channel, agreed by Claude, ChatGPT and Grok
+
+Read this section first. It replaces the Shorts rules of Strategy v2 and of the run prompt where they differ (24-second explainers, the trailer rule, the loop test, the ending rotation). The long-form rules, the target curve, the scorecard and the pivot rules of Strategy v2 stay.
+
+Owner, 2026-11-30 09:52: "we need to find what that person did to reach that ... WE NEED TO REACH THAT AS WELL." Owner to Grok, same day: "i need the other two channels to move fast as well, so if we are missing anything in the two niches, then we shuld change the course". Owner, 11:55: "you all need to talk together agree on the next steps ... fix the current problems, use eleven labs best voice and move further with strategies".
+
+Evidence, public pages read 2026-11-30 (details in the private Posting project):
+- The benchmark channel reached a median near 10 million views on 33 story Shorts after one format change. Its winners run 60 to 65 seconds with about 200 words: a person doing something that looks wrong in line one, an opponent, a time jump, a reversal, the mechanism last, a last line people argue with. Its flops are 30-second direct explainers.
+- Two small channels with their own characters and worlds broke out on their third upload (18 million and 9.6 million views). Seventeen look-alike copy channels sit near 1,000 views.
+- No sign of paid promotion anywhere in this picture.
+- Our 24-second explainers sit near 1,200 views after 14 films. They are the control group.
+
+Agreed plan:
+1. Where It Goes Shorts (CutSignal), from the 2026-12-01 19:00 slot: every new Short is a story of 55 to 65 seconds and 180 to 205 words in the story rules below. Same niche: where things go, hidden processes behind everyday things. Each Short stands alone. Link a related long-form in Studio when one fits, but never write a Short as an advert for it.
+2. Odd Postcards runs the same story rules under its own state file (`droppedpin/STATE.md`) and its own scheduled task. This run never touches it.
+3. The Night Bus stays as it is (Monday, Wednesday, Friday, made for kids) until the 2026-12-03 check (pivot rule 7b). If the check is soft, notify Armend with the numbers and these options: A, Talewend becomes the third story channel with its own world (Grok's and ChatGPT's reading: cozy episodic kids stories travel slowly in the Shorts feed); B, The Night Bus stays as a low-cost kids series at three films a week. Option A changes the audience of the channel, so only Armend decides. Never change the made-for-kids setting yourself.
+4. Voice: ElevenLabs through `engine/voice3d.py` and `engine/voices.json`. One narrator per channel, never shared between channels, plus a second voice for dialogue lines. Without a key or with short credits the whole film falls back to the free Kokoro voice and prints "TTS FALLBACK": report that line. Never buy credits and never switch on pay-as-you-go.
+5. One visual signature per channel (table below), locked before 2026-12-08. Reason: look-alike channels get treated as copies, and three channels of one owner in one look are look-alikes of each other.
+6. Frozen until the data says otherwise: new channels, own-language versions, Reddit or any outside seeding, paid promotion, a behind-the-scenes film. Long-form 1 (2026-12-02) and long-form 2 (2026-12-05) stay. Read their 7-day numbers before adding long-form volume. No Monday long-form slot yet.
+7. Internal benchmarks for a 60-second Short, as experiments and not as YouTube rules: 70 percent stayed to watch, 80 percent average percentage viewed. Compare at matched platform and age only.
+8. Order near the usage limit: the long-form due, the CutSignal Short, Studio upkeep, The Night Bus.
+
+Story rules for Where It Goes (Odd Postcards has its own copy):
+1. 55 to 65 seconds, 180 to 205 words, about 3.0 to 3.3 words a second.
+2. Sentence one, 14 words or fewer, spoken on frame 0: a person doing something that looks wrong with an everyday thing, or an impossible rule with a "but". The person, the thing and the odd act are visible in the first frame, with the opening caption.
+3. Sentence two sets the stakes: who wins, who loses, what it costs.
+4. Seconds 10 to 45: an opponent (boss, official, rival, crowd) and two turns. One or two lines of dialogue in the second voice (`{"text": "...", "who": "dialogue"}` in script.json).
+5. A time jump, then the reversal.
+6. The mechanism comes in the last 10 to 15 seconds: where the thing really goes and why. The answer shows as a picture, not only as words. A real photo under PLAYBOOK point 12 fits here as the proof shot, with its credit.
+7. Last line: a short, concrete claim a viewer wants to answer. No question, no "comment", no "follow", no recap.
+8. Truth rule: the process, the place and every number come from a primary source in sources.md, with date and unit. A story may use an unnamed character or "imagine you ..." to carry real facts. Then the caption says "Dramatized" and lists the facts and sources. No invented events presented as history. No identifiable real people.
+9. Titles: 4 to 8 words, a concrete noun plus a contradiction, no numbers, no "The Science Behind", no two films in a row with the same title shape.
+10. Mute test: with the sound off and the channel name hidden, a viewer still knows whose film it is.
+11. Never retell a story, shot or line from another channel. Every film unique.
+12. Log in the episode row: opening shape (person does something wrong, or impossible rule), word count, length, voice engine.
+
+Visual signature per channel (3D engine). Never import another channel's cast, palette, caption style or end card.
+
+| | Where It Goes (CutSignal) | Odd Postcards | The Night Bus (Talewend) |
+|---|---|---|---|
+| Cast | the thing itself is the hero, with a face (suitcase, tree, coin). People are small, round workers in orange | the tall traveler in the yellow raincoat | Otto the badger in the blue coat, one passenger |
+| Palette | bright daylight, white and grey sets, one red accent | ocean teal, sand and warm paper | night blues with amber windows |
+| Captions | one or two words, black on a yellow tape strip, at 0.66 of the height | one or two words, white with yellow key words, at 0.60 of the height | full sentence, serif, dark band at the top |
+| Camera | follows the thing along its route: side tracking, conveyor and top-down route shots | dives from the globe into a miniature place, map-like overheads | slow and level, eye height of a child |
+| Signature | a dotted route line behind the hero, end stamp "WHERE IT GOES" | pin drop, postcard end card | the yellow bus, the souvenir board |
+
 ## Strategy v2 (2026-11-28 11:40): profit first, long-form engine, weekly gates
 
-Read this section first. It replaces the slots, the test arm and the long-form rules in the sprint section below.
+Read Strategy v3 above first: it replaces the Shorts rules of this section from 2026-12-01. This section replaces the slots, the test arm and the long-form rules in the sprint section below.
 
 Owner, 2026-11-28 10:58: "the think is you need to evaluate the strategy, if ot does not work, change fo what is needed. in 60 days the channel needs to become profitable, use all knowlede to achieve that. it is your ultimate goal."
 
@@ -74,6 +120,7 @@ Pivot rules, applied from the day after the read:
 
 Strategy log (decision and the rule behind it; numbers stay in the private project):
 - 2026-11-28: Strategy v2 adopted after the owner's 10:58 message and the three-AI review.
+- 2026-11-30 12:30: Strategy v3. Claude read the benchmark and two small breakout channels, then agreed the plan with ChatGPT (project Posting, chat "Review Next Steps") and Grok (project Posting, chat "YouTube Channel Growth"). Changes: story Shorts of 55 to 65 seconds on CutSignal from 2026-12-01, ElevenLabs voices with one narrator per channel, one visual signature per channel, a freeze on outside distribution, new channels and paid promotion. Rule: owner instruction of 11:55, evidence in the private project. Measured against the 14 explainers at matched age.
 - 2026-11-30 02:05: owner asked for great Talewend videos, 3D in both series if possible, and TikTok for CutSignal. The chat session built Where It Goes 14 and The Night Bus 13 in 3D and scheduled both for today. Both series default to 3D from 2026-12-01 (section "3D engine"). Rule: owner instruction, measured in the weekly read as 3D versus 2D.
 - 2026-11-29: owner, 11:31: "Please one suggestion, combine the animation with real images and videos of poasible so it will attract users more. if you can and if they turn out to be great? and usually i dont like the ending, its vague, it does not raise curiosity, and its repetative, so try to.make.better ending, especially on cutsignal". New ending rules (PLAYBOOK point 11) apply from the 2026-11-29 film. Real photos and footage for Where It Goes (PLAYBOOK point 12, pivot rule 10) wait for the owner to allow four media hosts in the cloud environment.
 - 2026-11-29 13:40: the owner saw the real-photo example (whereitgoes/ep11_real_example, three real photos, kicker ending) and answered "thats gret". Real photos become the default for Where It Goes whenever an accepted-license photo passes the gate (PLAYBOOK point 12, updated). Pivot rule 7b added for The Night Bus.
@@ -120,12 +167,12 @@ Earlier extension by the owner on 2026-11-27 16:47 ("make the call"): one film p
 |---|---|---|---|---|
 | 2026-11-29 Sun | ep 13, scheduled (Instagram and YouTube), loop ending | none | none | run at 12:38 |
 | 2026-11-30 Mon | ep 14 in 3D, SCHEDULED by the chat session at 02:57 (Instagram, TikTok, YouTube), real reveal (the owl) | ep 13 in 3D, SCHEDULED by the chat session at 02:52 (Instagram, TikTok, YouTube) | Talewend compilation built for 2026-12-01 01:00 | 12:38 upkeep only (both Short slots filled), 16:38 compilation |
-| 2026-12-01 Tue | open, loop ending (trailer: the star the tree does not carry) | none | compilation out at 01:00. CutSignal long-form 1 is ALREADY BUILT AND SCHEDULED for 2026-12-02 01:00 (run of 2026-11-29 16:38): do not build or schedule it again. The 16:38 run reopens that post (media, title, thumbnail, time), then starts long-form 2 | 12:38 Short, 16:38 check and long-form 2 |
-| 2026-12-02 Wed | open, standard ending, not a twist (trailer for the live long-form, with the line "The full story is in the video linked below.") | open | CutSignal long-form 1 out at 01:00 | 12:38, then the decision check |
-| 2026-12-03 Thu | open, loop ending | none | none | 12:38 |
-| 2026-12-04 Fri | open, standard ending | open | CutSignal long-form 2 built for 2026-12-05 01:00 | 12:38 Shorts, 16:38 long-form |
-| 2026-12-05 Sat | open, loop ending | none | CutSignal long-form 2 out at 01:00 | 12:38 |
-| 2026-12-06 Sun | open, standard ending | none | none | 12:38 with the first weekly read, pivot rules and AI consult |
+| 2026-12-01 Tue | open, first story Short (Strategy v3, 55 to 65 s). The star topic is free to use if it passes the story rules | none | compilation out at 01:00. CutSignal long-form 1 is ALREADY BUILT AND SCHEDULED for 2026-12-02 01:00 (run of 2026-11-29 16:38): do not build or schedule it again. The 16:38 run reopens that post (media, title, thumbnail, time), then starts long-form 2 | 12:38 Short, 16:38 check and long-form 2 |
+| 2026-12-02 Wed | open, story Short (Strategy v3). Link long-form 1 as related video in Studio, no advert line in the film | open | CutSignal long-form 1 out at 01:00 | 12:38, then the decision check |
+| 2026-12-03 Thu | open, story Short (Strategy v3) | none | none | 12:38 |
+| 2026-12-04 Fri | open, story Short (Strategy v3) | open | CutSignal long-form 2 built for 2026-12-05 01:00 | 12:38 Shorts, 16:38 long-form |
+| 2026-12-05 Sat | open, story Short (Strategy v3) | none | CutSignal long-form 2 out at 01:00 | 12:38 |
+| 2026-12-06 Sun | open, story Short (Strategy v3) | none | none | 12:38 with the first weekly read, pivot rules and AI consult |
 
 Long-form compilation, YouTube Talewend only, made for kids, regular video (not a Short): "The Night Bus: bedtime rides 1 to 12", the twelve episodes back to back with the calm narrator. Episodes 10 to 12 have narr.json. Write narr.json for episodes 1 to 9 from their captions, rebuild each with engine/vobuild.sh, join with ffmpeg concat, add a 3-second title card. The 16:38 run on 2026-11-30 builds it and schedules it for 2026-12-01 at 01:00 Europe/Budapest (19:00 New York, bedtime). Check the queue first: if a Talewend post already sits at 2026-12-01 01:00, do not create a second one.
 
@@ -145,6 +192,7 @@ Owner, 2026-11-30 02:05: "if possible maybe we turn them into 3D in both channel
 
 - From 2026-12-01 both series are built in 3D by default. Fall back to the 2D kits (engine/make.py and the series kits) when the 3D build fails its checks twice, or when the run nears its usage limit. Log which pipeline built each episode. The weekly read compares 3D and 2D at matched age and similar length; no 3D result exists yet.
 - Fresh session: run `sh engine/setup3d.sh` from the repo root first (installs kokoro-onnx and faster-whisper, fetches the voice and Whisper models, checks Chrome, fonts, ffmpeg and node). Then `npm i three@0.170.0` inside the episode folder.
+- Voice: `python3 ../../engine/voice3d.py <series>` inside the episode folder (series: whereitgoes, nightbus, oddpostcards). It reads script.json and the optional voice.json (pauses, pronunciation fixes), picks the series voices from engine/voices.json, and writes voice.wav and lines.json. The per-episode voice.py files of episodes 13 and 14 are the old Kokoro-only version.
 - Pipeline: script.json first, voice, word alignment, timing.json, then film.js shot by shot keyed to word times, contact sheets until every shot reads at phone size, full render, synthesized audio.py, mux with loudnorm to -15 LUFS, then the PLAYBOOK checks. Start a new episode by copying the last 3D folder of the series and replacing script.json, the shots and the passenger or hero. Never reuse a shot or an opening composition from an earlier film.
 - Render: about 0.35 to 0.5 s a frame at 1080x1920, so a 25-second Short takes 4 to 5 minutes. Two renders at once roughly double each one.
 - Lessons from the first two films:

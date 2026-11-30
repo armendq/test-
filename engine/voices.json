@@ -1,0 +1,9 @@
+{
+  "_note": "Voices per series. 'el:<id>' is an ElevenLabs stock voice, used when the key and the monthly credits allow. The 'kokoro' block is the free fallback and must cover a whole film when used. One narrator per channel: never share a narrator between two channels. Picks marked pending wait for the owner's listening test.",
+  "oddpostcards": {"narrator": "el:TX3LPaxmHKxFdv7VOQHJ", "narrator_name": "Liam (pending)", "dialogue": "el:N2lVS1w4EtoT3dr4eOWO", "dialogue_name": "Callum (pending)", "speed": 1.1,
+                   "kokoro": {"narrator": "af_bella", "dialogue": "am_michael", "speed": 1.15}},
+  "whereitgoes":  {"narrator": "el:nPczCjzI2devNBz1zQrb", "narrator_name": "Brian (pending)", "dialogue": "el:cgSgspJ2msm6clMCkdW9", "dialogue_name": "Jessica (pending)", "speed": 1.08,
+                   "kokoro": {"narrator": "af_heart", "dialogue": "am_michael", "speed": 1.1}},
+  "nightbus":     {"narrator": "el:pFZP5JQG7iQjIQuC4Bku", "narrator_name": "Lily (pending)", "dialogue": "el:pqHfZKP75CvOlQylNhV4", "dialogue_name": "Bill (pending)", "speed": 0.95,
+                   "kokoro": {"narrator": "af_bella", "dialogue": "bm_george", "speed": 0.95}}
+}
