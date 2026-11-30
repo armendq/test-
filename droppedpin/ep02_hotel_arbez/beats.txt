@@ -1,0 +1,24 @@
+Odd Postcards episode 2, Hotel Arbez. Shots as built (second: what the frame shows). Cut times follow the word times in timing.json.
+Gate 2 changed the plan: no globe (the pin drops on the miniature house instead), the people upstairs are in view inside the first three seconds, a chip says "as the family tells it" from frame 0.
+
+0.00  Frame 0, inside the hotel: the innkeeper's wife stands on the stairs with both arms out. A German soldier in a plain grey-green coat and helmet stands at the foot, one boot raised, one arm pointing up. The traveler in the yellow raincoat looks in through a window. Chips "La Cure, 1940s" and "as the family tells it". Opening caption on screen. From 1.0 s the frame opens: the border line on the floor, the laid table, and three people hiding behind the panel of the landing.
+4.05  Outside from above: the pin drops on the roof, a dashed border line cuts the house. "1940". A dull veil falls on the left half: "FRANCE, occupied". Right: "SWITZERLAND". Two soldiers at a barrier on the French road.
+7.95  Upstairs, close: a man, a woman and a child peek over the panel. "in hiding".
+9.72  The wife on the stairs points up and speaks. "SWITZERLAND" with an arrow.
+11.95 Close on the soldier, a question mark.
+13.45 The house from the front: "1 building", "1 roof". The border line runs up the wall and over the roof.
+15.25 The staircase: "1 staircase". He starts to climb, she backs up the stairs.
+16.22 He stands one step under the line, she stands above it. "FRANCE", "SWITZERLAND", "neutral".
+18.10 Close on the stair: the riser of the first Swiss step is painted red and white. His boot rises over it, shakes, and goes back down. "SWITZERLAND", "neutral ground", "FRANCE".
+21.25 Downstairs in the French half: soldiers at a round table. Five bullet holes break into the wall, the lamp swings, the traveler ducks under the window sill.
+26.75 The camera climbs the stairs past the line to the landing: "OFF LIMITS", the three people behind the panel.
+28.85 Dawn outside the Swiss door: people with suitcases walk away into Switzerland, the wife waves, the traveler waves. "hundreds of people helped to escape".
+32.72 The traveler stands on a crate and points at an old framed picture of the house. Push into the picture.
+35.05 The snowy plot from above, winter 1862: a fenced field, the old border to the left. "December 1862". A treaty page gets two signatures. The old line fades, the new one runs through the plot: "old border", "new border". Then "8 Dec 1862, signed", "20 Feb 1863, in force", a bar fills and a counter runs to 74 days.
+41.98 The plot from the front: a man in a flat cap hammers, the house goes up floor by floor, the roof drops on. "74 days". Then the sign "BAR" and the French flag, the sign "SHOP" and the Swiss flag.
+48.38 A treaty page: "Treaty of 1862, ARTICLE VII, rights acquired before it took effect", stamp "RESPECTED". Then "the hotel's own history", two boundary stones drop, "the house stays".
+54.90 From above: the dashed line runs up to the house, over the roof and on.
+57.10 Inside from above: the line crosses the laid dining table. "FRANCE", "SWITZERLAND".
+58.02 The staircase: the line climbs the side of the stairs and the wall.
+59.35 A child, a woman and a man climb across the line. The wife waves at the foot, the traveler waves. From 59.95 the postcard flips in and holds 1.5 s: "Greetings from LA CURE. Border: up the stairs. ODD POSTCARDS @oddpostcards".
+61.90 End.

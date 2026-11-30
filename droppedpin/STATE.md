@@ -37,6 +37,7 @@ Tests, one variable at a time: week 1 (12-01 to 12-07) story format against epis
 | Ep | Place | Slot | File | Notes |
 |---|---|---|---|---|
 | 1 | Point Nemo | published 2026-11-30 03:30 | media/odd_postcards_ep01_point_nemo.mp4 | 55.5 s, 152 words. Fact format (the baseline for the story format test). Sources in ep01_point_nemo/sources.md (NOAA, NASA). Postcard: Population 0. |
+| 2 | Hotel Arbez, La Cure | scheduled 2026-12-01 03:30 | media/odd_postcards_ep02_hotel_arbez.mp4 | Title: Why German Soldiers Couldn't Climb This Hotel Staircase. 61.9 s, 182 words, 2.99 words a second. Story format, the first film of the week 1 test. Scenario OP-A1. Gate 2 ran with both reviewers (ChatGPT: fix first. Grok: fix three lines, then build). One revision round, what was adopted and what was not is in ep02_hotel_arbez/sources.md. Opening shape A (a person does something that looks wrong): the innkeeper's wife blocks a soldier on her stairs. Voice engine ElevenLabs (narrator Liam, the woman's line Jessica, tempo 1.15). Sources in ep02_hotel_arbez/sources.md (Swiss federal treaty text, the hotel's own history, Yad Vashem, Comité Français pour Yad Vashem, Le Temps, swissinfo). The caption says Dramatized. Postcard: Border: up the stairs. |
 
 ## Scenario bank (gate 1 of REVIEW.md: build only from a scenario marked reviewed)
 
@@ -46,7 +47,7 @@ Round 1, 2026-11-30: eight cards scored by ChatGPT and Grok alone, then both agr
 
 | ID | Slot | Scenario | Score | Agreed changes | Verify first | Status |
 |---|---|---|---|---|---|---|
-| OP-A1 | 2026-12-01 | Hotel Arbez, on the French-Swiss border at La Cure | 9.5 (9.5, 9.5) | Open in 1940 on the soldier at the foot of the stairs, stopped. Give the origin after it: a man builds on a line before the border treaty takes effect, and the treaty spares existing buildings. Line 1 options: "A German soldier enters a hotel, but the staircase stops him." or "German soldiers stop at the staircase and cannot climb." Last line options: "Freedom was halfway up the stairs." or "The border ran through the staircase." | Building date against the Treaty of Dappes (1862 to 1863) and its clause on existing buildings. The wartime staircase account (Yad Vashem file on the owner, the hotel's own history). A stair number only if a primary source gives one. No real person by name or likeness on screen. | reviewed, open |
+| OP-A1 | 2026-12-01 | Hotel Arbez, on the French-Swiss border at La Cure | 9.5 (9.5, 9.5) | Open in 1940 on the soldier at the foot of the stairs, stopped. Give the origin after it: a man builds on a line before the border treaty takes effect, and the treaty spares existing buildings. Line 1 options: "A German soldier enters a hotel, but the staircase stops him." or "German soldiers stop at the staircase and cannot climb." Last line options: "Freedom was halfway up the stairs." or "The border ran through the staircase." | Building date against the Treaty of Dappes (1862 to 1863) and its clause on existing buildings. The wartime staircase account (Yad Vashem file on the owner, the hotel's own history). A stair number only if a primary source gives one. No real person by name or likeness on screen. | used in episode 2. Verification changed the card: the treaty text holds no clause on existing buildings (article VII protects acquired rights, the hotel's history ties the house to it), the Yad Vashem file covers another rescue and not the stairs, the stair scene rests on the family's account, no stair number. |
 | OP-A4 | 2026-12-02 | Baarle: the shop that closed half of itself | 8.55 (9.1, 8.0) | Tell it through one customer who cannot buy a shirt two metres away, because the shelf stands in Belgium. Then the back story: 22 Belgian pieces inside a Dutch town, and the front door decides a house's country. Last line: "Here you change country by moving your front door." | The March 2020 shop case (Omroep Brabant, VRT, the mayor's statement). The front-door rule and the count of enclaves from the two municipalities. | reviewed, open |
 | OP-A2 | 2026-12-03 | Hans Island: the whisky war | 8.6 (8.2, 9.0) | Show the bottle swap as one continuous action. Last line: "Canada now has a land border with Denmark." (not "with Europe": the reviewers flagged it). | The 1973 boundary treaty, the first bottle (1984), the 2022 agreement (Government of Canada, Danish foreign ministry). | reviewed, open |
 | OP-A3 | 2026-12-04 | Bir Tawil: the land nobody claims | 8.5 (8.5, 8.5) | Line 1: a father plants a flag in the desert so his daughter becomes a princess. Name the Hala'ib Triangle stakes in line 2. Last line: "It is the only land you lose by claiming it." | The 1899 and 1902 lines, the area, the 2014 flag event (no name, no likeness), and that no state recognizes any claim. | reviewed, open |
@@ -66,6 +67,19 @@ What round 1 taught (all three agreed): a card that describes a place is trivia.
 - Fresh session: `sh engine/setup3d.sh` from the repo root first.
 - Start from the last episode folder: copy core.js, render.py, voice.py, align.py, caps.py, audio.py, film.html and the parts of sets.js you need, then write script.json, the shots in film.js and sources.md. Install three with `npm i three@0.170.0`.
 - Steps and checks: `whereitgoes/ep14_3d/README.md` and STATE.md "3D engine". Full render of a 60-second film takes about 12 minutes. Render in two parts if a run risks a timeout.
+
+### Notes from episode 2 (Hotel Arbez, run of 2026-11-30 20:47)
+
+- core.js of episode 2 adds character kinds to Toon: `soldier`, `woman`, `man`, `child` (options hair, cap, scarf, apron, stache, hat), and a raised leg (`stepL`, `stepR`). The traveler is unchanged. Copy this core.js for the next film.
+- A staircase reads best from the side. Figures stand just in front of the side face of the stairs (`ZF` in sets.js), at the height of the step top. Inside the stair block the steps hide their legs.
+- The episode folder holds `voice_run.py`: it runs engine/voice3d.py and keeps the raw ElevenLabs audio in `.ttscache/` (never committed). A second run with another tempo or pause costs no credits. Only a changed line is recorded again.
+- Length: 191 words ran 67.8 s at tempo 1.12. The film lost one line first (182 words), then took tempo 1.15: 61.9 s. Plan 180 to 185 words for this narrator.
+- caps.py puts the opening caption on frame 0 (the first chunk starts at 0.0 and joins a lone first word to the next one).
+- render.py has a `frames` mode for full-size stills. Faces stay above 52 percent or below 66 percent of the height: check this on every shot, the first pass of this film broke it in three shots.
+- Labels sit at 300 to 450 px from the top or at 1345 px. Nothing below 1450 px (the apps cover it).
+- The final file is encoded once at crf 19, preset slow (29 MB). The crf 14 render is the intermediate and stays out of the repo.
+- Gate 2 took 12 minutes for both reviewers in one own tab. Both asked for changes: plan one revision round into every run.
+- Verification can overturn a card. Read the primary text of the central rule before the script exists.
 
 ## Visual signature (locked 2026-11-30, see STATE.md Strategy v3)
 
