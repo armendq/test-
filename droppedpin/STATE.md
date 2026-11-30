@@ -15,7 +15,7 @@ Brand: Odd Postcards (@oddpostcards), Metricool blogId 8449978, Instagram, TikTo
 ## Schedule
 
 - One Short a day at 03:30 Europe/Budapest (21:30 New York, the evening before), Instagram REEL, TikTok and YouTube Short.
-- Built the evening before by the scheduled task "Odd Postcards: daily episode". A slot counts as filled if the brand already has a post at that time.
+- No scheduled task builds this series yet: creating one was blocked on 2026-11-30 03:05 and waits for the owner's approval. Until then a chat session builds each episode. A slot counts as filled if the brand already has a post at that time.
 
 ## Episodes
 
