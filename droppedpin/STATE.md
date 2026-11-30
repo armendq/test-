@@ -9,10 +9,10 @@ Owner, 2026-11-30 09:52: "create a full strategy as similar to the youtube chann
 Positioning: true stories from odd places, told as 60-second 3D cartoons, ending on a postcard. Every fact real and sourced. Own cast (the traveler in the yellow raincoat, Toon in core.js), own ending (postcard() in `ep01_point_nemo/film.js`).
 
 Script rules
-1. 58 to 65 seconds, 180 to 205 words, about 3.0 to 3.3 words a second. Voice: `python3 ../../engine/voice3d.py oddpostcards` (ElevenLabs narrator and dialogue voice from engine/voices.json, automatic Kokoro fallback for the whole film, pauses 0.15 to 0.3 s in voice.json).
+1. 58 to 65 seconds, 180 to 205 words, about 3.0 to 3.3 words a second. Voice: `python3 ../../engine/voice3d.py oddpostcards` (ElevenLabs voices from engine/voices.json, automatic Kokoro fallback for the whole film, pauses 0.15 to 0.3 s in voice.json). The narrator is a young American man (Liam), decided on 2026-11-30 by Claude, ChatGPT and Grok: the energetic storyteller this genre runs on. The traveler never speaks and carries no gender.
 2. Sentence one, 14 words or fewer, spoken on frame 0: a person doing something that looks wrong, or an impossible rule with a "but". The person and the odd act are visible in the first frame, with the opening caption. The globe and pin drop is a one-second cut after sentence one, or left out.
 3. Sentence two sets the stakes: who wins, who loses, what it costs.
-4. Seconds 10 to 45: an opponent (official, rival, crowd) and two turns. One or two lines of dialogue in the second voice (`{"text": "...", "who": "dialogue"}` in script.json).
+4. Seconds 10 to 45: an opponent (official, rival, crowd) and two turns. One or two lines of dialogue in a second voice that fits the speaker: `{"text": "...", "who": "dialogue_m"}` when a man speaks, `"dialogue_f"` when a woman speaks (`"dialogue"` is the default, a man). Draw the speaker to match the voice.
 5. A time jump, then the reversal.
 6. The real mechanism or rule comes in the last 10 to 15 seconds.
 7. Last line: a short, concrete claim a viewer wants to answer. No question, no "comment", no "follow". The postcard card appears over the last words and holds 1.5 s at most.

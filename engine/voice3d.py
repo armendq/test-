@@ -2,6 +2,8 @@
 
 Run inside the episode folder:  python3 ../../engine/voice3d.py oddpostcards
   script.json   list of lines. A line is a string (narrator) or {"text": "...", "who": "dialogue"} for a spoken line of a character.
+                "who" is "dialogue" (the channel's default second voice), "dialogue_m" (a man speaks) or "dialogue_f" (a woman speaks).
+                Pick by the character on screen. A key missing in voices.json falls back to "dialogue".
   voice.json    optional: {"pause": {"2": 0.32}, "say": {"saw-whet": "saw wet"}, "tempo": 1.05, "tail": 1.3}
                 pause = seconds of breath after that line number (1-based, default 0.24), say = pronunciation fixes.
                 tempo = pace of the ElevenLabs voice (1.0 is natural, about 3.0 words a second on story text; 0.8 to 1.25).
@@ -26,9 +28,12 @@ speed = float(ep.get('speed', v['speed']))
 if not use_el and cfg['narrator'].startswith('el:'): print('TTS FALLBACK: whole film on Kokoro (no key, credit check failed, or credits short). Needed', chars, 'credits.')
 sr = 24000; t = 0.12; out = [np.zeros(int(t * sr))]; meta = []
 def one(text, who):
-    voice = v['dialogue'] if who == 'dialogue' else v['narrator']
+    talk = who.startswith('dialogue')
+    voice = (v.get(who) or v['dialogue']) if talk else v['narrator']
     if use_el:
-        x, s = tts.eleven(text, voice[3:], speed=speed, model=cfg.get('model'), tempo=float(ep.get('tempo', cfg.get('tempo', 1.0))))
+        tempo = float(ep.get('tempo', cfg.get('tempo', 1.0)))
+        if talk: tempo = float(ep.get('tempo_dialogue', cfg.get('tempo_dialogue', tempo)))   # short lines run fast: own pace
+        x, s = tts.eleven(text, voice[3:], speed=speed, model=cfg.get('model'), tempo=tempo)
     else:
         x, s = tts.kokoro(text, voice, speed)
     assert s == sr, s

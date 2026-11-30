@@ -1,44 +1,60 @@
 {
- "_note": "Voices per series. 'el:<id>' is an ElevenLabs stock voice, used when the key and the monthly credits allow. The 'kokoro' block is the free fallback and covers a whole film when used. One narrator per channel: never share a narrator between two channels. Picked by Claude on 2026-11-30 from labels, pace and a clarity check (0 missed words); the owner may swap a voice after listening. Model eleven_v4 ignores 'speed': set pace with 'tempo'. Tune 'tempo' per film in voice.json (0.95 to 1.15) so 180 to 205 words land in 58 to 65 seconds.",
+ "_note": "Voices per series. 'el:<id>' is an ElevenLabs stock voice, used when the key and the monthly credits allow. The 'kokoro' block is the free fallback and covers a whole film when used. One narrator per channel, and no voice on two channels. Narrator gender decided on 2026-11-30 by Claude, ChatGPT and Grok on the owner's instruction: Odd Postcards male (Liam), Where It Goes female (Matilda), The Night Bus male (George). Reasons in STATE.md, Strategy v3, point 4. Dialogue: 'dialogue' is the default second voice (the opposite kind of the narrator where possible), 'dialogue_m' a man, 'dialogue_f' a woman. Pick by the character on screen. Model eleven_v4 ignores 'speed': set pace with 'tempo' (narrator) and 'tempo_dialogue' (spoken lines). Tune 'tempo' per film in voice.json (0.95 to 1.18) so the film lands in its length window.",
  "oddpostcards": {
   "narrator": "el:TX3LPaxmHKxFdv7VOQHJ",
-  "narrator_name": "Liam",
+  "narrator_name": "Liam (male, young, US)",
   "dialogue": "el:N2lVS1w4EtoT3dr4eOWO",
-  "dialogue_name": "Callum",
+  "dialogue_m": "el:N2lVS1w4EtoT3dr4eOWO",
+  "dialogue_m_name": "Callum",
+  "dialogue_f": "el:cgSgspJ2msm6clMCkdW9",
+  "dialogue_f_name": "Jessica",
   "model": "eleven_v4",
   "speed": 1.0,
   "tempo": 1.08,
   "kokoro": {
-   "narrator": "af_bella",
-   "dialogue": "am_michael",
+   "narrator": "am_michael",
+   "dialogue": "am_puck",
+   "dialogue_m": "am_puck",
+   "dialogue_f": "af_bella",
    "speed": 1.15
   }
  },
  "whereitgoes": {
-  "narrator": "el:nPczCjzI2devNBz1zQrb",
-  "narrator_name": "Brian",
-  "dialogue": "el:cgSgspJ2msm6clMCkdW9",
-  "dialogue_name": "Jessica",
+  "narrator": "el:XrExE9yKIg1WjnnlVkGX",
+  "narrator_name": "Matilda (female, warm, US)",
+  "dialogue": "el:nPczCjzI2devNBz1zQrb",
+  "dialogue_m": "el:nPczCjzI2devNBz1zQrb",
+  "dialogue_m_name": "Brian",
+  "dialogue_f": "el:EXAVITQu4vr4xnSDxMaL",
+  "dialogue_f_name": "Sarah",
   "model": "eleven_v4",
   "speed": 1.0,
-  "tempo": 1.08,
+  "tempo": 1.18,
+  "tempo_dialogue": 1.05,
   "kokoro": {
    "narrator": "af_heart",
-   "dialogue": "am_michael",
+   "dialogue": "am_fenrir",
+   "dialogue_m": "am_fenrir",
+   "dialogue_f": "af_nicole",
    "speed": 1.1
   }
  },
  "nightbus": {
-  "narrator": "el:pFZP5JQG7iQjIQuC4Bku",
-  "narrator_name": "Lily",
-  "dialogue": "el:pqHfZKP75CvOlQylNhV4",
-  "dialogue_name": "Bill",
+  "narrator": "el:JBFqnCBsd6RMkjVDRZzb",
+  "narrator_name": "George (male, warm, British)",
+  "dialogue": "el:pFZP5JQG7iQjIQuC4Bku",
+  "dialogue_f": "el:pFZP5JQG7iQjIQuC4Bku",
+  "dialogue_f_name": "Lily",
+  "dialogue_m": "el:pqHfZKP75CvOlQylNhV4",
+  "dialogue_m_name": "Bill",
   "model": "eleven_v4",
   "speed": 1.0,
   "tempo": 0.96,
   "kokoro": {
-   "narrator": "af_bella",
-   "dialogue": "bm_george",
+   "narrator": "bm_george",
+   "dialogue": "bf_emma",
+   "dialogue_f": "bf_emma",
+   "dialogue_m": "bm_fable",
    "speed": 0.95
   }
  }
