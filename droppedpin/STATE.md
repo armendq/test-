@@ -27,7 +27,7 @@ Tests, one variable at a time: week 1 (12-01 to 12-07) story format against epis
 ## Schedule
 
 - One Short a day at 03:30 Europe/Budapest (21:30 New York, the evening before), Instagram REEL, TikTok and YouTube Short, from 2026-12-01 to 2026-12-14. Two a day opens only under rule 4 of the private strategy doc.
-- No scheduled task builds this series yet: creating one was blocked on 2026-11-30 03:05 and waits for the owner's approval. Until then a chat session builds each episode. A slot counts as filled if the brand already has a post at that time.
+- Built the evening before (20:47 Prague) by the scheduled task "Odd Postcards: daily episode", approved by the owner on 2026-11-30 10:22. A slot counts as filled if the brand already has a post at that time.
 
 ## Episodes
 
@@ -50,5 +50,6 @@ Tests, one variable at a time: week 1 (12-01 to 12-07) story format against epis
 
 ## Build notes
 
+- Fresh session: `sh engine/setup3d.sh` from the repo root first.
 - Start from the last episode folder: copy core.js, render.py, voice.py, align.py, caps.py, audio.py, film.html and the parts of sets.js you need, then write script.json, the shots in film.js and sources.md. Install three with `npm i three@0.170.0`.
 - Steps and checks: `whereitgoes/ep14_3d/README.md` and STATE.md "3D engine". Full render of a 60-second film takes about 12 minutes. Render in two parts if a run risks a timeout.
