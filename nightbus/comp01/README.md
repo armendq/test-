@@ -14,7 +14,7 @@ Changes against the single episodes:
 Steps (work folder per ride with engine/lib.py, make.py, edit.py, nightbus/base.py, ep02/scenes.py as ep2.py, ep05/scenes.py as ep5.py, the kit files and the ride's own files; ride 1 uses `scenes.py` = `from base import *` plus `from base import SCENES, draw`):
 1. `python3 audio.py` in each folder (music and effects).
 2. `python3 crender.py <ride no> "<ride name>" render` in each folder (names in names.txt). About 35 seconds a ride on two cores.
-3. `python3 engine/narrate.py <folder> af_bella 0.95 <30.0 or 25.0>`: Kokoro, no line faster than 1.05.
+3. `python3 engine/narrate.py <folder> af_bella 0.95 <30.0 or 25.0>`: Kokoro. Most lines run at 0.95. Six lines run faster to fit their slot, the fastest at 1.15 (ride 11, unchanged from the published episode).
 4. `assemble.sh`: gain per ride to -15 LUFS with a limiter, concat picture (stream copy) and sound.
 5. `encode.sh`: soft landing, loudnorm to -15 LUFS, two-pass x264 at 1400 kbit/s, AAC 160 kbit/s.
 6. `STUDIO_W=1280 STUDIO_H=720 python3 thumb.py out.png` inside a ride-12 work folder draws the thumbnail (bus, Otto, ghost, snowman, fox cub, snail, "12 rides home").
