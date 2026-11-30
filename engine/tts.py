@@ -14,7 +14,7 @@ import json, os, subprocess, tempfile, urllib.request, urllib.error
 import numpy as np, soundfile as sf
 
 API = "https://api.elevenlabs.io"
-MODEL = os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2")
+MODEL = os.environ.get("ELEVENLABS_MODEL", "eleven_v4")   # v4 and v3 ignore the speed setting: use tempo for pace
 RESERVE = 3000            # credits kept back so a film never stops in the middle
 _k = None
 
@@ -34,14 +34,15 @@ def credits():
     if not _key(): return None
     d = json.loads(_req("/v1/user/subscription")); return d.get("character_count"), d.get("character_limit")
 
-def eleven(text, voice_id, speed=1.0, stability=0.45, similarity=0.8, style=0.25, model=None):
+def eleven(text, voice_id, speed=1.0, stability=0.45, similarity=0.8, style=0.25, model=None, tempo=1.0):
     body = {"text": text, "model_id": model or MODEL,
             "voice_settings": {"stability": stability, "similarity_boost": similarity, "style": style, "use_speaker_boost": True,
                                "speed": float(min(1.2, max(0.7, speed)))}}
     mp3 = _req(f"/v1/text-to-speech/{voice_id}?output_format=mp3_44100_192", body)
     with tempfile.TemporaryDirectory() as td:
         a, b = os.path.join(td, "a.mp3"), os.path.join(td, "a.wav"); open(a, "wb").write(mp3)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a, "-ac", "1", "-ar", "24000", b], check=True)
+        flt = ["-filter:a", "atempo=%.3f" % tempo] if abs(tempo - 1.0) > 0.004 else []      # pitch-preserving pace change, 0.8 to 1.25
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a, *flt, "-ac", "1", "-ar", "24000", b], check=True)
         x, sr = sf.read(b, dtype="float32")
     return x, sr
 

@@ -2,8 +2,9 @@
 
 Run inside the episode folder:  python3 ../../engine/voice3d.py oddpostcards
   script.json   list of lines. A line is a string (narrator) or {"text": "...", "who": "dialogue"} for a spoken line of a character.
-  voice.json    optional: {"pause": {"2": 0.32}, "say": {"saw-whet": "saw wet"}, "speed": 1.1, "tail": 1.3}
+  voice.json    optional: {"pause": {"2": 0.32}, "say": {"saw-whet": "saw wet"}, "tempo": 1.05, "tail": 1.3}
                 pause = seconds of breath after that line number (1-based, default 0.24), say = pronunciation fixes.
+                tempo = pace of the ElevenLabs voice (1.0 is natural, about 3.0 words a second on story text; 0.8 to 1.25).
 Voices come from engine/voices.json. ElevenLabs speaks when the key exists and the month holds enough credits for the whole
 film; otherwise the whole film uses the free Kokoro voices and the script prints "TTS FALLBACK". Never mix engines in one film.
 """
@@ -27,7 +28,7 @@ sr = 24000; t = 0.12; out = [np.zeros(int(t * sr))]; meta = []
 def one(text, who):
     voice = v['dialogue'] if who == 'dialogue' else v['narrator']
     if use_el:
-        x, s = tts.eleven(text, voice[3:], speed=speed)
+        x, s = tts.eleven(text, voice[3:], speed=speed, model=cfg.get('model'), tempo=float(ep.get('tempo', cfg.get('tempo', 1.0))))
     else:
         x, s = tts.kokoro(text, voice, speed)
     assert s == sr, s
