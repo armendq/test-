@@ -18,7 +18,8 @@ Script rules
 7. Last line: a short, concrete claim a viewer wants to answer. No question, no "comment", no "follow". The postcard card appears over the last words and holds 1.5 s at most.
 8. Truth rule: the place, the rule and every number come from a primary source in sources.md, with date and unit. A story may use an unnamed character or "imagine you ..." to carry real facts. Then the caption says "Dramatized" and lists the facts and sources. No invented events presented as history. No identifiable real people.
 9. Titles: 4 to 8 words, a concrete noun plus a contradiction, no numbers, no "The Science Behind", no two films in a row with the same title shape.
-10. Never retell a story, shot or line from another channel. Every film unique: no reused shots, no two films in a row with the same opening composition or palette.
+10. Mute test: with the sound off and the channel name hidden, a viewer still knows the film is ours (the yellow raincoat traveler, our palette, the postcard). Public checks on 2026-11-30 showed look-alike copies of other channels stuck near 1,000 views, while small channels with their own world and story reached millions.
+11. Never retell a story, shot or line from another channel. Every film unique: no reused shots, no two films in a row with the same opening composition or palette.
 
 Topic gate: score each candidate 1 to 3 on a stake everyone feels (money, work, law, borders, survival, cheating), a built-in opponent, a mechanism a picture shows, and a primary source. Build only 10 of 12 or better.
 
