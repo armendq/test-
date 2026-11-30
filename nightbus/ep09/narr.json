@@ -1,0 +1,42 @@
+[
+ {
+  "t": 0.05,
+  "text": "The heater is melting him."
+ },
+ {
+  "t": 2.2,
+  "text": "A snowman! The heater is on."
+ },
+ {
+  "t": 4.5,
+  "text": "Click. Heater off."
+ },
+ {
+  "t": 5.95,
+  "text": "Home before sunrise, please."
+ },
+ {
+  "t": 7.95,
+  "text": "Fare: one snowflake."
+ },
+ {
+  "t": 9.95,
+  "text": "Next stop: the hill where the snow stays."
+ },
+ {
+  "t": 13.2,
+  "text": "Home before the sun."
+ },
+ {
+  "t": 15.4,
+  "text": "Just in time."
+ },
+ {
+  "t": 18.3,
+  "text": "Every passenger gets home."
+ },
+ {
+  "t": 21.3,
+  "text": "But then, a string tugs at the bus."
+ }
+]
