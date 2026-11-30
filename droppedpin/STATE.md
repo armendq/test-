@@ -23,6 +23,8 @@ Script rules
 
 Topic gate: score each candidate 1 to 3 on a stake everyone feels (money, work, law, borders, survival, cheating), a built-in opponent, a mechanism a picture shows, and a primary source. Build only 10 of 12 or better.
 
+Review gates (owner rule of 2026-11-30 16:39, method in `REVIEW.md`): gate 1, build only from a scenario marked reviewed in the scenario bank below. Gate 2, send the finished script with its timed visual beats to ChatGPT and Grok before the voice is recorded, adopt what keeps every fact inside sources.md, one revision round at most. Log the scenario ID and the gate 2 result in the episode row.
+
 Tests, one variable at a time: week 1 (12-01 to 12-07) story format against episode 1. Week 2 (12-08 to 12-14) opening shape A (person does something wrong) against shape B (impossible rule with "but"), alternating days. Log the shape in the episode row.
 
 ## Schedule
@@ -36,18 +38,28 @@ Tests, one variable at a time: week 1 (12-01 to 12-07) story format against epis
 |---|---|---|---|---|
 | 1 | Point Nemo | published 2026-11-30 03:30 | media/odd_postcards_ep01_point_nemo.mp4 | 55.5 s, 152 words. Fact format (the baseline for the story format test). Sources in ep01_point_nemo/sources.md (NOAA, NASA). Postcard: Population 0. |
 
-## Topic queue (rescored 2026-11-30; verify every claim against primary sources before writing, drop what no source confirms)
+## Scenario bank (gate 1 of REVIEW.md: build only from a scenario marked reviewed)
 
-1. Hotel Arbez (La Cure): a border through a hotel.
-2. Märket: the lighthouse built in the wrong country, and the border redrawn around it.
-3. Baarle-Nassau and Baarle-Hertog: the front door decides the country.
-4. Pheasant Island (Bidasoa river): the island that changes country every six months.
-5. Bir Tawil: the land neither Egypt nor Sudan claims.
-6. Whittier, Alaska: a town that mostly lives in one building.
-7. The Diomede Islands: about 4 km apart, on either side of the International Date Line.
-8. Haskell Free Library and Opera House: a line on the floor between two countries.
-9. Coober Pedy: a town where many homes are underground.
-10. Tristan da Cunha: the most remote inhabited island.
+Owner rule, 2026-11-30 16:39: every scenario goes to ChatGPT and Grok before anything gets built ("review, evaluate, rank, suggest changes"). The method, the card format and the browser steps are in `REVIEW.md` at the repo root. Read it before step 3 of any build.
+
+Round 1, 2026-11-30: eight cards scored by ChatGPT and Grok alone, then both agreed to the merged order below. Score = mean (ChatGPT, Grok). Verify every fact against primary sources before writing, and drop what no source confirms. If a card's central fact fails, mark it parked and take the next one.
+
+| ID | Slot | Scenario | Score | Agreed changes | Verify first | Status |
+|---|---|---|---|---|---|---|
+| OP-A1 | 2026-12-01 | Hotel Arbez, on the French-Swiss border at La Cure | 9.5 (9.5, 9.5) | Open in 1940 on the soldier at the foot of the stairs, stopped. Give the origin after it: a man builds on a line before the border treaty takes effect, and the treaty spares existing buildings. Line 1 options: "A German soldier enters a hotel, but the staircase stops him." or "German soldiers stop at the staircase and cannot climb." Last line options: "Freedom was halfway up the stairs." or "The border ran through the staircase." | Building date against the Treaty of Dappes (1862 to 1863) and its clause on existing buildings. The wartime staircase account (Yad Vashem file on the owner, the hotel's own history). A stair number only if a primary source gives one. No real person by name or likeness on screen. | reviewed, open |
+| OP-A4 | 2026-12-02 | Baarle: the shop that closed half of itself | 8.55 (9.1, 8.0) | Tell it through one customer who cannot buy a shirt two metres away, because the shelf stands in Belgium. Then the back story: 22 Belgian pieces inside a Dutch town, and the front door decides a house's country. Last line: "Here you change country by moving your front door." | The March 2020 shop case (Omroep Brabant, VRT, the mayor's statement). The front-door rule and the count of enclaves from the two municipalities. | reviewed, open |
+| OP-A2 | 2026-12-03 | Hans Island: the whisky war | 8.6 (8.2, 9.0) | Show the bottle swap as one continuous action. Last line: "Canada now has a land border with Denmark." (not "with Europe": the reviewers flagged it). | The 1973 boundary treaty, the first bottle (1984), the 2022 agreement (Government of Canada, Danish foreign ministry). | reviewed, open |
+| OP-A3 | 2026-12-04 | Bir Tawil: the land nobody claims | 8.5 (8.5, 8.5) | Line 1: a father plants a flag in the desert so his daughter becomes a princess. Name the Hala'ib Triangle stakes in line 2. Last line: "It is the only land you lose by claiming it." | The 1899 and 1902 lines, the area, the 2014 flag event (no name, no likeness), and that no state recognizes any claim. | reviewed, open |
+| OP-A5 | 2026-12-05 | Maerket: the lighthouse in the wrong country | 7.9 (8.8, 7.0) | Show the lighthouse on the wrong side of a straight border, then animate the border bending around it. Last line: "It was cheaper to move the border than the building." | 1885 construction, the 1985 border change, the equal swap of area, from Finnish or Swedish survey sources. | reviewed, open |
+| OP-A6 | none | Haskell Library: a border through a reading room | 7.25 (7.0, 7.5) | Weak escalation. Needs a documented obstacle and a turn. | Access rules by year, the family meetings (Reuters 2018), what changed later. | fix needed, then a new review |
+| OP-A8 | none | The Diomede Islands: tomorrow is 4 km away | 7.15 (7.8, 6.5) | Soft stakes. Needs one specific 1948 scene or drop it. | The 1948 closure and the emptying of the big island. | fix needed, then a new review |
+| OP-A7 | none | Agloe: the town a mapmaker invented | 5.25 (6.5, 4.0) | Both reviewers: no build without a primary source for the store. | Locals dispute the store. Sources are secondary. | parked |
+
+Next round (write a full card first, then gate 1):
+- Kiruna, Sweden: a town moves its church 5 km on trailers because the mine eats the ground (August 2025). ChatGPT 9.6, Grok 8.5 on the idea alone. Planned slot 2026-12-06 if the card passes.
+- Add five more cards with a person in the act, a stake and a documented obstacle. Places from the old queue that still lack a card: Pheasant Island, Whittier, Coober Pedy, Tristan da Cunha.
+
+What round 1 taught (all three agreed): a card that describes a place is trivia. Open on the strongest moment and give the origin after it. Never invent an opponent: use the documented obstacle (a rule, a rival, a clock, an official, a mistake). The last line is a claim people argue with, never a summary.
 
 ## Build notes
 
