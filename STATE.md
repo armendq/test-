@@ -49,7 +49,7 @@ Why the plan changed (checked 2026-11-28):
 
 Plan from 2026-11-29 (Europe/Budapest):
 - CutSignal long-form is the money engine: original 8 to 12 minute Where It Goes explainers, each its own story with new research, never stitched Shorts. Chapters and sources in the description. A curiosity title built around a phrase people search. A custom thumbnail (Metricool videoThumbnailUrl). YouTube only, type "video", madeForKids false, category EDUCATION. Out at 01:00 (19:00 New York) on Wednesday and Saturday, built by the 16:38 run the day before. First one 2026-12-02 01:00. A Monday 01:00 slot (built by the Sunday 16:38 run) opens after a full week without a usage-limit failure. Each file stays under 95 MB for the media branch.
-- CutSignal Shorts: one a day at 19:00, Instagram and YouTube. The 21:00 slot is dropped. Each Short works as a trailer: one surprising fact from an upcoming or published long-form, with its related video pointing to that long-form once it is live. Loop test on alternate days: odd dates end on a line that flows back into the first line, even dates keep the standard ending. Decide at 48 hours after 6 of each.
+- CutSignal Shorts: one a day at 19:00, Instagram, TikTok and YouTube (TikTok back on from 2026-11-30, owner instruction). The 21:00 slot is dropped. Each Short works as a trailer: one surprising fact from an upcoming or published long-form, with its related video pointing to that long-form once it is live. Loop test on alternate days: odd dates end on a line that flows back into the first line, even dates keep the standard ending. Decide at 48 hours after 6 of each.
 - The Night Bus: Monday, Wednesday and Friday at 23:00. The compilation of episodes 1 to 12 still goes out 2026-12-01 01:00 as the single Talewend long-form test.
 - Dropped: the 21:00 CutSignal slot, the daily Night Bus, a 45 to 60 minute sleep documentary (template risk, rejected by Gemini, not advised by ChatGPT).
 - Every film is unique: no reused scenes, no two films in a row with the same opening composition, palette or structure, no title template.
@@ -294,4 +294,4 @@ A shocked or frightened hero in frame 0 (coin, letter, love lock) held viewers b
 ## Account notes
 
 - Baselines on 2026-11-25 (subscribers and followers per network) sit in the private Posting project.
-- TikTok `@cutsignalhq`: videos get almost no plays. The account needs a check by the owner in the TikTok app. The owner removed TikTok from the CutSignal post for 2026-11-26 06:00. No TikTok on CutSignal HQ posts until the owner says otherwise.
+- TikTok `@cutsignalhq`: videos get almost no plays. The account needs a check by the owner in the TikTok app. The owner removed TikTok from the CutSignal post for 2026-11-26 06:00. No TikTok on CutSignal HQ posts until the owner says otherwise. Update 2026-11-30 02:05: the owner said "for the cutsignals post on tik tok as well", so CutSignal Shorts go to TikTok again from the 2026-11-30 19:00 Short.
