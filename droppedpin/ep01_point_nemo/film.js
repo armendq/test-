@@ -185,7 +185,7 @@ function sFinale(t, a) {              // line 12: the loneliest place swallows i
   fire(fireB, t, 49.5, end, from, to, 6.4, 50.5, 23);
   const gl2 = sFinale.g || (sFinale.g = glow(0xFFD9A0, 1, { to: O })); const dt = t - end; gl2.visible = dt > -0.05 && dt < 1.7; gl2.position.copy(to).add(V(0, -6.5, 0)); gl2.scale.setScalar(30 + 62 * eout(seg(dt, 0, 0.5))); gl2.material.opacity = clamp(1 - dt / 1.6) * 0.85;
   paint(O, cam, a); if (a < 1) return;
-  const s = pop(t, 53.75, 0.3); if (s > 0) { ctx.save(); ctx.translate(W / 2, 330); ctx.scale(s, s); ctx.fillStyle = '#E8413A'; ctx.beginPath(); ctx.arc(-232, -4, 26, 0, 7); ctx.fill(); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(-232, 22); ctx.lineTo(-232, 62); ctx.stroke(); ctx.restore(); label('DROPPED PIN', W / 2 + 28, 330, { size: 64, weight: 900, scale: s, bg: null }); }
+  postcard(t, 53.6, 'POINT NEMO', 'Population: 0');
 }
 
 // =====================================================================================  ORBIT
@@ -253,6 +253,41 @@ function sSeabed(t, a) {              // lines 8 end, 9 and 10 start: the gravey
   const s1 = pop(t, T(9, 'since')); if (s1 > 0) label('since 1971', W / 2, 330, { size: 60, scale: s1, bg: '#FFD23F', color: '#101630' });
   const c0 = T(9, 'more'), s2 = pop(t, c0); if (s2 > 0) { const n = Math.round(260 * eout(seg(t, c0 + 0.1, T(9, 'spacecraft') + 0.5))); label(n >= 260 ? '260+' : String(n), W / 2, 470, { size: 150, weight: 900, scale: s2, bg: null }); label('spacecraft sunk here', W / 2, 585, { size: 46, a: seg(t, c0 + 0.2, c0 + 0.5) }); }
   const s3 = pop(t, T(9, 'russian') - 0.1); if (s3 > 0) { const [x, y] = project(wrecks.mir.position.clone().add(V(0, 4.3, 0)), cam); label('Mir  ·  sunk 2001', clamp(x, 300, W - 300), Math.max(760, y), { size: 54, scale: s3, bg: '#E8413A' }); }
+}
+
+
+// ---------- end card: a postcard flips in. "Greetings from <place>" plus one closing number.
+const PC = document.createElement('canvas'); PC.width = 880; PC.height = 580; const pg = PC.getContext('2d'); let pcKey = '';
+function drawCard(place, line2) {
+  const g = pg, cw = 820, ch = 520; g.clearRect(0, 0, 880, 580); g.save(); g.translate(440, 290);
+  g.fillStyle = '#FFF1D6'; g.fillRect(-cw / 2, -ch / 2, cw, ch);
+  g.globalCompositeOperation = 'destination-out';
+  for (let i = -cw / 2 + 16; i <= cw / 2; i += 32) { g.beginPath(); g.arc(i, -ch / 2, 11, 0, 7); g.fill(); g.beginPath(); g.arc(i, ch / 2, 11, 0, 7); g.fill(); }
+  for (let j = -ch / 2 + 16; j <= ch / 2; j += 32) { g.beginPath(); g.arc(-cw / 2, j, 11, 0, 7); g.fill(); g.beginPath(); g.arc(cw / 2, j, 11, 0, 7); g.fill(); }
+  g.globalCompositeOperation = 'source-over';
+  g.strokeStyle = '#DCC8A5'; g.lineWidth = 5; g.strokeRect(-cw / 2 + 26, -ch / 2 + 26, cw - 52, ch - 52);
+  g.save(); g.translate(cw / 2 - 118, -ch / 2 + 122); g.rotate(0.07); g.fillStyle = '#FFC83D'; g.fillRect(-66, -80, 132, 160);
+  g.strokeStyle = '#1b1b2f'; g.lineWidth = 4; g.strokeRect(-54, -68, 108, 136);
+  g.fillStyle = '#3f9fe0'; g.beginPath(); g.arc(0, 10, 38, 0, 7); g.fill(); g.stroke();
+  g.strokeStyle = '#C9D1E0'; g.lineWidth = 5; g.beginPath(); g.moveTo(4, 8); g.lineTo(22, -36); g.stroke();
+  g.fillStyle = '#E8413A'; g.beginPath(); g.arc(24, -42, 13, 0, 7); g.fill(); g.restore();
+  g.strokeStyle = 'rgba(40,60,120,0.5)'; g.lineWidth = 5; g.beginPath(); g.arc(cw / 2 - 200, -ch / 2 + 205, 46, 0, 7); g.stroke();
+  g.textAlign = 'left'; g.textBaseline = 'alphabetic'; const x0 = -cw / 2 + 62, maxw = cw - 62 - 250;
+  g.fillStyle = '#E8413A'; g.font = 'italic 700 58px "Crimson Text", Georgia, serif'; g.fillText('Greetings from', x0 + 2, -ch / 2 + 118);
+  let fs = 104; g.font = `900 ${fs}px Inter`; while (g.measureText(place).width > maxw && fs > 52) { fs -= 2; g.font = `900 ${fs}px Inter`; }
+  g.fillStyle = '#1b1b2f'; g.fillText(place, x0, -ch / 2 + 140 + fs * 0.86);
+  g.font = '800 64px Inter'; g.fillText(line2, x0 + 2, -ch / 2 + 340);
+  g.strokeStyle = '#DCC8A5'; g.lineWidth = 4; g.beginPath(); g.moveTo(x0 + 2, ch / 2 - 110); g.lineTo(cw / 2 - 62, ch / 2 - 110); g.stroke();
+  g.font = '900 46px Inter'; g.fillText('ODD POSTCARDS', x0 + 2, ch / 2 - 56);
+  g.textAlign = 'right'; g.fillStyle = '#7a6a55'; g.font = '700 36px Inter'; g.fillText('@oddpostcards', cw / 2 - 62, ch / 2 - 58);
+  g.restore();
+}
+function postcard(t, t0, place, line2) {
+  const k = seg(t, t0, t0 + 0.45); if (k <= 0) return;
+  if (pcKey !== place + line2) { drawCard(place, line2); pcKey = place + line2; }
+  const e = eback(k); ctx.save(); ctx.translate(W / 2, 560 + (1 - e) * 900); ctx.rotate(lerp(-0.5, -0.045, e));
+  ctx.globalAlpha = 0.3; ctx.filter = 'blur(8px)'; ctx.fillStyle = '#000'; ctx.fillRect(-396, -240, 820, 520); ctx.filter = 'none'; ctx.globalAlpha = 1;
+  ctx.drawImage(PC, -440, -290); ctx.restore();
 }
 
 // =====================================================================================  TIMELINE
