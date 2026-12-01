@@ -1,0 +1,93 @@
+[
+ {
+  "i": 1,
+  "text": "A shop clerk refuses to sell a man the shirts right behind her.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 3.333
+ },
+ {
+  "i": 2,
+  "text": "March twenty twenty. Belgium has shut every non-essential shop. The Netherlands hasn't. The border runs right through this one.",
+  "who": "narrator",
+  "t0": 3.593,
+  "t1": 10.145
+ },
+ {
+  "i": 3,
+  "text": "Sorry. The men's shirts are in Belgium.",
+  "who": "dialogue_f",
+  "t0": 10.365,
+  "t1": 13.115
+ },
+ {
+  "i": 4,
+  "text": "Tape cuts the shop in half. Baby clothes stay on sale on the Dutch side.",
+  "who": "narrator",
+  "t0": 13.375,
+  "t1": 17.295
+ },
+ {
+  "i": 5,
+  "text": "Dutch law let the shop stay open. It closed its Belgian half anyway, out of solidarity.",
+  "who": "narrator",
+  "t0": 17.495,
+  "t1": 22.122
+ },
+ {
+  "i": 6,
+  "text": "Even the Dutch mayor asked shops to follow Belgian limits. One customer per ten square metres.",
+  "who": "narrator",
+  "t0": 22.342,
+  "t1": 27.615
+ },
+ {
+  "i": 7,
+  "text": "In nineteen ninety-five, this border nearly moved a woman out of her own country.",
+  "who": "narrator",
+  "t0": 27.915,
+  "t1": 32.309
+ },
+ {
+  "i": 8,
+  "text": "New surveys found her Belgian house had its front door in the Netherlands.",
+  "who": "narrator",
+  "t0": 32.489,
+  "t1": 36.127
+ },
+ {
+  "i": 9,
+  "text": "She was eighty-four, and about to emigrate without moving.",
+  "who": "narrator",
+  "t0": 36.327,
+  "t1": 39.289
+ },
+ {
+  "i": 10,
+  "text": "So her front door and the window beside it swapped places. She stayed in Belgium.",
+  "who": "narrator",
+  "t0": 39.529,
+  "t1": 43.88
+ },
+ {
+  "i": 11,
+  "text": "Baarle-Hertog is twenty-two pieces of Belgium inside the Netherlands. The patchwork began with a land deal in eleven ninety-eight.",
+  "who": "narrator",
+  "t0": 44.18,
+  "t1": 50.92
+ },
+ {
+  "i": 12,
+  "text": "Where the line cuts a house, the front door decides which country you live in.",
+  "who": "narrator",
+  "t0": 51.14,
+  "t1": 54.783
+ },
+ {
+  "i": 13,
+  "text": "Here you change country by moving your front door.",
+  "who": "narrator",
+  "t0": 55.043,
+  "t1": 57.825
+ }
+]
