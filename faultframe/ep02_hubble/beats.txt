@@ -1,0 +1,15 @@
+FAULT FRAME 2, the Hubble mirror 1990. Final shots after gate 2. Times from timing.json (line starts).
+0.0   s01 Frame 0: the 2.4 m mirror on its rig on the graphite bench, blueprint grid; star cards DESIGNED (sharp) and DELIVERED (blurred); headline HUBBLE, 1990 / POLISHED PERFECTLY. WRONG SHAPE.
+5.3   s02 The mirror lifts off the rig, 2.4 m dimension line, NO ONE CAN POLISH IT AGAIN.
+11.0  s03 Two small test rigs flash ERROR: TEMPLATE IS OFF, MIRROR IS OFF; stamps DISMISSED (line 4).
+17.4  s05 Orbit over Earth, the telescope, APRIL 24, 1990.
+21.6  s06 Star card: a sharp star spreads into a blur.
+24.2  s07 JUNE 21, 1990, stamp FLAW ANNOUNCED.
+27.3  s08 The schematic template: two mirrors and a lens on a frame, THE OPTICAL TEMPLATE, labels MIRROR, LENS, "reflective null corrector".
+33.1  s09 The measuring rod and the orange interferometer beam to the rod tip.
+37.1  s10 Close-up: dashed green target on the rod tip, TARGET: THE ROD TIP.
+40.7  s11 The cap with its chipped coating; the beam lands on the cap, red ring, LIKELY: THE BEAM HIT THE CAP.
+46.7  s12 Spacers slide in, the lens rises, ghost lens, 1.3 mm TOO FAR.
+51.5  s13 Mirror surface chart (schematic, error exaggerated): DESIGN vs AS POLISHED, TOO FLAT AT THE EDGE, stamp 10x THE LIMIT.
+57.8  s14 THE TEMPLATE: three green checks; THE TWO IT DISMISSED: two red crosses.
+60.7  s15 End card: ERROR FOUND, LIKELY CAUSE: THE BEAM HIT THE CAP; FAULTS FOUND: 2; NEXT FAULT: AN AIRLINER THAT RAN OUT OF FUEL IN MID-AIR, 1983.

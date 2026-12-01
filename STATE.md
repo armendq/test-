@@ -174,6 +174,8 @@ Pivot rules, applied from the day after the read:
 10. Real media (PLAYBOOK point 12): after at least 4 Where It Goes Shorts with real photos or footage and 4 without in the same period, compare median stayed-to-watch and median views at 48 hours. Keep real media if it wins or ties on stayed-to-watch, otherwise stop it and log why.
 
 Strategy log (decision and the rule behind it; numbers stay in the private project):
+- 2026-12-01 16:38 run, evening: gate 1 for the Fault Frame bank (7 cards), the FOOLED bank (7 cards) and the long-form 2 outline, with ChatGPT and Grok in one round; both agreed to the merged order. Killed: Citicorp, the bathtub hoax (both ranked them last). Fault Frame 2 (Hubble) built after gate 2 with both and scheduled for 2026-12-03 07:30; its end card names Gimli as episode 3. Adopted from gate 2: no "smoothest" superlative, sharp vs blurred star on frame 0, "optical template" in the voice with the technical name on screen, "likely" on the cap reflection in the voice, the tag and the end card, labels that tell the two dismissed tests apart, "was meant to bounce" (Grok). Rejected: adding the 1993 fix (word budget, and the series ends on the error found), Grok's last line "It passed the only test the team trusted" (ChatGPT scored the original 9 and asked to keep it), ChatGPT's longer rewrite of line 6. Rule: REVIEW.md gates 1 and 2.
+- 2026-12-01 16:38 run: Fault Frame voice pace measured: Alice at tempo 1.25 ran 154 words in 51.8 s this time (episode 1: 151 words, 62.2 s), so episode 2 took tempo 1.02 (60.6 s voice). The next run checks the voice length first and sets the tempo from the measured take, not from the last episode. Rule: FOOLED and Fault Frame length 58 to 64 s.
 - 2026-12-01 16:38 run (resumed 18:16): the 12:38 run had failed on the usage limit, so the CutSignal 19:00 slot was empty. Built Where It Goes 15 from WIG-B3 and scheduled it for 19:00 on time. Gate 2 with both reviewers (ChatGPT: fix first; Grok: build). Adopted: line 2 stakes from Grok ("Sweep them up wrong"), the examiner's line from ChatGPT so the rule is not given away at 18 s ("First, we find out how much of each note survived"), the tighter deliberate-damage line from both, "ash" replaced by "burned scraps" (ChatGPT: ash alone has no guaranteed value), the contrast last line from Grok, the form 5283 in the box and the headline HE MAILED HIS BURNED SAVINGS from ChatGPT, an on-screen NEXT card (ChatGPT: reason to come back 6.5). Rejected: removing Room 344A from the voice (the concrete destination is the series promise; Grok confirmed the fact), moving the deposit after the rules (story rules 5 and 6 put the reversal before the mechanism). Rule: REVIEW.md gate 2.
 - 2026-12-01 16:38 run: Where It Goes word range measured with ElevenLabs Matilda: 186 words ran 68.2 s at tempo 1.18, so the film lost 10 words and took tempo 1.2 (176 words, voice 61.3 s, film 63.8 s). From episode 16 plan 170 to 180 words for Where It Goes; the 55 to 65 s range wins over the word range. Rule: Strategy v3 story rule 1 ("loses words first, then a tempo of 1.2 at most").
 - 2026-12-01 16:38 run: the session's HOME is /root. The ElevenLabs key file belongs at $HOME/.config/elevenlabs.key; a copy under /home/claude is not read and the first voice take fell back to Kokoro. Rule: engine/tts.py reads ~/.config/elevenlabs.key.
@@ -301,7 +303,21 @@ True hoaxes and cons, told from the side of the people who believed them. Agreed
 |---|---|---|---|---|---|
 | 1 | The Moon hoax, The Sun, New York, 1835 | 2026-12-01 19:30 | both (Grok build, ChatGPT fix first; fixes adopted) | 163, 62.4 s | ElevenLabs George |
 
-Scenario bank (FOOLED). No card is reviewed yet: the next run drafts full REVIEW.md cards and runs gate 1 before building. Next round, in this order:
+Scenario bank (FOOLED). Gate 1 round of 2026-12-01 evening (16:38 run): scores ChatGPT / Grok / mean; both agreed to the merged order.
+
+| ID | Episode | Case | Score | Agreed changes | Verify first | Status |
+|---|---|---|---|---|---|---|
+| FD-CG | 2 (fixed by the ep 1 end card) | Cardiff Giant, Cardiff, New York, 1869 | 9.15 (9.3, 9.0) | the competing copy as the central reversal (ChatGPT); the acid aging and needle pores as the mechanism picture (Grok) | dig date, price, confession date, the copy; manufacturing details (both flagged): Chronicling America 1869, The Farmers' Museum | reviewed, open |
+| FD-K1 | 3 | Captain of Koepenick, 1906 | 8.75 (9.5, 8.0) | follow the soldiers obeying ever stranger orders; the treasury box leaving the town hall | 1906 newspapers, trial record | reviewed, open |
+| FD-P1 | 4 | Piltdown Man, 1912 to 1953 | 8.75 (9.0, 8.5) | open on the filed teeth under the test; decades of acceptance against the physical evidence | Natural History Museum, the 1953 Bulletin: the exact test sequence | reviewed, open |
+| FD-S1 | 5 | BBC spaghetti harvest, 1957 | 8.15 (8.8, 7.5) | | BBC archive | reviewed, open |
+| FD-PC | 6 | Princess Caraboo, Bristol, 1817 | 7.5 (8.5, 6.5) | one spoken line of the invented language | Gutch 1817, Bristol archives | reviewed, open |
+| FD-F1 | none | Feejee Mermaid, 1842 | 7.25 (7.5, 7.0) | documented victim stakes | 1842 newspapers | fix needed |
+| FD-B1 | none | Bathtub hoax, 1917 | 6.4 (6.8, 6.0) | both ranked it last | | killed |
+
+Next round (full card, then gate 1): the Dreadnought hoax, 1910 (ChatGPT 9.3 on the idea, asked to prioritize it).
+
+Earlier list (kept for the record):
 1. The Cardiff Giant, Cardiff, New York, 1869 (named on the end card of episode 1, so it goes first). Verify first: the dig date, the paid viewing, the gypsum confession, the rival copy. Sources: contemporary newspapers (Library of Congress Chronicling America), The Farmers' Museum, Cooperstown.
 2. The Captain of Koepenick, 1906 (a man in a bought uniform takes command of soldiers and a town hall).
 3. The BBC spaghetti harvest, 1 April 1957 (viewers asked how to grow spaghetti trees).
@@ -325,9 +341,23 @@ The Mistake That: one small engineering or design error, followed step by step t
 | Ep | Case | Slot | Gate 2 | Words, length | Voice |
 |---|---|---|---|---|---|
 | 1 | Mars Climate Orbiter, 1999 (pound-force seconds vs newton-seconds) | 2026-12-02 07:30 | both (Grok build, ChatGPT fix first; restructured: suspense first, mechanism last) | 151, 63.6 s | ElevenLabs Alice |
+| 2 | The Hubble mirror, 1990 (FF-H1; the measuring beam hit a chipped field cap, the lens sat 1.3 mm too far) | 2026-12-03 07:30 | both (Grok build, ChatGPT fix first, minor; fixes adopted) | 154, 63.5 s (voice 60.6 s, tempo 1.02: at 1.25 the take ran only 51.8 s) | ElevenLabs Alice |
 
-Scenario bank (Fault Frame). No card is reviewed yet: the next run drafts full REVIEW.md cards and runs gate 1 before building. Next round, in this order:
-1. The Hubble mirror, 1990 (named on the end card of episode 1, so it goes first). The mirror was polished precisely to the wrong shape because a lens in the test instrument (the reflective null corrector) sat 1.3 mm out of place; two other tests showed the error and were discounted. Source: The Hubble Space Telescope Optical Systems Failure Report (Allen Report), NASA TM-103443, November 1990.
+Scenario bank (Fault Frame). Gate 1 round of 2026-12-01 evening (16:38 run): scores ChatGPT / Grok / mean; both agreed to the merged order (ChatGPT: do not name Vasa on an end card until its evidence is cleared).
+
+| ID | Episode | Case | Score | Agreed changes | Verify first | Status |
+|---|---|---|---|---|---|---|
+| FF-H1 | 2 | Hubble mirror, 1990 | 9.5 (ChatGPT; fixed by the ep 1 end card) | no superlative, sharp vs blurred star on frame 0, "optical template" in the voice | done: Allen Report | used in episode 2 |
+| FF-G1 | 3 (named on the ep 2 end card: AN AIRLINER THAT RAN OUT OF FUEL IN MID-AIR, 1983) | Gimli Glider, Air Canada 143, 1983 | 9.15 (9.3, 9.0) | open on the fuel sheet filled with the wrong density number; make the hand calculation convincing before the wrong conversion; drop "fuel sheet says it's full" (ChatGPT flag) | Canada Board of Inquiry final report (1985): figures, altitude, injuries | reviewed, open |
+| FF-A5 | 4 | Ariane 5 flight 501, 1996 | 8.75 (9.0, 8.5) | show the 64-bit value overflowing the 16-bit slot as the rocket tips; why the backup unit failed the same way; the guidance loss time from the report (ChatGPT: about 30 s, not 37) | Inquiry Board report, July 1996 | reviewed, open |
+| FF-M1 | 5 | Millennium Bridge, London, 2000 | 8.25 (8.5, 8.0) | lock the steps into phase with the sway before the closure; qualify the synchronization explanation | Arup, Dallard et al. 2001 | reviewed, open |
+| FF-V1 | 6 | Vasa, 1628 | 8.15 (8.8, 7.5) | do not name it on an end card before the stability-test account is confirmed | Vasa Museum, 1628 inquiry | reviewed, open (evidence first) |
+| FF-T1 | none | Tacoma Narrows, 1940 | 7.5 (8.0, 7.0) | a clearer flutter picture | FWA report 1941 | fix needed |
+| FF-C1 | none | Citicorp Center, 1978 | 6.25 (7.0, 5.5) | both ranked it last | thin primary record | killed |
+
+Next round (full cards, then gate 1): SOHO 1998 (Grok; ChatGPT asked to prioritize it), Hyatt Regency walkways 1981 (ChatGPT 9.4 on the idea; deaths: careful, factual script), USS S-5 1920 (ChatGPT 9.1).
+
+Earlier note (kept): 1. The Hubble mirror, 1990 (named on the end card of episode 1, so it goes first). The mirror was polished precisely to the wrong shape because a lens in the test instrument (the reflective null corrector) sat 1.3 mm out of place; two other tests showed the error and were discounted. Source: The Hubble Space Telescope Optical Systems Failure Report (Allen Report), NASA TM-103443, November 1990.
 2. The Gimli Glider, Air Canada 143, 1983 (fuel in pounds vs kilograms).
 3. Ariane 5 flight 501, 1996 (a number too big for its box).
 4. The London Millennium Bridge wobble, 2000.
@@ -381,7 +411,7 @@ True trials of animals, one case per Short. Created 2026-12-01 on the owner's in
    - 2026-12-01, loop: the 900-pound star that the tree does not carry (a pipe runs down the center of the tree).
    - Opening rule for these three: long-form 1 opens on a night plaza with the lit tree tipping over, and episode 13 opened on a night road. The Shorts of 2026-12-01 and 2026-12-02 open on a different composition and palette (for example daylight, a close-up, the 1931 site in sepia).
    - 2026-12-02, standard ending, open loop or real reveal (the long-form before it ends on a twist): the first tree of 1931 (workers pooled their money, garlands from the tinfoil ends of blasting caps per Rockefeller Center, the men lined up beside it for their pay) or the price tag of zero dollars (the tree is donated). Add "The full story is in the video linked below."
-2. 2026-12-05 01:00 (deadline: the 2026-12-04 16:38 run; the 2026-12-01 16:38 run starts it): the letter to Santa. Working question: how to send a letter to Santa Claus, and where it goes. Candidate parts, each to verify against primary sources before use: USPS Operation Santa (since 1912, the adoption process, this year's dates), the reply-postmark programs, Canada Post's Santa address, Santa's main post office in Rovaniemi, Finland, the town of Santa Claus, Indiana. Build on new research and new scenes: episode 5 covered one fact of it as a Short. Not made for kids: write it for parents and curious adults. Skip any part without two solid sources. Follow `whereitgoes/lf01/README.md`.
+2. 2026-12-05 01:00 (deadline: the 2026-12-04 16:38 run; the 2026-12-01 16:38 run starts it): the letter to Santa. GATE 1 PASSED on 2026-12-01 evening (ChatGPT 7, Grok 7.5; both agreed to the merge). Agreed changes: follow ONE envelope through the whole film (no six separate postal stories); fold the 1912 history into the adoption chapter; working title "Where Letters to Santa Actually Go" (ChatGPT; Grok offered "What Happens to a Letter to Santa"); thumbnail words to test: "WHO READS THEM?"; no promise of adoption, and the USPS deadline stated as it stands without presenting it as open to every viewer, so the film stays useful after Christmas; Rovaniemi (Posti: letters from over 200 countries, to verify) and Santa Claus, Indiana stay only with verified figures. Next: research and the narration, then gate 2 before any voice. Working question: how to send a letter to Santa Claus, and where it goes. Candidate parts, each to verify against primary sources before use: USPS Operation Santa (since 1912, the adoption process, this year's dates), the reply-postmark programs, Canada Post's Santa address, Santa's main post office in Rovaniemi, Finland, the town of Santa Claus, Indiana. Build on new research and new scenes: episode 5 covered one fact of it as a Short. Not made for kids: write it for parents and curious adults. Skip any part without two solid sources. Follow `whereitgoes/lf01/README.md`.
 3. Candidate for a late-December slot, not locked: the Times Square ball drop (where the ball, the confetti and the wishes go). Search suggestions on 2026-11-29: "times square ball drop", "times square ball drop 2026".
 
 Next topics, in order. Each one is the aftermath of something the viewer did.
