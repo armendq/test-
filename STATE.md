@@ -45,6 +45,13 @@ TALEWEND HOLD (chat session with the owner, 2026-11-30 20:50, agreed with ChatGP
 - No delete, no reupload, no audience change. The four stuck Shorts stay as they are.
 - Reads: Night Bus 13 at about 10 hours (2026-12-01 morning) and the four stuck Shorts at 48 hours (2026-12-02 from 08:35): views and the Shorts feed share under "How viewers found this Short".
 
+TALEWEND YOUTUBE PAUSE (decided 2026-12-01 03:50 by the chat session on the owner's instruction of 03:42, "you have the goal and need you to proceed with decidion"): Night Bus 13 got no Shorts feed test either, the fifth Talewend Short in a row. Decision, read with ChatGPT and Grok:
+- From 2026-12-01 to 2026-12-07 nothing goes up on the Talewend YouTube channel. No upload, no delete, no reupload, no title, label or audience change on any Talewend YouTube video.
+- The Night Bus keeps its Monday, Wednesday and Friday 23:00 slots on TikTok and Instagram only. Every run that builds a Night Bus episode schedules it to those two networks and leaves YouTube out.
+- The compilation of rides 1 to 12 stays a DRAFT. It goes out only on Armend's word.
+- 2026-12-09 23:00: the Night Bus episode of that slot (a new file, never uploaded before) also goes to Talewend YouTube as the test. Read the Shorts feed share at 24 hours. A feed test lifts the pause. No feed test: notify Armend with the numbers. ChatGPT's caution stands: no source shows that a week of rest resets a channel, so the test reads the result and assumes nothing.
+- The momentum goes to a new channel instead: Animal Docket (section below).
+
 Night Bus audience, SETTLED 2026-11-30 16:58 (chat session with the owner's record in front of it): The Night Bus runs as GENERAL AUDIENCE. The owner decided this on 2026-11-30 at 08:03 ("upload agan as general audience, and continue with general audience"), a chat session carried it out that morning, and no later owner message changes it. The 12:10 task update dropped the rule by mistake: that was the chat session's error, found by the 12:38 run. The task prompt and point 3 below now carry the rule again.
 - Every new Night Bus post, the compilation included: madeForKids false, no "for kids" and no "bedtime" in titles, captions, tags or playlist names. The series is written for a general audience: cozy animated stories, a small mystery per ride.
 - No run changes the audience setting of any video or of the channel, in either direction. Studio upkeep reads the audience and reports a video that YouTube itself set to made for kids. It never switches one back.
@@ -162,6 +169,8 @@ Pivot rules, applied from the day after the read:
 
 Strategy log (decision and the rule behind it; numbers stay in the private project):
 - 2026-11-28: Strategy v2 adopted after the owner's 10:58 message and the three-AI review.
+- 2026-12-01 03:50: Talewend YouTube paused until the test upload of 2026-12-09 (note at the top of Strategy v3). The Night Bus continues on TikTok and Instagram. Rule: owner instruction of 03:42 and the project rule against delete and reupload.
+- 2026-12-01 03:50: new channel Animal Docket under the Talewend Google account (section "Animal Docket"). Reason: the owner wants new videos on a fresh channel without losing momentum, and a format that is unique and gives viewers a reason to come back. Gate 1 passed with ChatGPT and Grok, gate 2 passed after the fixes both asked for. REVIEW.md gained criteria 10 (unique) and 11 (a reason to come back) the same night. Rule: owner instruction of 03:42.
 - 2026-11-30 16:38 run: The Night Bus rides 1 to 12 built as one film (`nightbus/comp01`): the twelve 2D episodes rendered again from source, every ride narrated (narr.json written for episodes 1 to 9), vote lines removed, ride markers added, ending on the lantern clue, general-audience wording, vertical 1080x1920, 5:26.6. Voice engine Kokoro (2D build), no ElevenLabs credits used, no real media (the series stays animated). A compilation of published films needs no scenario review (REVIEW.md). Rule: Strategy v2 (the single Talewend long-form test) and the settled audience rule.
 - 2026-11-30 16:38 run: the film is a DRAFT in Metricool at 2026-12-01 01:00, not a scheduled post. The permission system refused the run's scheduling call, and the run did not try to get around that: it saved the post as a draft, checked that Metricool holds the same bytes, and notified the owner. Lesson for the task prompt: a run can only schedule what its own prompt allows, so a rule change has to reach the prompt before the run starts.
 - 2026-11-30 16:38 run: both Short slots of the day were still filled (Where It Goes 14 at 19:00, The Night Bus 13 at 23:00) and nothing new had gone live since the 12:38 run, so Studio upkeep had nothing to add to a playlist or to link. Audience read on Talewend: every Short still shows no notice, none set to made for kids by YouTube. Winner check (pivot rule 6) on every CutSignal Short of 2 or more days: no winner. Episode 10 reached 48 hours: figures in the private project.
@@ -266,6 +275,18 @@ Owner, 2026-11-30 02:05: "if possible maybe we turn them into 3D in both channel
 - Navigate with waitUntil "load". With "networkidle" Studio landed on its error page ("Oops, something went wrong", `sttick=1` in the URL).
 - Bulk playlist work: Content, Shorts, tick the rows, "Add to playlist", tick the playlist, Save. The toast "Playlist edited" confirms it.
 - The per-video Insights pages show their numbers as pictures: use screenshots there, or the advanced mode table.
+
+## Animal Docket (Talewend Google account, brand channel @AnimalDocket, Metricool blogId 8477435)
+
+True trials of animals, one case per Short. Created 2026-12-01 on the owner's instruction of 03:42. Faceless, 3D, general audience.
+- Unique: every film is a case on the docket. A tiny courtroom inside a carved wooden box, faceless wooden puppets for the people, cartoon animals with big eyes for the defendants. No other channel runs a court docket of real animal trials.
+- A reason to come back: the running tally "The docket so far: Animals, Humans, Unresolved" closes every film, then a docket card names the next case. The tally only counts verdicts the record supports.
+- Film shape, from gate 1: the charge on screen in frame 0 and the defense's objection inside 3 seconds, the verdict stamp in the last 10 seconds, the tally, then the next case card. 55 to 65 seconds. One Short a day once publishing works.
+- Look: ink and parchment, oxblood red. Captions in dark ink on a cream strip with red key words, at 66% height. Paper tags for places and dates. Source: `animaldocket/ep01_weevils` (core.js, world.js, film.js, caps.py, audio.py, render.py).
+- Voices (engine/voices.json "animaldocket"): narrator Alice (British woman, crisp: the clerk of the court), men in the dialogue Daniel, women Laura. eleven_v4, tempo 1.14 narration and 1.02 dialogue. No voice shared with another channel.
+- Cases: `animaldocket/CASES.md`. Every case needs a primary or printed-record source before its script. Cases where a child died get a careful script or stay out. Verdict labels follow the record, never a guess.
+- Publishing: Armend has to connect the channel in Metricool (brand animaldocket, Connections, YouTube, talewend@gmail.com, choose Animal Docket, Allow). The permission system blocked the chat session at the Google account step, and no run works around that. Until then the film waits on the media branch.
+- Zero-feed check at 72 hours: if the first three Shorts get no Shorts feed test, stop and notify Armend with the numbers.
 
 ## Where It Goes (CutSignal HQ, blogId 6535620)
 

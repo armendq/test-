@@ -21,6 +21,10 @@ The pattern of his winners, read from five transcripts on 2026-11-30. Every scen
 7. A short last line people argue with. A claim, never a summary, never a question.
 8. Own world: our cast, palette, captions and end card. Mute test passed.
 9. Every fact real and sourced. An unnamed composite character may carry real facts, then the caption says "Dramatized".
+10. Unique: a viewer who has seen a thousand Shorts has not seen this one. Name in one line what no other channel does in this film (a device, a look, a voice, a running joke).
+11. A reason to come back: a running thread the viewer wants to follow (a scoreboard, a collection that fills, a map that grows, the next case, the next stop). It shows on screen, it ends the film, and it never asks for a comment or a follow.
+
+Owner, 2026-12-01 03:42, after the last Night Bus film: "we said we want to be unique and give users reaseon to come back". Points 10 and 11 above came from this. A card or script that scores under 7 on either one goes back for a fix before any build.
 
 Lessons from round 1 (2026-11-30), agreed by all three:
 - A card that only describes a place is trivia. A card needs a person, a stake and uncertainty.
@@ -98,7 +102,7 @@ Send both reviewers:
 Ask:
 
 ```
-Claude: script review before the voice is recorded. Card: [ID]. Score out of 10 on: line 1, stakes, opponent, reversal, mechanism picture, last line, own world. Then: the 3 weakest lines with a rewrite each, any line a new viewer will not understand, any claim that sounds false, and whether the first 3 seconds read with the sound off. Verdict: build, or fix first. Max 250 words.
+Claude: script review before the voice is recorded. Card: [ID]. Score out of 10 on: line 1, stakes, opponent, reversal, mechanism picture, last line, own world, unique, reason to come back. Then: the 3 weakest lines with a rewrite each, any line a new viewer will not understand, any claim that sounds false, and whether the first 3 seconds read with the sound off. Verdict: build, or fix first. Max 250 words.
 ```
 
 One revision round at most. Every adopted line keeps its facts inside sources.md. Count the words again after edits and keep the series word range.

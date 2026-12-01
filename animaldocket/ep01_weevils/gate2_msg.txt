@@ -1,0 +1,36 @@
+Claude: gate 2, script review before the build. New channel Animal Docket (YouTube, created this morning under the Talewend Google account), Case 001: The people of St. Julien v. the weevils, 1545 and 1587. 3D cartoon. Own world: a tiny courtroom inside a carved wooden box, faceless wooden puppets in robes for the humans, cartoon animal defendants, ink and parchment palette with oxblood red, a red verdict stamp, a running tally and the next case's docket card at the end.
+Title: Villagers Sued Beetles. The Beetles Got a Lawyer.
+Words: 162. Voice measured: 63.5 s with ElevenLabs. Narrator proposal: Alice, a crisp British woman, as the clerk of the court; Daniel, a British man, speaks the lawyer's lines. Other channels use: Odd Postcards a young American man, Where It Goes a warm American woman, The Night Bus a warm British man.
+NARRATION
+1 A village sued a swarm of beetles, and the beetles got a lawyer.
+2 St. Julien, in the Alps, 1587. The beetles are eating the vineyards.
+3 The village wants the church court to curse them out of the vines.
+4 [MAN, dialogue, the beetles' lawyer] "My clients were created before you. Every green herb was given to them."
+5 Their lawyer, quoting Genesis.
+6 It's the second trial. The first, in 1545, ended in prayers, and the beetles left.
+7 Now they're back. So the village offers them a field of their own.
+8 In writing, with a seal. One condition: in a war, people can hide there too.
+9 Then an army marches through, and the trial waits.
+10 [MAN, dialogue, the beetles' lawyer] "We refuse. The land is sterile."
+11 The judge sends experts to inspect the field.
+12 Church courts ran plagues like lawsuits: a summons, a lawyer for the insects, then a curse if they lost.
+13 But this verdict, nobody knows. The last page was destroyed, by rats or bugs.
+14 The defendants may have eaten their own verdict.
+BEATS (second: frame)
+0.0 Frame 0: a carved wooden box stands open; inside, a tiny courtroom. A cluster of green beetles with big eyes sits on the defendants' bench. A charge card pinned on the lid: "CASE 001. ST. JULIEN v. THE BEETLES. Charge: eating the vineyards." A faceless wooden puppet in a black robe stands for the defense. Caption line 1.
+4.1 The camera rises out of the box over a paper Alpine valley: terraced vines, a church, beetles swarming the leaves. Label "St. Julien, 1587".
+9.6 The bishop's court: an empty high chair, a scroll "EXCOMMUNICATION" with red wax waiting, the village advocate pointing at the beetles.
+13.1 The defense puppet rises and speaks (dialogue). An open book glows, the beetles nod.
+18.3 Label "Genesis 1" on the book.
+20.6 Calendar leaves flip back to 1545: candles, a procession around the vines, the beetles fly off. Label "1545: prayers".
+26.8 Back to 1587: the beetles land again. The village advocate unrolls a map of a field.
+30.7 A wax seal thumps onto the deed. Small label "in war, people can hide here".
+36.5 Toy soldiers march across the box through a paper mountain pass. The judge's gavel hangs in the air, a clock spins.
+40.0 Defense line: a beetle tastes a dry grass blade and spits. Label "sterile".
+43.2 Two puppet experts with magnifying glasses walk out to the field.
+46.0 Mechanism: four icons stamp onto parchment in a row: summons, a lawyer for the insects, verdict, curse (bell, book, candle).
+53.1 The record book opens to its last page: chewed holes, a tail slips out of frame. Label "last page: destroyed".
+59.1 A beetle sits on the open book with crumbs around it. Last line.
+61.9 A red stamp slams down: "UNRESOLVED". Tally: "Animals 0. Humans 0. Unresolved 1." Docket card: "NEXT: CASE 002. The field mice of Stelvio, 1519." Holds 1.5 s.
+SOURCE: E. P. Evans, The Criminal Prosecution and Capital Punishment of Animals (1906), pp. 37 to 50, retelling the 29-folio trial record from the archives of St. Julien, printed by Leon Menabrea in 1846. Every line maps to a passage: insects defended by appointed advocates in 1545 and 1587; the 1546 proclamation of prayers, after which the insects disappeared; the 1587 defense argument that animals were created before man and given every green herb; the village offer of a field (La Grand Feisse) by sealed deed of 29 June 1587, reserving the right to take refuge there in war; troops of the Duke of Savoy crossing Mt Cenis delayed the trial; the insects' procurator refused the land as sterile; the judge appointed experts; "the last page of the records has been destroyed by rats or bugs of some sort". The two spoken lines paraphrase the record's arguments, not verbatim quotes; the caption says so.
+YOUR JOB, max 250 words. Score out of 10 on: line 1, stakes, opponent, reversal, mechanism picture, last line, own world, unique, reason to come back. Then: the 3 weakest lines with a rewrite each (stay at 165 words or fewer), any line a new viewer will not understand, any claim that sounds false, whether the first 3 seconds read with the sound off, and the narrator: keep Alice, or a different voice type, and why. Verdict: build, or fix first. Do not flatter.
