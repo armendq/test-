@@ -37,7 +37,7 @@ The owner asked for three posts a day on both channels through 2026-11-28. On 20
 
 Read this section first. It replaces the Shorts rules of Strategy v2 and of the run prompt where they differ (24-second explainers, the trailer rule, the loop test, the ending rotation). The long-form rules, the target curve, the scorecard and the pivot rules of Strategy v2 stay.
 
-REVIEW GATES (owner rule, 2026-11-30 16:39): "please discuss with grok and chatgpt all scenarios before you create anything, ask them to review, evaluate, rank, suggest changes, think about the goal to reach similar as ricks videos". No film gets built from a scenario ChatGPT and Grok have not reviewed. Gate 1: build only from a scenario marked reviewed in a scenario bank (Where It Goes and The Night Bus: section "Scenario bank" below. Odd Postcards: droppedpin/STATE.md). Gate 2: the finished script with its timed visual beats goes to both before the voice is recorded. Long-form outlines pass gate 1 too. The method, the card format, the prompts and the browser steps are in `REVIEW.md`. Read it before any build.
+REVIEW GATES (owner rule, 2026-11-30 16:39): "please discuss with grok and chatgpt all scenarios before you create anything, ask them to review, evaluate, rank, suggest changes, think about the goal to reach similar as ricks videos". No film gets built from a scenario ChatGPT and Grok have not reviewed. Gate 1: build only from a scenario marked reviewed in a scenario bank (Where It Goes: section "Scenario bank" below. FOOLED and Fault Frame: their own sections. Odd Postcards: droppedpin/STATE.md). Gate 2: the finished script with its timed visual beats goes to both before the voice is recorded. Long-form outlines pass gate 1 too. The method, the card format, the prompts and the browser steps are in `REVIEW.md`. Read it before any build.
 
 TALEWEND HOLD (chat session with the owner, 2026-11-30 20:50, agreed with ChatGPT and Grok): four of the six Night Bus files uploaded again on the morning of 2026-11-30 never entered the Shorts feed (numbers in the private project, doc studio-ops-2026-11-30-talewend-diagnosis). The channel shows no strike and no notice, and two films of the same batch got a normal feed test. Both reviewers rank the rapid delete and reupload of identical files as the first suspect. Until three uploads in a row get a Shorts feed test:
 - One upload a day at most on Talewend, of any kind. Night Bus 13 goes out alone on 2026-11-30 23:00 as the clean test (a new file that was never uploaded).
@@ -45,12 +45,18 @@ TALEWEND HOLD (chat session with the owner, 2026-11-30 20:50, agreed with ChatGP
 - No delete, no reupload, no audience change. The four stuck Shorts stay as they are.
 - Reads: Night Bus 13 at about 10 hours (2026-12-01 morning) and the four stuck Shorts at 48 hours (2026-12-02 from 08:35): views and the Shorts feed share under "How viewers found this Short".
 
-TALEWEND YOUTUBE PAUSE (decided 2026-12-01 03:50 by the chat session on the owner's instruction of 03:42, "you have the goal and need you to proceed with decidion"): Night Bus 13 got no Shorts feed test either, the fifth Talewend Short in a row. Decision, read with ChatGPT and Grok:
+TALEWEND ORDER OF 2026-12-01 14:54 (owner): "the animal docket is shit ... you need to find another niche for the new channel on telewend, and I need you to resume posting on telewend channel ... post on daily bases great series, we need to get on the same approach we are doing for oddpostcards, and ricks vides did in all our channels. Think deep and act with agreement with gork and chatgpt." Decided the same afternoon with ChatGPT and Grok (gate 1, seven candidate series, each scored alone, then the merged order with no objection from either; full answers in the private project, doc scenario-review-log):
+- Talewend: FOOLED replaces The Night Bus. One Short a day at 19:30 Budapest on Instagram, TikTok and YouTube. The Talewend YouTube pause below is LIFTED by this order. Section "FOOLED" below.
+- The second channel on the Talewend Google account becomes Fault Frame (series The Mistake That), renamed in Studio on 2026-12-01 (name Fault Frame, handle @TheFaultFrame because @FaultFrame and @FaultFrameHQ were taken, new description, the weevil banner and picture removed). One Short a day at 07:30 Budapest, YouTube only. Animal Docket Case 001 is set to Private (not deleted). Section "Fault Frame" below.
+- The first seven days keep the two uploads of the account 12 hours apart (Fault Frame 07:30, FOOLED 19:30), then review.
+- Likely cause of the zero feed: the talewend Google account showed "age not confirmed" until the owner confirmed it on 2026-12-01 11:34. Animal Docket Case 001 went up before that. A hypothesis, read on 2026-12-03 with FOOLED 1 and Fault Frame 1.
+
+TALEWEND YOUTUBE PAUSE, LIFTED on 2026-12-01 14:54 by the owner's order above (kept for the record; decided 2026-12-01 03:50 by the chat session on the owner's instruction of 03:42, "you have the goal and need you to proceed with decidion"): Night Bus 13 got no Shorts feed test either, the fifth Talewend Short in a row. Decision, read with ChatGPT and Grok:
 - From 2026-12-01 to 2026-12-07 nothing goes up on the Talewend YouTube channel. No upload, no delete, no reupload, no title, label or audience change on any Talewend YouTube video.
 - The Night Bus keeps its Monday, Wednesday and Friday 23:00 slots on TikTok and Instagram only. Every run that builds a Night Bus episode schedules it to those two networks and leaves YouTube out.
 - The compilation of rides 1 to 12 stays a DRAFT. It goes out only on Armend's word.
 - 2026-12-09 23:00: the Night Bus episode of that slot (a new file, never uploaded before) also goes to Talewend YouTube as the test. Read the Shorts feed share at 24 hours. A feed test lifts the pause. No feed test: notify Armend with the numbers. ChatGPT's caution stands: no source shows that a week of rest resets a channel, so the test reads the result and assumes nothing.
-- The momentum goes to a new channel instead: Animal Docket (section below).
+- The momentum goes to a new channel instead: Animal Docket (section below; renamed Fault Frame on 2026-12-01).
 
 Night Bus audience, SETTLED 2026-11-30 16:58 (chat session with the owner's record in front of it): The Night Bus runs as GENERAL AUDIENCE. The owner decided this on 2026-11-30 at 08:03 ("upload agan as general audience, and continue with general audience"), a chat session carried it out that morning, and no later owner message changes it. The 12:10 task update dropped the rule by mistake: that was the chat session's error, found by the 12:38 run. The task prompt and point 3 below now carry the rule again.
 - Every new Night Bus post, the compilation included: madeForKids false, no "for kids" and no "bedtime" in titles, captions, tags or playlist names. The series is written for a general audience: cozy animated stories, a small mystery per ride.
@@ -162,7 +168,7 @@ Pivot rules, applied from the day after the read:
 5. Below 50% of the curve on subscribers or hours on two Sundays in a row: change the topic family or the format, chosen with the Sunday ChatGPT and Gemini consult.
 6. Winners: a long-form with twice the channel median watch hours at 7 days gets two follow-ups on its angle and three trailer Shorts. A Short past 10,000 views or 3 times the median gets two follow-ups.
 7. Talewend on 2026-12-13: under 100 long-form watch hours and under 30 subscribers means The Night Bus pauses after a closing episode, and its capacity moves to CutSignal.
-7b. Early check on 2026-12-03 (12:38 run): the last four Night Bus Shorts got no YouTube distribution in their first day or more, cause unknown. If the 2026-11-30 episode and the 2026-12-01 compilation each sit under 50 YouTube views at 48 hours, apply rule 7 that day. Otherwise wait for 2026-12-13.
+7b. (Superseded by the order of 2026-12-01 14:54: The Night Bus ended. On 2026-12-03 the run reads FOOLED 1 and Fault Frame 1 instead.) Early check on 2026-12-03 (12:38 run): the last four Night Bus Shorts got no YouTube distribution in their first day or more, cause unknown. If the 2026-11-30 episode and the 2026-12-01 compilation each sit under 50 YouTube views at 48 hours, apply rule 7 that day. Otherwise wait for 2026-12-13.
 8. 2027-01-10: under 450 subscribers or under 1,600 hours means the ad tier before 2027-02-01 is out of reach. Keep two long-forms a week at full quality toward the new bar (1,000 subscribers plus 8,000 hours), cut the rest, notify the owner.
 9. 90% of the full tier (900 subscribers and 3,600 hours): notify the owner to turn on 2-Step Verification and link AdSense, so the application goes in the day both thresholds are met.
 10. Real media (PLAYBOOK point 12): after at least 4 Where It Goes Shorts with real photos or footage and 4 without in the same period, compare median stayed-to-watch and median views at 48 hours. Keep real media if it wins or ties on stayed-to-watch, otherwise stop it and log why.
@@ -170,6 +176,7 @@ Pivot rules, applied from the day after the read:
 Strategy log (decision and the rule behind it; numbers stay in the private project):
 - 2026-11-28: Strategy v2 adopted after the owner's 10:58 message and the three-AI review.
 - 2026-12-01 03:50: Talewend YouTube paused until the test upload of 2026-12-09 (note at the top of Strategy v3). The Night Bus continues on TikTok and Instagram. Rule: owner instruction of 03:42 and the project rule against delete and reupload.
+- 2026-12-01 14:54 to 16:10 (chat session): owner order of 14:54. Talewend YouTube pause lifted, The Night Bus ended, FOOLED starts on Talewend (19:30, three networks), Animal Docket renamed Fault Frame (07:30, YouTube only). Gate 1 with ChatGPT and Grok for both series, gate 2 for both first episodes. FOOLED 1 and Fault Frame 1 built and scheduled. Rule: owner order of 14:54 and REVIEW.md.
 - 2026-12-01 03:50: new channel Animal Docket under the Talewend Google account (section "Animal Docket"). Reason: the owner wants new videos on a fresh channel without losing momentum, and a format that is unique and gives viewers a reason to come back. Gate 1 passed with ChatGPT and Grok, gate 2 passed after the fixes both asked for. REVIEW.md gained criteria 10 (unique) and 11 (a reason to come back) the same night. Rule: owner instruction of 03:42.
 - 2026-11-30 16:38 run: The Night Bus rides 1 to 12 built as one film (`nightbus/comp01`): the twelve 2D episodes rendered again from source, every ride narrated (narr.json written for episodes 1 to 9), vote lines removed, ride markers added, ending on the lantern clue, general-audience wording, vertical 1080x1920, 5:26.6. Voice engine Kokoro (2D build), no ElevenLabs credits used, no real media (the series stays animated). A compilation of published films needs no scenario review (REVIEW.md). Rule: Strategy v2 (the single Talewend long-form test) and the settled audience rule.
 - 2026-11-30 16:38 run: the film is a DRAFT in Metricool at 2026-12-01 01:00, not a scheduled post. The permission system refused the run's scheduling call, and the run did not try to get around that: it saved the post as a draft, checked that Metricool holds the same bytes, and notified the owner. Lesson for the task prompt: a run can only schedule what its own prompt allows, so a rule change has to reach the prompt before the run starts.
@@ -276,7 +283,59 @@ Owner, 2026-11-30 02:05: "if possible maybe we turn them into 3D in both channel
 - Bulk playlist work: Content, Shorts, tick the rows, "Add to playlist", tick the playlist, Save. The toast "Playlist edited" confirms it.
 - The per-video Insights pages show their numbers as pictures: use screenshots there, or the advanced mode table.
 
-## Animal Docket (Talewend Google account, brand channel @AnimalDocket, Metricool blogId 8477435)
+## FOOLED (Talewend, Metricool blogId 8346815, from 2026-12-01)
+
+True hoaxes and cons, told from the side of the people who believed them. Agreed with ChatGPT and Grok on 2026-12-01 (gate 1 means: FOOLED 8.75 for Talewend). Faceless, 3D, general audience.
+- Unique: a newsprint world. Burgundy and ivory, ink-engraving cutout figures acting in a 3D city of printed paper, pop-up pages, an EXPOSED stamp. No other channel tells hoaxes from the victim's chair.
+- A reason to come back: the end card shows the EXPOSED stamp, the counter "HOAXES EXPOSED: n" and a "NEXT EDITION" card that names the next case. The next episode MUST be that case. A card never names a case that failed verification.
+- Rules: only cases with contemporary records (newspapers, letters, court or museum records). No Eiffel Tower sale (records too thin). No identifiable real people on screen: unnamed dramatized figures carry the story, and the caption says "Dramatized". Never claim numbers of believers no source gives.
+- Film shape: the odd belief in frame 0 with a headline card, stakes in line 2, the proof turning against it in the second half ("But look at the proof"), the mechanism of the con as a picture, a short arguable last line, end card about 3 s. 150 to 170 words, 58 to 64 s.
+- Look and captions: core.js of `talewend/fooled_ep01_moon` (white type on a burgundy bar at 0.62 of the height, gold key words). Voice: engine/voices.json "fooled" (George, warm British storyteller, tempo about 1.17).
+- Publishing: 19:30 Budapest, Instagram (REEL), TikTok (isAigc true) and YouTube (short, EDUCATION, madeForKids false). Hashtag #fooled. Playlist "Fooled: true hoaxes".
+
+| Ep | Case | Slot | Gate 2 | Words, length | Voice |
+|---|---|---|---|---|---|
+| 1 | The Moon hoax, The Sun, New York, 1835 | 2026-12-01 19:30 | both (Grok build, ChatGPT fix first; fixes adopted) | 163, 62.4 s | ElevenLabs George |
+
+Scenario bank (FOOLED). No card is reviewed yet: the next run drafts full REVIEW.md cards and runs gate 1 before building. Next round, in this order:
+1. The Cardiff Giant, Cardiff, New York, 1869 (named on the end card of episode 1, so it goes first). Verify first: the dig date, the paid viewing, the gypsum confession, the rival copy. Sources: contemporary newspapers (Library of Congress Chronicling America), The Farmers' Museum, Cooperstown.
+2. The Captain of Koepenick, 1906 (a man in a bought uniform takes command of soldiers and a town hall).
+3. The BBC spaghetti harvest, 1 April 1957 (viewers asked how to grow spaghetti trees).
+4. Piltdown Man, 1912 to 1953 (a skull that fooled science for 40 years).
+5. The Feejee Mermaid, 1842.
+6. Princess Caraboo, Bristol, 1817.
+7. The bathtub history hoax, 1917.
+8. The forged diaries bought by a magazine, 1983 (books only on screen, no person).
+
+## Fault Frame (Talewend Google account, channel UCnveqejqnD4k8-N2uydqY4A, handle @TheFaultFrame, Metricool blogId 8477435)
+
+The Mistake That: one small engineering or design error, followed step by step to its giant result, from primary investigation reports. Renamed from Animal Docket on 2026-12-01 on the owner's order of 14:54 (gate 1 means: The Mistake That 9.25 for the second channel; the name came from ChatGPT). Faceless, 3D, general audience.
+- Unique: a blueprint world. Graphite and electric orange, a blueprint grid over every shot, miniature models on a bench, exploded diagrams, a height ruler and paper tags. The error is shown as a picture, never just named.
+- A reason to come back: the end card shows the ERROR FOUND stamp with the two things that did not match, the counter "FAULTS FOUND: n" and a "NEXT FAULT" card that names the next case. The next episode MUST be that case.
+- Rules: every number from the official investigation report or an equal primary source, with its unit and date. No dollar figures without a primary source. Schematic drawings say "schematic, not to scale" in the caption. Cases with deaths get a careful, factual script, no dramatized victims. The opponent is the mistake itself, never an invented villain.
+- Film shape (gate 2 of episode 1): the problem in frame 0 (the thing on its wrong path with a headline card), stakes and the limit next, then the warnings and missed chances as suspense, the loss, and only then the mechanism (the last third). End on a short claim. 150 to 170 words, 58 to 64 s including a 2.5 to 3 s end card.
+- Look and captions: `faultframe/ep01_mco` (core.js: white type on a graphite bar with orange rules and orange key words at 0.62 of the height; film.js: grid2d, ruler, stamp, makeOrbiter, terminals, tape, endCard). Voice: engine/voices.json "faultframe" (Alice, crisp British, tempo 1.25 in episode 1: 1.14 ran 73 s for 171 words).
+- Publishing: 07:30 Budapest, YouTube only (short, SCIENCE_TECHNOLOGY, madeForKids false). Hashtag #faultframe. Playlist: rename "Animal Docket: Every Case in Order" to "Fault Frame: every fault in order".
+- Banner and profile picture: removed on 2026-12-01, none uploaded yet (the server browser has no file upload). Studio shows the default images.
+
+| Ep | Case | Slot | Gate 2 | Words, length | Voice |
+|---|---|---|---|---|---|
+| 1 | Mars Climate Orbiter, 1999 (pound-force seconds vs newton-seconds) | 2026-12-02 07:30 | both (Grok build, ChatGPT fix first; restructured: suspense first, mechanism last) | 151, 63.6 s | ElevenLabs Alice |
+
+Scenario bank (Fault Frame). No card is reviewed yet: the next run drafts full REVIEW.md cards and runs gate 1 before building. Next round, in this order:
+1. The Hubble mirror, 1990 (named on the end card of episode 1, so it goes first). The mirror was polished precisely to the wrong shape because a lens in the test instrument (the reflective null corrector) sat 1.3 mm out of place; two other tests showed the error and were discounted. Source: The Hubble Space Telescope Optical Systems Failure Report (Allen Report), NASA TM-103443, November 1990.
+2. The Gimli Glider, Air Canada 143, 1983 (fuel in pounds vs kilograms).
+3. Ariane 5 flight 501, 1996 (a number too big for its box).
+4. The London Millennium Bridge wobble, 2000.
+5. Citicorp Center, 1978 (quartering winds and bolted joints).
+6. The Vasa, 1628.
+7. Tacoma Narrows Bridge, 1940.
+
+## Animal Docket (RETIRED on 2026-12-01 14:54; the channel is now Fault Frame)
+
+Kept for the record. Case 001 is Private, not deleted. Source stays in `animaldocket/`.
+
+The Animal Docket notes as they stood:
 
 True trials of animals, one case per Short. Created 2026-12-01 on the owner's instruction of 03:42. Faceless, 3D, general audience.
 - Unique: every film is a case on the docket. A tiny courtroom inside a carved wooden box, faceless wooden puppets for the people, cartoon animals with big eyes for the defendants. No other channel runs a court docket of real animal trials.
@@ -349,7 +408,7 @@ Name the famous place or ritual in the first caption and show it in frame 0. Kee
 
 Skip a topic if the research does not give two solid sources. Pick the next one.
 
-## The Night Bus (Talewend, blogId 8346815)
+## The Night Bus (Talewend, blogId 8346815): ENDED on 2026-12-01 14:54, replaced by FOOLED
 
 | Ep | Passenger | Posted | File | Cliffhanger and vote |
 |---|---|---|---|---|

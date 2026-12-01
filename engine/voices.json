@@ -77,5 +77,47 @@
    "dialogue_f": "bf_alice",
    "speed": 1.1
   }
+ },
+ "fooled": {
+  "narrator": "el:JBFqnCBsd6RMkjVDRZzb",
+  "narrator_name": "George (male, warm, British)",
+  "dialogue": "el:pFZP5JQG7iQjIQuC4Bku",
+  "dialogue_f": "el:pFZP5JQG7iQjIQuC4Bku",
+  "dialogue_f_name": "Lily",
+  "dialogue_m": "el:pqHfZKP75CvOlQylNhV4",
+  "dialogue_m_name": "Bill",
+  "model": "eleven_v4",
+  "speed": 1.0,
+  "tempo": 1.12,
+  "kokoro": {
+   "narrator": "bm_george",
+   "dialogue": "bf_emma",
+   "dialogue_f": "bf_emma",
+   "dialogue_m": "bm_fable",
+   "speed": 0.95
+  },
+  "tempo_dialogue": 1.02,
+  "note": "Talewend series FOOLED (from 2026-12-01): the channel narrator George, faster than the Night Bus."
+ },
+ "faultframe": {
+  "narrator": "el:Xb7hH8MSUJpSbSDYk0k2",
+  "narrator_name": "Alice (female, crisp, British)",
+  "dialogue": "el:onwK4e9ZLuTAKqWW03F9",
+  "dialogue_m": "el:onwK4e9ZLuTAKqWW03F9",
+  "dialogue_m_name": "Daniel",
+  "dialogue_f": "el:FGY2WhTYpPnrIDTdsKH5",
+  "dialogue_f_name": "Laura",
+  "model": "eleven_v4",
+  "speed": 1.0,
+  "tempo": 1.14,
+  "tempo_dialogue": 1.02,
+  "kokoro": {
+   "narrator": "bf_isabella",
+   "dialogue": "bm_lewis",
+   "dialogue_m": "bm_lewis",
+   "dialogue_f": "bf_alice",
+   "speed": 1.1
+  },
+  "note": "Second Talewend-account channel, renamed from Animal Docket on 2026-12-01: The Mistake That series."
  }
 }

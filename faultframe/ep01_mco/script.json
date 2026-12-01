@@ -1,0 +1,17 @@
+[
+ "This spacecraft is diving too low over Mars, and Earth's math says it's safe.",
+ "September 1999. NASA's Mars Climate Orbiter should pass 226 kilometers up.",
+ "Below 80, it won't survive.",
+ "Navigators saw signs it was drifting closer. Nobody resolved it.",
+ "A fifth course correction was discussed. It never happened.",
+ "Last estimate: 110 kilometers. Above the limit.",
+ "The engine fires, the orbiter slips behind Mars, and it never calls back.",
+ "The error lived in ground software called Small Forces.",
+ "Each time small thrusters fired, it logged the push.",
+ "Navigation read those numbers as newton-seconds. They were pound-force seconds.",
+ "One pound-force is 4.45 newtons, so each push counted at under a quarter of its size.",
+ "And a one-sided solar panel made those pushes 10 to 14 times more frequent than expected.",
+ "The real path sank lower than the computed one.",
+ "Later reconstruction: about 57 kilometers.",
+ "A number without its unit is a guess."
+]

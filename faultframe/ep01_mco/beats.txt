@@ -1,0 +1,17 @@
+FAULT FRAME 1, Mars Climate Orbiter 1999. Final shots after gate 2 (suspense first, mechanism last). Times from timing.json.
+0.0   s01 Frame 0: the orbiter (gold box, ONE solar wing, dish) on its path toward Mars, white dashed PLANNED and orange ACTUAL paths, red danger band, card "LOST TO ONE WRONG UNIT", Earth tag "EARTH'S MATH: SAFE".
+4.85  s02 Wide: SEPTEMBER 1999, PLANNED 226 km, height ruler slides in.
+11.15 s03 SURVIVAL LIMIT 80 km, red band pulses.
+13.5  s04 NAVIGATION terminal: tracking dots drift closer, DRIFTING CLOSER, stamp UNRESOLVED.
+17.5  s05 Card COURSE CORRECTION 5 (TCM-5, discussed verbally), stamp NOT DONE.
+20.85 s06 Blue dashed computed path, LAST ESTIMATE 110 km, ABOVE THE LIMIT.
+24.85 s07 Orbit insertion burn, the orbiter slips behind Mars, signal bars drop, LOSS OF SIGNAL 09:04:52 UTC.
+29.55 s08 SMALL FORCES terminal, GROUND SOFTWARE.
+32.75 s09 Exploded model on the bench, small thrusters puff, EVERY PUSH LOGGED.
+35.95 s10 Tape from SMALL FORCES to NAVIGATION: EXPECTS N-s, SENDS lbf-s, stamp ERROR FOUND.
+40.95 s11 Same number, two arrows: REAL PUSH 1.00 lbf-s = 4.45 N-s vs NAVIGATION COUNTED 1.00 N-s, UNDER 1/4.
+46.75 s12 One-sided panel glows, thrusters fire more and more often, x10 - 14.
+52.35 s13 COMPUTED (blue) vs REAL (orange) path drawn lower.
+55.05 s14 LATER RECONSTRUCTION, ABOUT 57 km, ruler drops below the red limit.
+58.35 s15 The output sheet: one bare 1.00 ringed, tags N-s ? and lbf-s ? orbit it. Last line.
+60.85 s16 End card: ERROR FOUND, lbf-s is not N-s, FAULTS FOUND: 1, NEXT FAULT: A SPACE TELESCOPE POLISHED TO THE WRONG SHAPE, 1990.
