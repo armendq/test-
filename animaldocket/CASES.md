@@ -6,7 +6,7 @@ Main historical source: E. P. Evans, The Criminal Prosecution and Capital Punish
 
 | No. | Case | Year | Record | Verdict | Status |
 |---|---|---|---|---|---|
-| 001 | The people of St. Julien v. the weevils | 1545 and 1587 | Trial record of 29 folios in the archives of St. Julien, printed by Leon Menabrea (1846), retold by Evans pp. 37 to 50 | UNRESOLVED: the last page is destroyed | pilot built 2026-12-01 (ep01_weevils, 62.6 s), waits for the Metricool connection |
+| 001 | The people of St. Julien v. the weevils | 1545 and 1587 | Trial record of 29 folios in the archives of St. Julien, printed by Leon Menabrea (1846), retold by Evans pp. 37 to 50 | UNRESOLVED: the last page is destroyed | published as Case 001, scheduled 2026-12-02 01:30 Budapest (ep01_weevils, 62.6 s) |
 | 002 | Stelvio v. the field mice | 1519 | Court record, Evans pp. 111 to 113 and Appendix C | BANISHED, with safe conduct from dogs and cats and 14 extra days for the pregnant and the young | verified in Evans, check Appendix C |
 | 003 | The sow of Savigny and her six piglets | 1457 | Proces-verbal, Evans pp. 153 to 154 and Appendix M | sow GUILTY, piglets released for lack of proof | verified in Evans. A child died: tell without any graphic detail, or skip |
 | 004 | The hangman's receipt of Falaise | 1386 | Notarized receipt of 9 January 1386, Evans Appendix G | GUILTY. The famous "pig in a man's clothes" comes from later retellings, the receipt only names the fee and a new glove | verified in Evans. A child died: same caution |
@@ -18,5 +18,12 @@ Main historical source: E. P. Evans, The Criminal Prosecution and Capital Punish
 | 010 | The bear who stole honey (North Macedonia) | 2008 | Court ruling reported by the press | GUILTY, the state paid | needs a primary record, else drop |
 | 011 | Bishop of Lausanne v. the leeches | 1451 | Evans | to read | to verify in Evans |
 | 012 | The cow of Leipzig | Evans Appendix S | Law faculty decision | to read | to verify in Evans |
+
+TALLY (the end card "The docket so far" counts published cases only)
+- Animals: the animal side won (acquitted, granted, charges dismissed in the animal's favour).
+- Humans: the human side won (guilty, banished, denied, a suit dismissed against the animal's claim).
+- Unresolved: the record holds no verdict.
+- After Case 001: Animals 0, Humans 0, Unresolved 1. Each new film adds its own verdict to these numbers and this line gets updated in the same commit.
+- The next-case card names only a case whose central fact passed verification.
 
 Rejected as a pilot: Autun 1522 (rats defended by Chassenee). Evans tells it as hearsay. Usable only as "the story goes", never as fact.

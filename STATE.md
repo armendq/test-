@@ -285,7 +285,7 @@ True trials of animals, one case per Short. Created 2026-12-01 on the owner's in
 - Look: ink and parchment, oxblood red. Captions in dark ink on a cream strip with red key words, at 66% height. Paper tags for places and dates. Source: `animaldocket/ep01_weevils` (core.js, world.js, film.js, caps.py, audio.py, render.py).
 - Voices (engine/voices.json "animaldocket"): narrator Alice (British woman, crisp: the clerk of the court), men in the dialogue Daniel, women Laura. eleven_v4, tempo 1.14 narration and 1.02 dialogue. No voice shared with another channel.
 - Cases: `animaldocket/CASES.md`. Every case needs a primary or printed-record source before its script. Cases where a child died get a careful script or stay out. Verdict labels follow the record, never a guess.
-- Publishing: Armend has to connect the channel in Metricool (brand animaldocket, Connections, YouTube, talewend@gmail.com, choose Animal Docket, Allow). The permission system blocked the chat session at the Google account step, and no run works around that. Until then the film waits on the media branch.
+- Publishing: Armend connected the YouTube channel in Metricool on 2026-12-01 09:08. YouTube only (no Instagram or TikTok account yet: creating them needs Armend). One case a day at 01:30 Europe/Budapest (19:30 New York). Case 001 scheduled for 2026-12-02 01:30. The daily scheduled task "Animal Docket: daily case" builds each next case the afternoon before.
 - Zero-feed check at 72 hours: if the first three Shorts get no Shorts feed test, stop and notify Armend with the numbers.
 
 ## Where It Goes (CutSignal HQ, blogId 6535620)
