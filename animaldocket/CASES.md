@@ -6,7 +6,7 @@ Main historical source: E. P. Evans, The Criminal Prosecution and Capital Punish
 
 | No. | Case | Year | Record | Verdict | Status |
 |---|---|---|---|---|---|
-| 001 | The people of St. Julien v. the weevils | 1545 and 1587 | Trial record of 29 folios in the archives of St. Julien, printed by Leon Menabrea (1846), retold by Evans pp. 37 to 50 | UNRESOLVED: the last page is destroyed | published as Case 001, scheduled 2026-12-02 01:30 Budapest (ep01_weevils, 62.6 s) |
+| 001 | The people of St. Julien v. the weevils | 1545 and 1587 | Trial record of 29 folios in the archives of St. Julien, printed by Leon Menabrea (1846), retold by Evans pp. 37 to 50 | UNRESOLVED: the last page is destroyed | published as Case 001 on 2026-12-01 09:20 Budapest (ep01_weevils, 62.6 s) |
 | 002 | Stelvio v. the field mice | 1519 | Court record, Evans pp. 111 to 113 and Appendix C | BANISHED, with safe conduct from dogs and cats and 14 extra days for the pregnant and the young | verified in Evans, check Appendix C |
 | 003 | The sow of Savigny and her six piglets | 1457 | Proces-verbal, Evans pp. 153 to 154 and Appendix M | sow GUILTY, piglets released for lack of proof | verified in Evans. A child died: tell without any graphic detail, or skip |
 | 004 | The hangman's receipt of Falaise | 1386 | Notarized receipt of 9 January 1386, Evans Appendix G | GUILTY. The famous "pig in a man's clothes" comes from later retellings, the receipt only names the fee and a new glove | verified in Evans. A child died: same caution |
