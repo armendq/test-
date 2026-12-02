@@ -36,7 +36,7 @@ Dropped in verification
 - Entry into force of the 2022 agreement: not confirmed from a primary source in this run. The film says the hole closes in 2022, the year of signature.
 - 3,000 km of maritime boundary (S2, S4): true, cut for length.
 
-Copy check (YouTube search, 2026-12-02 about 21:00, server browser; yt-dlp could not be installed in this run)
+Copy check (YouTube search, 2026-12-02 about 20:55 Prague, server browser; yt-dlp could not be installed in this run)
 Search "Hans Island whisky war" and "Hans Island" (videos), top results:
 1. War between Canada and Denmark. The Whisky War (GeoGlobeTales, 154K): the whisky war as the frame.
 2. Canada, Denmark end 'whisky war' over uninhabited Arctic island (CBC News, 69K): news of the 2022 deal.
@@ -53,7 +53,7 @@ Search "Hans Island whisky war" and "Hans Island" (videos), top results:
 Openings read from titles and search snippets; the videos were not watched.
 Verdict: three or more results use the whisky-war angle and the land-border reveal. Our film changes the angle: it opens on the 1973 signing of a border with a hole in it, and its mechanism is the treaty's own list of points (Series A stops at 122, Series B starts at 123, 1.4 km with no line). No result in the top 12 builds on the two series of points. The bottles stay as one turn in the middle.
 
-Gate 2 (script review, 2026-12-02 about 21:05 to 21:25 Prague, before the voice). Both answered in their review chats.
+Gate 2 (script review, 2026-12-02 about 20:57 to 21:06 Prague, before the voice). Both answered in their review chats.
 - Grok: line 1 9, stakes 8, opponent 8, reversal 8.5, mechanism picture 9, last line 8, own world 9, unique 9, reason to come back 7.5. Verdict "Build". Next stop: Kiruna. Shot no channel has shown: the treaty chart tears for 1.4 km between points 122 and 123, the traveler's finger traces the gap while the years tick.
 - ChatGPT: line 1 9, stakes 7.5, opponent 8, reversal 8.5, mechanism picture 9.5, last line 7.5, own world 9, unique 9, reason to come back 8.5, overall 8.5. Verdict "Fix first, then build". Next stop: Kiruna. Shot no channel has shown: the treaty page with its coordinate rows, the blank space between rows 122 and 123 rises into Hans Island. Confirmed that the treaty separates points 122 and 123 and that 1.4 km fits the coordinates.
 One revision round:
