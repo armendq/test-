@@ -91,6 +91,15 @@ Then send each the other's scores and your merged order, and ask for objections 
 - A fact flag from a reviewer becomes a line under "Facts still to verify". A reviewer's fact never enters a film without a primary source.
 - Kill a card both rank last. Park a card whose central fact has no primary source.
 
+## Copy check and co-creation (owner rule of 2026-12-02 18:45, every film on every channel)
+
+Owner: "they need to be so interesting, distinctive, not copied form others, so usrs should have never seen anything like that, you all three AIs are going to use the behind brain to generate these videos". Agreed with ChatGPT and Grok the same evening.
+
+- COPY CHECK, before gate 2: search YouTube for the exact case or topic (yt-dlp "ytsearch12:<case>" with --flat-playlist works from the workspace; the browser is the fallback). List the top 12 results with views and, for the leading ones, their opening, angle, central reveal and visual. Our film must differ on the opening and the visual angle. If three or more results already use our angle or our key primary detail, change the angle or drop the case before the voice is recorded. Write the check into a "Copy check" section of sources.md and send the short version with the gate 2 request.
+- Topics: prefer under-covered cases or objects with strong primary records. A famous topic runs only with an angle the top 12 do not have. Faceless copies of famous topics sit near zero views.
+- CO-CREATION: at gate 2 each reviewer pitches one shot no channel has shown for this case, inside the record. Adopt the strongest, log whose idea it was in the episode row. Claude remains responsible for every fact.
+- Never copy a shot, line, character or story from any channel, the benchmarks included.
+
 ## Gate 2: the script (after sources.md and script.json exist, before the voice is recorded)
 
 Send both reviewers:
@@ -102,7 +111,7 @@ Send both reviewers:
 Ask:
 
 ```
-Claude: script review before the voice is recorded. Card: [ID]. Score out of 10 on: line 1, stakes, opponent, reversal, mechanism picture, last line, own world, unique, reason to come back. Then: the 3 weakest lines with a rewrite each, any line a new viewer will not understand, any claim that sounds false, and whether the first 3 seconds read with the sound off. Verdict: build, or fix first. Max 250 words.
+Claude: script review before the voice is recorded. Card: [ID]. Copy check: [the top 12 YouTube results for the case, one line each: opening, angle, reveal, visual]. Score out of 10 on: line 1, stakes, opponent, reversal, mechanism picture, last line, own world, unique, reason to come back. Then: the 3 weakest lines with a rewrite each, any line a new viewer will not understand, any claim that sounds false, whether the first 3 seconds read with the sound off, and ONE SHOT NO CHANNEL HAS SHOWN for this case (inside the record). Verdict: build, or fix first. Max 300 words.
 ```
 
 One revision round at most. Every adopted line keeps its facts inside sources.md. Count the words again after edits and keep the series word range.
