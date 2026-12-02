@@ -24,6 +24,7 @@ Script rules
 Topic gate: score each candidate 1 to 3 on a stake everyone feels (money, work, law, borders, survival, cheating), a built-in opponent, a mechanism a picture shows, and a primary source. Build only 10 of 12 or better.
 
 Review gates (owner rule of 2026-11-30 16:39, method in `REVIEW.md`): gate 1, build only from a scenario marked reviewed in the scenario bank below. Gate 2, send the finished script with its timed visual beats to ChatGPT and Grok before the voice is recorded, adopt what keeps every fact inside sources.md, one revision round at most. Log the scenario ID and the gate 2 result in the episode row.
+Copy check and co-creation (owner order of 2026-12-02 18:45, "not copied form others, so usrs should have never seen anything like that", section "Copy check and co-creation" of `REVIEW.md`): before gate 2, search YouTube for the postcard's place or object (yt-dlp "ytsearch12:<subject>" with --flat-playlist), list the top 12 results, keep our opening and visual angle different, and change the angle or drop the card when three or more already tell it our way. Record the check in sources.md. At gate 2 each reviewer pitches one shot no channel has shown: adopt the strongest that stays inside the record and log whose it was in the episode row.
 
 Tests, one variable at a time: week 1 (12-01 to 12-07) story format against episode 1. Week 2 (12-08 to 12-14) opening shape A (person does something wrong) against shape B (impossible rule with "but"), alternating days. Log the shape in the episode row.
 
