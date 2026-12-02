@@ -29,7 +29,9 @@ Tests, one variable at a time: week 1 (12-01 to 12-07) story format against epis
 
 ## Schedule
 
-- One Short a day at 03:30 Europe/Budapest (21:30 New York, the evening before), Instagram REEL, TikTok and YouTube Short, from 2026-12-01 to 2026-12-14. Two a day opens only under rule 4 of the private strategy doc.
+- From 2026-12-03: one Short a day at 02:10 Europe/Prague (20:10 New York, the evening before), Instagram REEL, TikTok and YouTube Short, owner order of 2026-12-02 14:53 ("post in all channels the new content between 1:30 and 3 am"). Episodes 1 to 3 went out at 03:30. Two a day opens only under rule 4 of the private strategy doc.
+- Subscribe cue (same order): no spoken ask, no arrow. The postcard carries "NEXT POSTCARD TOMORROW · SUBSCRIBE" and the film ends within 1.5 s after the last word. In Studio set the Related video to the closest earlier episode.
+- Translation (same order): after the YouTube upload goes live, Studio, Languages: set "Video language" to English (United States) (Metricool uploads arrive without one), then add a Spanish (Latin America) title and description, Portuguese (Brazil) when time allows. Selectors: `role=dialog[name*="Spanish"] >> role=textbox >> nth=0` title, `nth=1` description, then Update. Auto dubbing stays on. Never speed the narration up. Full rule in STATE.md, block "POSTING WINDOW, SUBSCRIBE CUE AND TRANSLATION".
 - Built the evening before (20:47 Prague) by the scheduled task "Odd Postcards: daily episode", approved by the owner on 2026-11-30 10:22. A slot counts as filled if the brand already has a post at that time.
 
 ## Episodes
