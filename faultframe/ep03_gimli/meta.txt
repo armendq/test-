@@ -1,0 +1,23 @@
+TITLE (54 characters)
+Gimli Glider: Right Math, Wrong Number | Fault Frame 3
+
+Alternative (55 characters, closer to search wording): Gimli Glider: Why a 767 Ran Out of Fuel | Fault Frame 3
+
+CAPTION
+Why did Air Canada flight 143 run out of fuel?
+On July 23, 1983, Air Canada flight 143, a Boeing 767, left Montreal for Edmonton via Ottawa with blank fuel gauges. The fuel was worked out by hand: measuring sticks read 64 and 62 cm, a table gave 7,682 litres, and the pilots and technicians multiplied by the fueller's figure, 1.77. That figure turns litres into pounds. The 767 weighed its fuel in kilograms, which needs about 0.8. Everyone read 13,597 as kilograms; it was pounds: 6,180 kg on board before fuelling. The flight plan needed at least 22,300 kg, and the jet left with half the fuel the crew believed. In Ottawa the same math was repeated and gave the figures the crew expected.
+Low fuel pressure warnings came at 41,000 ft; by 35,000 ft both engines had stopped. The captain, a glider pilot, glided to a disused military air base at Gimli, Manitoba. The nose gear folded on landing, and the scraping nose helped slow the jet before it reached the campers at the far end of the runway. No one died; the Board of Inquiry found no significant physical injuries. The Board also called the "metric mix-up" label "simplistic and inaccurate": the blank gauges, a dispatch against the Minimum Equipment List and untrained, unassigned fuel calculations all contributed.
+Source: Final Report of the Board of Inquiry into the Air Canada Boeing 767 C-GAUN emergency landing at Gimli, Manitoba, 23 July 1983, Commissioner George H. Lockwood, April 1985.
+Models and drawings are schematic, not to scale.
+#faultframe #gimliglider #aviation
+
+TAGS (8)
+fault frame, gimli glider, air canada flight 143, boeing 767, gimli manitoba, 1983, fuel calculation error, engineering mistakes
+
+SPANISH (Latin America)
+Title: Gimli Glider: el cálculo correcto, el número equivocado | Fault Frame 3
+Description: El 23 de julio de 1983, el vuelo 143 de Air Canada, un Boeing 767 con los indicadores de combustible apagados, despegó con la mitad del combustible que la tripulación creía llevar: el factor 1,77 convierte litros en libras, pero este avión pesaba el combustible en kilogramos (unos 0,8 por litro). Con ambos motores parados a 35.000 pies, el capitán planeó hasta una antigua base militar en Gimli, Manitoba; nadie murió. Fuente: informe final de la Comisión de Investigación de Canadá (comisionado George H. Lockwood, abril de 1985). Modelos y dibujos esquemáticos, no a escala.
+
+PORTUGUESE (Brazil)
+Title: Gimli Glider: a conta certa, o número errado | Fault Frame 3
+Description: Em 23 de julho de 1983, o voo 143 da Air Canada, um Boeing 767 com os medidores de combustível apagados, decolou com metade do combustível que a tripulação achava ter: o fator 1,77 converte litros em libras, mas este avião pesava o combustível em quilogramas (cerca de 0,8 por litro). Com os dois motores parados a 35.000 pés, o comandante planou até uma antiga base militar em Gimli, Manitoba; ninguém morreu. Fonte: relatório final da Comissão de Inquérito do Canadá (comissário George H. Lockwood, abril de 1985). Modelos e desenhos esquemáticos, fora de escala.

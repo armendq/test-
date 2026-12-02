@@ -1,0 +1,70 @@
+# Fault Frame 3: the Gimli fuel calculation, 1983 (FF-G1)
+
+Primary source, read 2026-12-02 (full 208-page scan of the printed report, text checked against the page images for every number below):
+Final Report of the Board of Inquiry investigating the circumstances of an accident involving the Air Canada Boeing 767 aircraft C-GAUN that effected an emergency landing at Gimli, Manitoba on the 23rd day of July, 1983. Commissioner: The Honourable Mr. Justice George H. Lockwood, April 1985. Minister of Supply and Services Canada, Catalogue No. T22-64/1985E, ISBN 0-660-11884-X.
+Hosted by the FAA Lessons Learned library: https://www.faa.gov/sites/faa.gov/files/2024-12/AirCanada143_C-GAUN.pdf (case page https://www.faa.gov/lessonslearned/transportairplane/accidents/CGAUN). Page numbers below are the report's printed pages.
+
+Correction to the brief: the Commissioner is George H. **Lockwood**, not Lockhart (report cover and Part I.B).
+
+Final script (140 words, after gate 2 and the length cuts) checked line by line on 2026-12-02 against the table below: L1 p.9, p.29 (tanks dry) | L2 p.9 | L3 p.41 | L4 p.28, p.41-42 | L5 p.28, p.40 | L6 p.41-42 | L7 p.41 | L8 p.42 ("should have been grounded"; Ottawa: "The same error was made ... there was no alarm") | L9 p.28-29 (warnings at 41,000 ft; "The aircraft was then at 35,000 feet" after both engines failed) | L10 p.29 | L11 p.29, p.101 (nose wheel collapsed; the nose's friction "helped to slow down the aircraft"; it "came to a stop before it reached them"; no loss of life) | L12 p.28, p.80 | L13 p.62, p.80 | L14 p.28 | L15 the film's claim. On screen: 6,180 kg is labelled ON BOARD BEFORE FUELLING (p.42 "prior to fuelling"); 11,430 L x 1.78 (p.43); 7,200 ft runway (p.29); 41,000 FT and 35,000 FT only (p.28-29); 64 and 62 cm, 3,924, 3,758 and 7,682 L, 13,597, 8,703, 4,916, 5,000 L, about 20,000 L (p.41-42); MEL 2 of 3 gauges (p.27); fleet types 747, DC-8, L-1011, 727, DC-9 (p.62); NEXT card per the Ariane check below.
+
+## Facts used, with the report's words
+
+| Script line / screen | Report (printed page) |
+|---|---|
+| L1, L2: July 1983, flight 143, Boeing 767, ran out of fuel in flight | p.9 "made an emergency landing at a disused military airbase at Gimli, Manitoba on July 23, 1983 in the course of Flight no. AC 143 from Montreal to Edmonton with an intermediate stop at Ottawa. The landing was made because the aircraft ran out of fuel over Red Lake, Ontario, about halfway to its destination." p.29 "Both fuel tanks were found to be dry." |
+| L2: blank fuel gauges (screen: faulty processor) | p.9 "(a) the aircraft left both Montreal and Ottawa with inoperative fuel gauges; (b) the aircraft left both Montreal and Ottawa with insufficient fuel." p.25 the gauges "are operated by a digital fuel gauge processor which has two channels". p.97 the failure was "a 'cold solder' joint on the inductor" and the other channel did not take over "due to a design error in the processor itself". |
+| L3: 22,300 kg needed | p.41 "the minimum fuel required by the flight plan, 22,300 kilograms" (p.42: 22,600 kg including 300 kg for taxiing; the film uses the minimum, as the report's own worked example does) |
+| L4: sticks read centimetres, a table gives litres | p.28 "Air Canada ordered drip sticks for the 767 calibrated in centimetres." "The drip tables ... provided a simple means of converting centimetres to litres." p.41-42 "Drip stick readings: 62 and 64 centimetres. Converted to litres: 3758 and 3924 litres. Total litres on board: 3758 + 3924 = 7682 litres." |
+| L5: pilots and technicians multiply by the fueller's 1.77 | p.28 "both in Montreal and Ottawa there was a joint effort on the part of the flight crew and the maintenance personnel to determine the fuel load. On each occasion all concerned used the incorrect conversion factor." p.40 the first officer "asked the fueller what the specific gravity was and ... was given the wrong conversion factor of 1.77." p.80 "they were given figures of 1.77 and 1.78 with no further qualification or description." |
+| L6: read as kilograms, 5,000 litres added | p.42 "7682 litres X 1.77 = 13597. Multiplying by 1.77 gave pounds, but everyone involved thought they were kilograms." p.41 "the fueller was requested by the flight crew to board 5000 litres, one quarter of the required amount." p.42 "the 4900 litres was rounded to 5000 litres at his suggestion." |
+| L7: the captain's check | p.41 the captain: "I went over these calculations with my Jeppesen computer and found them to be mathematically accurate". |
+| L8: should have been grounded; Ottawa recheck | p.42 "it was never intended that this calculation be made because, with inoperative fuel gauges, the aircraft should have been grounded." p.27 MEL item 28-41-1: "at least two of the three fuel gauges must be working." p.42 Ottawa: "The same error was made in Ottawa ... since the figures were what the flight crew expected to see, there was no alarm and the calculations were accepted." p.43 Ottawa: 11,430 litres, conversion factor 1.78 (screen only). |
+| L9: 41,000 feet, warnings, both engines out | p.28 "instruments in the cockpit warned of low fuel pressure in the left fuel pump. The Captain at once decided to divert the flight to Winnipeg ... and commenced a descent from 41,000 feet. Within seconds, warning lights appeared indicating loss of pressure in the right main fuel tank." p.29 "Within minutes, the left engine failed, followed by failure of the right engine. The aircraft was then at 35,000 feet". "all the electronic gauges in the cockpit became blank, leaving only stand-by instruments, consisting of a magnetic compass, an artificial horizon, an airspeed indicator and an altimeter." |
+| L10: glider pilot, Gimli, disused base (screen: 8:32 p.m., side-slip) | p.29 "at 8:32 p.m. Central Daylight Time ... redirected the aircraft towards Gimli". "one of Captain Pearson's skills is gliding. He proved his skill as a glider pilot by using gliding techniques to fly the large aircraft to a safe landing." "executing a side-slip to lose height and speed". "The airfield at Gimli is a disused military base." |
+| L11: nose gear, campers, no deaths (screen: 7,200 ft, 800 ft, 61 + 8) | p.29 "the 7200 foot runway"; "touched down within 800 feet of the threshold"; the nose wheel was not locked, and "the friction caused by contact of the bottom of the nose with the concrete runway ... averted disaster to people at the far end of the runway." "The far end of the runway ... has been adapted for use as a drag racing strip. Just beyond the strip used for racing, drag racing drivers and their families were staying for the weekend in tents and caravans. Fortunately, the aircraft came to a stop before it reached them." p.101 the nose wheel "immediately collapsed and was forced back into the nose wheel housing". p.9 "Fortunately, there was no loss of life, nor were there any significant physical injuries." "There were 6 cabin crew and 61 passengers" (plus captain and first officer). |
+| L12: 1.77 turns litres into pounds | p.28 "the conversion factor of 1.77 lbs. per litre ... This is the figure used to convert litres to pounds." p.80 "one litre of fuel weighed 1.77 lbs." |
+| L13: right for the rest of the fleet; the 767 used kilograms | p.80 "It was and still is the correct factor for converting fuel volume in litres to fuel weight in pounds for all the non-metric aircraft". "The figure given by the fuelling companies was the same for all aircraft in the Air Canada fleet." p.62 "apart from the 767, all other aircraft in the Air Canada fleet have gauges reading in pounds." p.27 the new aircraft were ordered "with their fuel gauges reading in kilograms". p.60 metric fuel weight "is confined in the Air Canada fleet to the Boeing 767 aircraft." |
+| L14: about 0.8; half the fuel they believed (screen: 6,180 kg, about 20,000 L) | p.28 "The conversion factor to convert litres to kilograms is typically around .8." "the aircraft left each airport in turn with only half the amount of fuel the flight crew thought they had." p.42 "7682 X 1.77 / 2.2 = 6180 kilograms of fuel on board, prior to fuelling." "the amount of fuel that should have been boarded was in the area of 20,000 litres. This is four times what in fact was added." p.80 "If they had been given the correct specific gravity ... a figure of about .8, they would have undoubtedly realized that they had insufficient fuel". |
+
+Wording choices:
+- "the fueller's number": the crew asked for the "specific gravity" (the term on the fuel slip, p.128); the report calls the 1.77 figure a misnomer, really a "specific weight" in pounds per litre (p.80). Screen shows "SPECIFIC GRAVITY: 1.77" as the figure was asked for; the voice avoids the term.
+- "This new jet counted kilograms": the 767's fuel gauges and load figures were in kilograms (p.27, p.62). The report stresses that only these features were metric; altitude stayed in feet.
+- The film does NOT call this a "metric mix-up". The Board: "To suggest that the accident was the result of a metric mix-up is simplistic and inaccurate." (p.35) It names many causes: blank gauges, dispatch contrary to the MEL, the wrong conversion factor, no assigned responsibility and no training for the calculation, poor communication (p.35-37). The film's fault is the conversion factor, with the blank gauges and the dispatch shown as missed chances.
+- Roles only (the captain, pilots, technicians, the fueller). No names on screen or in the voice.
+
+## Not used
+
+- "The fuel sheet says it's full": dropped (gate 1 flag); the report has no such sheet statement.
+- Engines stopping at 41,000 ft: the report puts the first warnings at 41,000 ft and the aircraft "then at 35,000 feet" after both engines failed. The voice says warnings at 41,000 ft, then the engines stop; the ruler shows 35,000 ft.
+- Counts of minor injuries (for example "10 minor injuries" in secondary accounts), children or bicycles on the runway, a race in progress: not in the report. The report says no significant physical injuries, and racers' families in tents and caravans beyond the drag strip.
+- "Gimli Glider" as a fact: the nickname is not in the report. Used only in the title and a hashtag as the common name of the case.
+- "RCAF Station Gimli": the report only says "disused military airbase/base".
+- Glide ratio, glide time or distance, the ram air turbine: not found in the report; left out.
+- Fuel on board after fuelling in kilograms: the report gives no figure; only "half" and "one quarter" are used.
+- Distances in miles (120, 65, 45, 12): the report does not say statute or nautical; left out.
+- First metric aircraft: true by implication (p.27), but the voice uses the report's direct statement (only the 767 weighed fuel in kilograms).
+- Any dollar figure: none used.
+
+## Picture rules
+
+- Models and drawings are schematic, not to scale (caption says so). The calculation sheet is a reconstruction from the report's worked example (p.41-42), not a copy of Exhibit 17.
+- No people on screen: no crew, passengers, hands or faces; campers as tiny tents and caravans only.
+- Plain white 767 model with a paper tag (AC 143 / C-GAUN); no airline logo or livery. Other fleet types as plain generic models with type tags.
+- Quotes on screen are short and come from the report ("MATHEMATICALLY ACCURATE", "NO SIGNIFICANT INJURIES").
+
+## Next card check: Ariane 5 flight 501, 1996 (episode 4, FF-A5)
+
+Verified, read 2026-12-02 from ESA-hosted copies:
+- Full report (scanned, 60 pages; read by OCR and checked against the page image): "ARIANE 5 Flight 501 Failure, Report by the Inquiry Board", Paris, 19 July 1996, Chairman Prof. J. L. Lions. ESA Science and Technology, https://sci.esa.int/web/cluster/-/38889-ariane-501-report-by-board-of-inquiry (PDF: https://sci.esa.int/documents/34817/36255/1567255205913-esa-x-1819eng.pdf).
+- ESA Press Release PR 33-1996: https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report
+
+Quotes:
+- PR 33-1996: "On 4 June 1996 the maiden flight of the Ariane 5 launcher ended in a failure. Only about 40 seconds after initiation of the flight sequence, at an altitude of about 3700 m, the launcher veered off its flight path, broke up and exploded." Conclusion: "complete loss of guidance and attitude information 37 seconds after start of the main engine ignition sequence (30 seconds after lift-off). This loss of information was due to specification and design errors in the software of the inertial reference system."
+- Report p.4: "The internal SRI software exception was caused during execution of a data conversion from 64-bit floating point to 16-bit signed integer value. The floating point number which was converted had a value greater than what could be represented by a 16-bit signed integer. This resulted in an Operand Error."
+- Report p.3-4 (the backup): "The OBC could not switch to the back-up SRI 1 because that unit had already ceased to function during the previous data cycle (72 milliseconds period) for the same reason as SRI 2."
+- Report p.11: "At 36.7 seconds after H0 (approx. 30 seconds after lift-off) the computer within the back-up inertial reference system ... became inoperative." "Approx. 0.05 seconds later the active inertial reference system, identical to the back-up system in hardware and software, failed for the same reason."
+- Report p.4: the value was "an internal alignment function result called BH, Horizontal Bias"; the module "computes meaningful results only before lift-off. As soon as the launcher lifts off, this function serves no purpose."
+
+Result: the core fact is confirmed (a 64-bit floating-point value converted to a 16-bit signed integer overflowed; the backup unit, identical in hardware and software, had failed the same way one data cycle earlier). Use "about 30 seconds after lift-off" (36.7 s after H0), as gate 1 asked.
+End card line: NEXT FAULT TOMORROW: A ROCKET LOST TO ONE NUMBER, 1996 · SUBSCRIBE ("one number" = the single variable BH whose value overflowed). "TOMORROW" holds only if episode 4 publishes the day after episode 3.

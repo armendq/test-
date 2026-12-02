@@ -1,0 +1,17 @@
+FAULT FRAME 3, the Gimli fuel calculation 1983 (FF-G1). Final shots, times from timing.json of the final take (shot cuts; word cues in brackets). Film 63.0 s, last spoken word ends 60.10 s, end card from 60.20 s. No people on screen; plain white model with a paper tag, no logo or livery.
+0.00  s01 Frame 0: the model large and falling nose-down, both engines dark, orange dashed descent arrow; in front, smaller, the propped hand sheet "7,682 L x 1.77 = 13,597" with 1.77 ringed in orange and a green check, the fuel slip "SPECIFIC GRAVITY 1.77". Headline: AIR CANADA 143, 1983 / BOTH ENGINES OUT. / THE MATH CHECKED OUT.
+4.08  s02 The model on its stand behind the sheet: JULY 23, 1983, BOEING 767, AC 143 / C-GAUN, MONTREAL > OTTAWA > EDMONTON; at 5.9 the fuel panel: three blank gauges, SEE LOG BOOK tape, BLANK [blank 5.98], FAULTY FUEL GAUGE PROCESSOR.
+7.51  s03 Fuel column with fog and "?", red line NEEDED: 22,300 kg, TO EDMONTON (FLIGHT PLAN MINIMUM).
+11.54 s04 Exploded wing tank, two drip sticks, 64 cm and 62 cm; DRIP TABLE (THE BLUE BOOK) 64 cm -> 3,924 L, 62 cm -> 3,758 L, TOTAL 7,682 L [table 13.88].
+15.43 s05 The sheet head-on: the slip slides in, pencil writes 7,682 L x 1.77, ring on 1.77, = 13,597. PILOTS + TECHNICIANS, TOGETHER.
+19.95 s06 "kg" added; 22,300 - 13,597 = 8,703; 8,703 / 1.77 = 4,916; ADD 5,000 L. EVERYONE: KILOGRAMS.
+24.03 s07 The flight computer turns; green tick, "MATHEMATICALLY ACCURATE".
+27.29 s08 Card MINIMUM EQUIPMENT LIST: MEL: 2 OF 3 FUEL GAUGES MUST WORK, WORKING: 0; SHOULD HAVE BEEN GROUNDED [28.5]; OTTAWA: THE SAME MATH, 11,430 L x 1.78, THE FIGURES THEY EXPECTED [29.4]; NO ALARM [30.9].
+31.71 s09 Map, OVER RED LAKE, ONTARIO; 41,000 FT [32.6], LOW FUEL PRESSURE L and R; ruler to 35,000 FT [34.4]; LEFT ENGINE OUT [35.6], RIGHT ENGINE OUT.
+37.09 s10 Glide to GIMLI, WINNIPEG: TOO FAR, NO ENGINES. ONE CHANCE., GIMLI: DISUSED MILITARY AIR BASE [39.0]; ruler descends without numbers.
+40.30 s11 Runway 7,200 FT, drag strip, tents and caravans: touchdown, NOSE GEAR FOLDS [40.8], THE SCRAPING NOSE HELPS SLOW IT [41.9], stops before TENTS AND CARAVANS; NO DEATHS / NO SIGNIFICANT INJURIES (BOARD OF INQUIRY) [44.1].
+45.43 s12 Balance: 1 L FUEL vs 1.77 lb [46.0], VOLUME (L) x 1.77 = WEIGHT (lb); ERROR FOUND [48.1].
+48.97 s13 Shelf: 747, DC-8, L-1011, 727, DC-9 tagged lb; 767 tagged kg and ringed [51.4]; 1.77: RIGHT FOR POUNDS / 1.77: WRONG FOR THIS ONE.
+52.49 s14 Balance with 0.8 kg [53.5], VOLUME (L) x 0.8 = WEIGHT (kg); 13,597 lb = 6,180 kg / ON BOARD BEFORE FUELLING; at 54.7 bars: NEEDED 22,300 kg, BELIEVED vs ON BOARD (half), BEFORE FUELLING: 13,597 lb = 6,180 kg, HALF WHAT THEY BELIEVED [55.8], ADDED 5,000 L. NEEDED ABOUT 20,000 L.
+57.57 s15 The hand sheet: two green ticks [57.9, 58.4], 1.77 alone circled in orange, no tick [59.6].
+60.20 s16 End card over the dimmed sheet: ERROR FOUND with 1.77 lb/L IS NOT 0.8 kg/L alone (60.25 to 61.6); FAULTS FOUND: 3 and NEXT FAULT TOMORROW: A ROCKET LOST TO ONE NUMBER, 1996 · SUBSCRIBE from 61.6 (full at 61.95) to 63.0. After the last word: 2.90 s.
