@@ -1,0 +1,15 @@
+TITLE (57 characters)
+Ariane 5 Fixed a Tilt That Never Happened | Fault Frame 4
+
+CAPTION: see the scheduled post text (first line "Why did Ariane 5 explode on its first flight?", ends on "Both units were healthy. The rule switched them off.", then #faultframe #ariane5 #engineering).
+
+TAGS (8)
+fault frame, ariane 5, ariane 5 flight 501, ariane 5 explosion 1996, software bug, integer overflow, rocket failure, engineering mistakes
+
+SPANISH (Latin America)
+Title: Ariane 5 corrigió una inclinación que nunca existió | Fault Frame 4
+Description: El 4 de junio de 1996, en su primer vuelo, el Ariane 5 giró sus toberas al máximo para corregir una desviación que no había ocurrido. Un valor ligado a la velocidad horizontal (BH), de 64 bits, no cabía en un entero de 16 bits; la conversión no estaba protegida. La regla del sistema detuvo el procesador de la unidad de respaldo y, unos 0,05 s después, el de la unidad activa. Ambas unidades estaban en buen estado. El cohete se desvió y se destruyó a unos 4 km de altura. Fuente: informe de la Comisión de Investigación del vuelo 501 (presidente J. L. Lions), París, 19 de julio de 1996. Modelos y gráficos esquemáticos, no a escala; los valores de BH en pantalla son ilustrativos.
+
+PORTUGUESE (Brazil)
+Title: Ariane 5 corrigiu uma inclinação que nunca existiu | Fault Frame 4
+Description: Em 4 de junho de 1996, no primeiro voo, o Ariane 5 girou os bocais ao máximo para corrigir um desvio que não tinha ocorrido. Um valor ligado à velocidade horizontal (BH), de 64 bits, não cabia em um inteiro de 16 bits; a conversão não estava protegida. A regra do sistema parou o processador da unidade reserva e, cerca de 0,05 s depois, o da unidade ativa. As duas unidades estavam em bom estado. O foguete desviou e se destruiu a cerca de 4 km de altitude. Fonte: relatório da Comissão de Inquérito do voo 501 (presidente J. L. Lions), Paris, 19 de julho de 1996. Modelos e gráficos esquemáticos, fora de escala; os valores de BH na tela são ilustrativos.

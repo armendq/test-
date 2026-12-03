@@ -1,0 +1,16 @@
+[
+ "This rocket swung its nozzles hard to fix a tilt that never happened.",
+ "Ariane 5, maiden flight. Twin units sense its tilt. One is the backup.",
+ "Their rule: on any software exception, stop the processor.",
+ "Engineers guarded some risky numbers. The rest, they reasoned, would never get that big.",
+ "One sat in code from Ariane 4, with no job after lift-off.",
+ "It was never tested on Ariane 5's flight path.",
+ "Thirty seconds after lift-off, the backup stops. Then the active unit.",
+ "It sends diagnostic data. The main computer reads it as flight data.",
+ "Nozzles swing to full. The rocket veers and breaks apart.",
+ "The fault: a number tied to horizontal speed.",
+ "Ariane 5 builds that speed five times faster than Ariane 4.",
+ "As a sixteen-bit integer, it is too big. The conversion fails.",
+ "Same code, a split second apart. Both obey the rule.",
+ "Both units were healthy. The rule switched them off."
+]
