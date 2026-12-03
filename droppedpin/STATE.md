@@ -104,6 +104,8 @@ Round 3, 2026-12-03 morning (chat session, NEW BAR). Copy check of the open bank
 | OP-B1 | none | Kiruna church | | Copy check 2026-12-03: crowded (nine Shorts in the top 20). It was named on the deleted episode 4 postcard; that promise lapsed with the deletion. | | dropped |
 | OP-A5, OP-B2, OP-B4 | none | Maerket, Pheasant Island, Llivia | | Place trivia under the NEW BAR. Build only after a rewrite around a documented person under pressure, and a new gate 1. | | held |
 
+STORY FAMILY FIRST (LEAD PLAN of 2026-12-03 in the root STATE.md): episode 2, the hotel staircase, is the one film viewers chose on all three platforms. Every bank refill starts with its family: ordinary people who beat an armed or official power through a quirk of a place or a rule, with one image that tells it in a second. Leads to verify and copy-check before any card (unverified, not facts): the 1951 train driven across the Czechoslovak border into Bavaria; the doctors of Rozwadow who are said to have faked a typhus outbreak in occupied Poland; the Fatebenefratelli hospital in Rome and its invented illness, 1943; the Danish fishing boats of October 1943; a Berlin Wall escape with a documented physical trick. Drop any lead the copy check shows crowded.
+
 Bank order from 2026-12-04: OP-C1 Heimaey (2026-12-04), then the next run refills the bank (fewer than 4 open cards): 6 to 8 new cards under the NEW BAR, under-covered human stories first, gate 1 with both. OP-C2 Tyneham is reserved for 2026-12-19. Never two disasters or two evacuations in a row if the bank allows.
 
 ## Build notes
