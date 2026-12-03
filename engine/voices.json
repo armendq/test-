@@ -130,7 +130,7 @@
   "dialogue_m_name": "Bill",
   "model": "eleven_v4",
   "speed": 1.0,
-  "tempo": 1.05,
+  "tempo": 1.15,
   "kokoro": {
    "narrator": "bm_george",
    "dialogue": "bf_emma",
@@ -139,6 +139,6 @@
    "speed": 0.95
   },
   "tempo_dialogue": 1.02,
-  "note": "Talewend series LAST STOP (from 2026-12-06): the channel narrator George, slower and quieter than FOOLED. Long-form: tempo about 0.98."
+  "note": "Talewend series LAST STOP (from 2026-12-06): the channel narrator George. Shorts: tempo about 1.15 to 1.17 (episode 1: 162 words, 61.4 s at 1.17; 68.4 s at 1.05). Long-form: tempo about 0.98."
  }
 }

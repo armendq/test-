@@ -1,0 +1,22 @@
+LAST STOP 1: the MV Joyita, 1955 (LS-J1). One line per shot: second, what the frame shows. [LKM] last known minute, [STAMP] source stamp, [VOID] missing frame, [PEEL] legend versus record, [END] evidence stamp and board.
+0.0   [LKM] Apia harbour, the Joyita frozen pulling away from the wharf, wake spray hanging in the air under sodium lamps, fog. Board strip APIA TO TOKELAU / 3 OCTOBER 1955 (the record's date, no time). Headline 25 PEOPLE LEFT. ONLY THE SHIP WAS FOUND. Camera drifts through the hanging spray.
+5.3   Camera rises behind her; the amber route line runs ahead on the water: TO TOKELAU, 16 CREW, 9 PASSENGERS.
+5.6   [LKM] time moves again on "leaves": the spray falls, the boat slides out on one slow wake.
+10.9  [VOID] "the record stops": the boat and the sea blur and blow away as amber dust.
+12.7  [VOID] Black. The route APIA to TOKELAU breaks off short of the island; a day counter runs 03 OCT 1955 to 10 NOV 1955; NO RECORD types on.
+17.1  [VOID] the discovery emerges out of the dark: grey sea north of Fiji, the Joyita waterlogged, listing to port, deck awash, lights on, nobody aboard. 10 NOVEMBER 1955, NORTH OF FIJI.
+21.8  [STAMP 1] Gazette fragment FOUND 10 NOV 1955 / WATERLOGGED, DRIFTING / NO PASSENGER OR CREW MEMBER ABOARD, stamped N.Z. GAZETTE 1956 No. 1 p. 7 on "aboard".
+25.65 Empty wheelhouse in teal window light: the radio dial needle swings to 2182 KILOCYCLES.
+27.2  [STAMP 2] TUNED TO 2,182 KC / DISTRESS FREQUENCY / TRANSMITTER INEFFECTIVE, stamped JOYITA INQUIRY, EVIDENCE, APIA, FEB 1956.
+30.45 On the tilted deck from above the stern: empty raft chocks on the roof, the empty dinghy cradle. RAFTS: GONE, LIFE JACKETS: GONE, DINGHY: GONE.
+33.7  The hold: dashed amber outlines where sacks and tins were. FLOUR, RICE, KEROSENE, MISSING FROM THE HOLD.
+37.0  [PEEL] On the hull: the clipping THE ARGUS, MELBOURNE, 14 NOV 1955: "INVOLVED IN A COLLISION", FIJI GOVERNMENT SPOKESMAN.
+40.1  [PEEL] On "inquiry" it peels away like a wet poster: NO EVIDENCE WHATEVER OF / RAMMING FIRE EXPLOSION ATTACK, each crossed as it is spoken. COMMISSION OF INQUIRY, REPORT 1956.
+44.45 ChatGPT's shot: the hull cut at the waterline. Below, in murky teal, the engine room: a corroded rust section of the cooling pipe breaks and the sea jets in, the water rises inside.
+44.8  [STAMP 3] FLOODING: A CORRODED, BROKEN GALVANISED PIPE, stamped COMMISSION, REPORT TABLED 13 APR 1956, on "broke".
+49.3  The camera pulls back: the whole ship still floats on the line. SHE NEVER SANK.
+51.5  [VOID] Above the waterline the deckhouse dissolves upward into black; the abandonment is not animated.
+52.5  [STAMP 4] ABANDONED THE SHIP / EXPLANATION ... HARD TO FIND, stamped COMMISSION, REPORT 1956, on "why".
+55.45 The ship far off in thickening fog; 25 empty amber outlines (no figures, no faces) appear one by one. 25 PRESUMED LOST. They dim on the last line.
+60.7  [END] UNRESOLVED stamp, FATE OF THE 25 UNKNOWN, about 1.35 s.
+62.1  [END] A dark bus front in fog, headlights; the destination board LAST STOP / JOYITA 1955 flips to NEXT STOP: / BARROW, ALASKA 1931, small SUBSCRIBE, one bus bell. Film ends 63.6 s, under 3 s after the last word.

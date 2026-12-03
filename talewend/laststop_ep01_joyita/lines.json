@@ -1,0 +1,114 @@
+[
+ {
+  "i": 1,
+  "text": "Twenty-five people sail out of Samoa on this boat. No one ever sees them again.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 4.95
+ },
+ {
+  "i": 2,
+  "text": "The Joyita leaves Apia for the Tokelau Islands. Sixteen crew. Nine passengers.",
+  "who": "narrator",
+  "t0": 5.4,
+  "t1": 10.742
+ },
+ {
+  "i": 3,
+  "text": "After this, the record stops.",
+  "who": "narrator",
+  "t0": 10.992,
+  "t1": 12.891
+ },
+ {
+  "i": 4,
+  "text": "She never reaches Tokelau. Five weeks with no record.",
+  "who": "narrator",
+  "t0": 13.341,
+  "t1": 16.919
+ },
+ {
+  "i": 5,
+  "text": "On the tenth of November, a ship finds her drifting north of Fiji. Waterlogged. Listing. Still afloat.",
+  "who": "narrator",
+  "t0": 17.319,
+  "t1": 23.975
+ },
+ {
+  "i": 6,
+  "text": "Nobody is aboard.",
+  "who": "narrator",
+  "t0": 24.225,
+  "t1": 25.41
+ },
+ {
+  "i": 7,
+  "text": "Her radio is tuned to the distress frequency. But the transmitter is ineffective.",
+  "who": "narrator",
+  "t0": 25.76,
+  "t1": 30.315
+ },
+ {
+  "i": 8,
+  "text": "The rafts and life jackets are gone. So is the dinghy.",
+  "who": "narrator",
+  "t0": 30.515,
+  "t1": 33.576
+ },
+ {
+  "i": 9,
+  "text": "Flour, rice and kerosene are missing from the hold.",
+  "who": "narrator",
+  "t0": 33.776,
+  "t1": 36.805
+ },
+ {
+  "i": 10,
+  "text": "At first, an official said she had been in a collision.",
+  "who": "narrator",
+  "t0": 37.105,
+  "t1": 39.917
+ },
+ {
+  "i": 11,
+  "text": "The inquiry found no sign of ramming, fire, explosion or attack.",
+  "who": "narrator",
+  "t0": 40.037,
+  "t1": 44.311
+ },
+ {
+  "i": 12,
+  "text": "It blamed a corroded pipe in the cooling system. It broke, and the sea came in.",
+  "who": "narrator",
+  "t0": 44.511,
+  "t1": 49.088
+ },
+ {
+  "i": 13,
+  "text": "But the Joyita never sank.",
+  "who": "narrator",
+  "t0": 49.338,
+  "t1": 51.093
+ },
+ {
+  "i": 14,
+  "text": "The commission believed they abandoned her, and could not clearly say why.",
+  "who": "narrator",
+  "t0": 51.493,
+  "t1": 55.236
+ },
+ {
+  "i": 15,
+  "text": "All twenty-five were presumed lost.",
+  "who": "narrator",
+  "t0": 55.486,
+  "t1": 57.696
+ },
+ {
+  "i": 16,
+  "text": "The ship was explained. The people never were.",
+  "who": "narrator",
+  "t0": 58.146,
+  "t1": 60.927
+ }
+]
