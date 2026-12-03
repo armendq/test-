@@ -1,5 +1,7 @@
 # Odd Postcards: state
 
+READ FIRST: the LEAD PLAN block at the top of the root STATE.md binds this series, points 1 to 8 (scoreboard, the pattern viewers chose, freeze to 2026-12-12, capacity, cold-viewer test of the final file, viewer signal). Where it and a rule below differ, the stricter one holds.
+
 Brand: Odd Postcards (@oddpostcards), Metricool blogId 8449978, Instagram, TikTok and YouTube. Started 2026-11-30 on the owner's instruction of 2026-11-30 00:12 ("lets run multiple channels ... create another channel, and define a distinctive ... story telling series"). Production code for the series lives in this folder (the working title was Dropped Pin). Post IDs and analytics stay in the private Posting project, never here.
 
 ## Series (strategy v1, 2026-11-30, from episode 2)
