@@ -15,3 +15,9 @@ Notes from this build:
 - A changed line means lfnarr again (cached lines are free), then render, audio, mix and encode again: 12 minutes.
 - The envelope's face sits bottom left (facey 96), the address block top centre. Four-line addresses use the smaller size.
 - A title at y=110 collides with the chapter pill during the first 3.6 s of a chapter: move it right (x=1200) or down (y=186).
+
+Cold-viewer test (LEAD PLAN point 7, added to STATE.md at 22:00 on the build day, after the first encode was scheduled; the post was updated in place with v2):
+- Frames at 0, 1, 2 and 3.5 s read with the script closed. Frame 0: the envelope with a worried face under a letter opener, a black bar sliding over its return address, WHO READS SANTA'S MAIL? The danger is in the frame; the stranger's silhouette is there by second 1. Pass.
+- First 10 s: v1 held 3.6 to 9.35 s with only the bars moving. v2 adds A STRANGER? (1.9 s), LAST NAME (5.5 s) and ADDRESS (7.4 s) to the silhouette (0.45 to 1.45 s) and the lower third (3.58 s): no gap over 2 s. File: media/where_it_goes_lf02_letter_to_santa_v2.mp4.
+- Number words: the film is a long-form locked and voiced before the LEAD PLAN and carries about 60 spoken figures (years, dates, counts). Not a Short; the next long-form outline takes the three-figure habit as far as a long-form allows and says so at gate 1.
+- The end promises no next film.

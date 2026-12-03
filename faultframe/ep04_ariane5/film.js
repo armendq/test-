@@ -167,7 +167,8 @@ function s01(t) {        // L1: frame 0, the nozzles already swung hard while th
   tag('PLANNED PATH', b[0] + 0, 420, { size: 34, ...DARK, a: seg(t, 0.0, 0.01) + 1 });
   // the computer's picture: a launcher that leans
   card(250, 760, 400, 520, 1, "COMPUTER'S PICTURE"); ghost(0, 30, 0.95, -0.42, ORANGE, 1, 7); ctx.setLineDash([12, 10]); ctx.strokeStyle = '#C9D0D8'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(0, -190); ctx.lineTo(0, 230); ctx.stroke(); ctx.setLineDash([]); tx('TILT', -110, -150, 44, ORANGE); ctx.restore();
-  const n = project(fr.localToWorld(V(0, 0.1, 0)), cam); tag('NOZZLES: HARD OVER', clamp(n[0] + 40, 600, 800), n[1] + 18 - 150, { size: 38, ...HOT });
+  const n = project(fr.localToWorld(V(0, 0.1, 0)), cam); tag('NOZZLES: HARD OVER', clamp(n[0] + 40, 600, 800), n[1] + 18 - 150, { size: 38, ...HOT, scale: pop(t, T(1, 'nozzles') - 0.1) });
+  const ka = pop(t, T(1, 'to') + 0.14); if (ka > 0) { ctx.save(); ctx.globalAlpha = clamp(ka); ctx.strokeStyle = ORANGE; ctx.fillStyle = ORANGE; ctx.lineWidth = 12; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(n[0], n[1] - 40, 250, PI * 0.5, PI * 0.5 - 0.62 * clamp(ka), true); ctx.stroke(); const ae = PI * 0.5 - 0.62 * clamp(ka); ctx.translate(n[0] + 250 * Math.cos(ae), n[1] - 40 + 250 * Math.sin(ae)); ctx.rotate(ae - PI / 2); ctx.beginPath(); ctx.moveTo(26, 0); ctx.lineTo(-12, -20); ctx.lineTo(-12, 20); ctx.closePath(); ctx.fill(); ctx.restore(); }
   tag('REAL TILT: NONE', 800, 560, { size: 40, bg: GRAPH, color: GREEN, rule: GREEN, a: 1 - seg(t, tv - 0.3, tv) });
   if (t > tv - 0.1) tag('NOW IT VEERS', 800, 560, { size: 40, ...ALARM, scale: pop(t, tv - 0.1) });
 }

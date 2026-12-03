@@ -14,6 +14,9 @@ def o1(c, t, f, g):
     px_ = ex - 390 + 780 * (0.3 + 0.7 * ks); knife(c, px_ + 150, ey - 255 - 96, 1.35, math.pi - 0.55)
     c.restore()
     silh(c, 1600, 760, 1.25, 0.55 * ease(seg(t, L('o1') + 0.3, L('o1') + 1.3)))
+    sign(c, 1600, 330, "A STRANGER?", INK, GOLD, size=50, k=pop(t, 1.9), rot=0.03)
+    sign(c, 300, 300, "LAST NAME", GOLD, INK, size=54, k=pop(t, 5.5), rot=-0.04)
+    sign(c, 330, 420, "ADDRESS", GOLD, INK, size=54, k=pop(t, 7.4), rot=0.03)
     title(c, t, -1, "WHO READS SANTA'S MAIL?", y=128, size=104)
     lower(c, t, t2 + 0.3, [("OPENED. ", GOLD), ("LAST NAME AND ADDRESS BLACKED OUT.", CREAM)])
 

@@ -59,7 +59,7 @@ def rumble(t, d, g=0.12, seed=9): x = bnoise(d, 30, 260, seed) * env(d, 0.15, 0.
 L0 = lambda l: TM['lines'][l - 1]['t0']
 for l in range(2, len(TM['lines']) + 1): whoosh(L0(l) - 0.15, 0.3, 300, 5500, 0.09, 10 + l)
 # 1: engines under the hook, a rising alarm as it starts to veer
-rumble(0.0, L0(2) - 0.1, 0.16, 3); beep(T(1, 'tilt'), 660, 0.12, 0.05); beep(T(1, 'never'), 880, 0.14, 0.06); add(sweep(300, 900, 0.6), T(1, 'never') + 0.1, 0.05)
+rumble(0.0, L0(2) - 0.1, 0.16, 3); tick(T(1, 'nozzles') - 0.1, 0.06); whoosh(T(1, 'to') + 0.1, 0.3, 300, 4000, 0.08, 4); beep(T(1, 'tilt'), 660, 0.12, 0.05); beep(T(1, 'never'), 880, 0.14, 0.06); add(sweep(300, 900, 0.6), T(1, 'never') + 0.1, 0.05)
 # 2: date tick, three boxes land
 tick(T(2, 'maiden'), 0.06); thunk(T(2, 'twin') - 0.1, 0.2); thunk(T(2, 'twin') + 0.02, 0.2); thunk(T(2, 'twin') + 0.4, 0.16); ping(T(2, 'backup'), 0.05)
 # 3: the rule card drops, a hard hit on "stop"
