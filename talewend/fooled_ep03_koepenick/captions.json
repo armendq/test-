@@ -1,0 +1,494 @@
+[
+{
+"text": "Two soldiers",
+"t0": 0.0,
+"hi": false,
+"t1": 0.59
+},
+{
+"text": "with fixed",
+"t0": 0.59,
+"hi": false,
+"t1": 1.11
+},
+{
+"text": "bayonets",
+"t0": 1.11,
+"hi": true,
+"t1": 1.65
+},
+{
+"text": "won't let",
+"t0": 1.65,
+"hi": false,
+"t1": 2.23
+},
+{
+"text": "a mayor",
+"t0": 2.23,
+"hi": false,
+"t1": 2.51
+},
+{
+"text": "drink his",
+"t0": 2.51,
+"hi": false,
+"t1": 3.09
+},
+{
+"text": "coffee",
+"t0": 3.09,
+"hi": true,
+"t1": 3.859
+},
+{
+"text": "Köpenick",
+"t0": 3.859,
+"hi": false,
+"t1": 4.65
+},
+{
+"text": "near Berlin",
+"t0": 4.65,
+"hi": false,
+"t1": 5.28
+},
+{
+"text": "1906",
+"t0": 5.49,
+"hi": false,
+"t1": 6.28
+},
+{
+"text": "Their captain",
+"t0": 6.63,
+"hi": false,
+"t1": 7.15
+},
+{
+"text": "arrested him",
+"t0": 7.15,
+"hi": false,
+"t1": 8.16
+},
+{
+"text": "Next",
+"t0": 8.53,
+"hi": false,
+"t1": 9.07
+},
+{
+"text": "the town's",
+"t0": 9.07,
+"hi": false,
+"t1": 9.63
+},
+{
+"text": "cash",
+"t0": 9.63,
+"hi": true,
+"t1": 10.1
+},
+{
+"text": "Hours earlier",
+"t0": 10.39,
+"hi": false,
+"t1": 11.45
+},
+{
+"text": "he'd stopped",
+"t0": 11.45,
+"hi": false,
+"t1": 11.75
+},
+{
+"text": "them",
+"t0": 11.75,
+"hi": false,
+"t1": 11.99
+},
+{
+"text": "in the street",
+"t0": 11.99,
+"hi": false,
+"t1": 12.72
+},
+{
+"text": "You can't",
+"t0": 12.99,
+"hi": false,
+"t1": 13.41
+},
+{
+"text": "go to",
+"t0": 13.41,
+"hi": false,
+"t1": 13.69
+},
+{
+"text": "barracks yet",
+"t0": 13.69,
+"hi": false,
+"t1": 14.66
+},
+{
+"text": "Orders from",
+"t0": 14.93,
+"hi": false,
+"t1": 15.45
+},
+{
+"text": "His Majesty",
+"t0": 15.45,
+"hi": true,
+"t1": 16.14
+},
+{
+"text": "Ten soldiers",
+"t0": 16.71,
+"hi": true,
+"t1": 17.23
+},
+{
+"text": "obey",
+"t0": 17.23,
+"hi": false,
+"t1": 17.86
+},
+{
+"text": "He buys",
+"t0": 18.41,
+"hi": false,
+"t1": 18.63
+},
+{
+"text": "their tickets",
+"t0": 18.63,
+"hi": false,
+"t1": 19.46
+},
+{
+"text": "Fix bayonets",
+"t0": 19.91,
+"hi": true,
+"t1": 20.9
+},
+{
+"text": "Then lunch",
+"t0": 21.29,
+"hi": true,
+"t1": 21.82
+},
+{
+"text": "Town hall",
+"t0": 22.35,
+"hi": false,
+"t1": 22.84
+},
+{
+"text": "nobody",
+"t0": 23.49,
+"hi": true,
+"t1": 23.49
+},
+{
+"text": "in or out",
+"t0": 23.49,
+"hi": false,
+"t1": 24.78
+},
+{
+"text": "The mayor",
+"t0": 25.03,
+"hi": false,
+"t1": 25.29
+},
+{
+"text": "demands",
+"t0": 25.29,
+"hi": false,
+"t1": 25.63
+},
+{
+"text": "a warrant",
+"t0": 25.63,
+"hi": true,
+"t1": 26.54
+},
+{
+"text": "My soldiers",
+"t0": 26.782,
+"hi": false,
+"t1": 27.37
+},
+{
+"text": "are my",
+"t0": 27.37,
+"hi": false,
+"t1": 28.05
+},
+{
+"text": "credentials",
+"t0": 28.05,
+"hi": true,
+"t1": 28.62
+},
+{
+"text": "The treasurer",
+"t0": 29.167,
+"hi": false,
+"t1": 29.65
+},
+{
+"text": "refuses",
+"t0": 29.65,
+"hi": false,
+"t1": 30.15
+},
+{
+"text": "until threatened",
+"t0": 30.15,
+"hi": false,
+"t1": 31.21
+},
+{
+"text": "with arrest",
+"t0": 31.21,
+"hi": true,
+"t1": 32.06
+},
+{
+"text": "Two bags",
+"t0": 32.37,
+"hi": true,
+"t1": 32.73
+},
+{
+"text": "of cash",
+"t0": 32.73,
+"hi": true,
+"t1": 33.5
+},
+{
+"text": "He signs",
+"t0": 33.93,
+"hi": false,
+"t1": 34.19
+},
+{
+"text": "a receipt",
+"t0": 34.19,
+"hi": true,
+"t1": 34.98
+},
+{
+"text": "just over",
+"t0": 35.23,
+"hi": false,
+"t1": 35.63
+},
+{
+"text": "four thousand",
+"t0": 35.63,
+"hi": true,
+"t1": 36.31
+},
+{
+"text": "marks",
+"t0": 36.31,
+"hi": false,
+"t1": 36.9
+},
+{
+"text": "The mayor leaves",
+"t0": 37.19,
+"hi": false,
+"t1": 37.83
+},
+{
+"text": "under guard",
+"t0": 37.83,
+"hi": false,
+"t1": 38.74
+},
+{
+"text": "The captain",
+"t0": 39.07,
+"hi": false,
+"t1": 39.41
+},
+{
+"text": "leaves with",
+"t0": 39.41,
+"hi": false,
+"t1": 40.03
+},
+{
+"text": "the bags",
+"t0": 40.03,
+"hi": true,
+"t1": 40.66
+},
+{
+"text": "But look",
+"t0": 40.99,
+"hi": false,
+"t1": 41.33
+},
+{
+"text": "at the proof",
+"t0": 41.33,
+"hi": true,
+"t1": 42.08
+},
+{
+"text": "No warrant",
+"t0": 42.49,
+"hi": true,
+"t1": 43.16
+},
+{
+"text": "A false name",
+"t0": 43.47,
+"hi": true,
+"t1": 44.07
+},
+{
+"text": "on the receipt",
+"t0": 44.07,
+"hi": false,
+"t1": 44.9
+},
+{
+"text": "His coat",
+"t0": 45.19,
+"hi": false,
+"t1": 45.51
+},
+{
+"text": "came from",
+"t0": 45.51,
+"hi": false,
+"t1": 46.03
+},
+{
+"text": "a Potsdam",
+"t0": 46.03,
+"hi": false,
+"t1": 46.55
+},
+{
+"text": "junk dealer",
+"t0": 46.55,
+"hi": true,
+"t1": 47.36
+},
+{
+"text": "He was",
+"t0": 47.71,
+"hi": false,
+"t1": 47.93
+},
+{
+"text": "Wilhelm Voigt",
+"t0": 47.93,
+"hi": true,
+"t1": 49.05
+},
+{
+"text": "shoemaker",
+"t0": 49.05,
+"hi": true,
+"t1": 49.47
+},
+{
+"text": "and ex-convict",
+"t0": 49.47,
+"hi": false,
+"t1": 50.9
+},
+{
+"text": "The mayor",
+"t0": 51.13,
+"hi": false,
+"t1": 51.37
+},
+{
+"text": "said he obeyed",
+"t0": 51.37,
+"hi": true,
+"t1": 52.21
+},
+{
+"text": "because",
+"t0": 52.21,
+"hi": false,
+"t1": 52.59
+},
+{
+"text": "the soldiers did",
+"t0": 52.59,
+"hi": false,
+"t1": 53.838
+},
+{
+"text": "The soldiers",
+"t0": 53.838,
+"hi": false,
+"t1": 54.33
+},
+{
+"text": "said the",
+"t0": 54.33,
+"hi": false,
+"t1": 55.01
+},
+{
+"text": "prosecutor",
+"t0": 55.01,
+"hi": false,
+"t1": 55.66
+},
+{
+"text": "stopped doubting",
+"t0": 55.99,
+"hi": true,
+"t1": 56.71
+},
+{
+"text": "when the police",
+"t0": 56.71,
+"hi": false,
+"t1": 57.25
+},
+{
+"text": "obeyed",
+"t0": 57.25,
+"hi": true,
+"t1": 58.145
+},
+{
+"text": "Obedience",
+"t0": 58.145,
+"hi": true,
+"t1": 58.59
+},
+{
+"text": "was the only",
+"t0": 58.59,
+"hi": false,
+"t1": 59.41
+},
+{
+"text": "proof",
+"t0": 59.41,
+"hi": true,
+"t1": 59.77
+},
+{
+"text": "he ever showed",
+"t0": 59.77,
+"hi": false,
+"t1": 60.88
+}
+]
