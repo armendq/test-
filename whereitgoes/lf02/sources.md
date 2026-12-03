@@ -393,3 +393,41 @@ Used in line 87.
 ## Real media
 
 None chosen in this research pass. The plan is full animation. If the build adds a real photo, it must pass PLAYBOOK point 12 (no artwork as main subject, so no Thomas Nast cover; no readable private handwriting; no logos).
+
+
+## Gate 2 and what changed after it (2026-12-03)
+
+Gate 2 ran twice with both reviewers on the same 87-line draft: once by the 16:38 fire (which then stopped at the usage limit and saved nothing) and once by its rerun at 20:30, which found the first round in the two chats afterwards. ChatGPT: fix first, both times. Grok: build, both times. Full answers: private Posting project, scenario review log.
+
+Adopted
+- Line 1 rebuilt on ChatGPT's idea (the stranger first): "A stranger may read this child's letter to Santa. But first, the U.S. Postal Service opens it, and blacks out the child's last name and address." Old line 2 merged into it. "May", no promise of adoption.
+- Tense (ChatGPT, lines 15, 54, 81): the film goes out on 2026-12-05 02:50 Prague time, before both U.S. deadlines. "The twenty twenty-six deadline: postmarked by December fifth." / "For twenty twenty-six, the last day to adopt and ship is December twelfth" / "Once the website closes, the season is over."
+- Line 22 (ChatGPT): "A two thousand five revision says ..." instead of "Since two thousand five, it has said": U10 is a revision of the manual and cites the 1912 order, so 2005 did not introduce the practice.
+- Line 25 (ChatGPT): "If it is accepted, the letter goes up ..." (U2, U3: no guarantee a letter is posted).
+- Line 41 (ChatGPT): "Permission returned in nineteen eleven." added before the 1912 line (U9: Nov. 1, 1911, renewed 1912; wrinkle 1).
+- Line 51 (ChatGPT): the 19,000 are post offices that accept the packages (U3), not participants: "carry a box to one of more than nineteen thousand post offices that accept these packages."
+- Lines 83 and 84 (ChatGPT): limited to the program: "Operation Santa's answer is short. Adopted or not, the program does not keep any physical letters after the season is over." The film names no disposal method (U3 gives none): the envelope fades.
+- "Adopt" explained on first use (ChatGPT): "People can adopt a letter there: pick one, and send the gifts themselves."
+- Line 62 split and shortened (ChatGPT). Line 5 shortened (Grok). Line 79 "Every letter is opened. Only thousands get a reply." (Grok).
+- Line 20: "most were destroyed" became "Clerks opened them, and destroyed the ones they could not return." (U9's own wording; "most" is N1 only).
+- Line 56: the quote now matches the FAQ: "the only way to know is if you receive a gift."
+- Cuts (ChatGPT and Grok): lines 7 (1871 cover), 28 (Spanish filter), 43 (New York 2012), 68 (Indiana hand postmark), 70 (scanners), 73 (Canada 2026 total), 76 (local post office). 1,554 words became 1,408.
+- Chapter 2 kicker (ChatGPT scored the Easter Rabbit kicker 6): the 1979 fact moved up behind the manual line, and the chapter ends on "And a posted letter still has to be chosen."
+- Never-seen shot: ChatGPT's. Two envelopes, two postal systems: the American one fades after the season, the Finnish twin gets an archive reference and slides onto the shelf while the seasons pass in the archive window. Grok's shot (the black bar sliding in real time, the ID, the QR scan with the label out of sight) is the cold open and the counter scene as planned.
+
+Not adopted
+- ChatGPT's last line ("Christmas ends. Their wishes become history."): a summary after the kicker; the film ends on the fact and the picture (PLAYBOOK point 11).
+- Grok: drop "After that" in line 40 (the source ties the jump to the 1907 announcement); drop the historian from the 1979 line (single source, the attribution stays); cut line 64 (the child's own letter rides home: U11 and U16 both say so, and it is the picture of that part).
+- ChatGPT's title "Who Really Reads Your Letter to Santa?" and Grok's "Letters to Santa: Who Opens Them and Where the Paper Ends Up": merged into "Letter to Santa: Who Really Opens It, and Where It Goes" (the searched phrase first, 55 characters).
+- ChatGPT asked to verify lines 42, 64 and 78 to 80 again: checked against U5/U11 (1940s), U11/U16 (both letters in one envelope), P1/P2/P5 (30,000 a day), P3/Y1 (replies, spring). All stand.
+
+Voice: Kokoro af_heart, speed 1.0, every line once. Two lines changed after a Whisper pass on the take: "USPS Operation Santa" was read as one word, now "the Postal Service's Operation Santa"; "Finnish public broadcaster Yle" now "Finland's public broadcaster" (the screen names Yle, 2017). Whisper still hears "Rovaniemi" as "Rovinemy"; kept.
+
+On-screen text checked against this file on 2026-12-03: every date, number and quote on screen has its line above. Drawn schematically and said so in the description: rooms, the website, ID numbers (shown as ####), the archive shelves and their year labels. "Too bumpy to scan" was removed from the upload panel (U6 gives no reason). No real person, logo or real handwriting on screen.
+
+## Copy check (2026-12-03, yt-dlp, top 12 for "where do letters to santa go" and for "what happens to letters to santa usps operation santa"; titles, channels, lengths and views only, the films were not watched)
+
+- Today I Found Out, "Where Do Letters to Santa Actually Go?", 18:01, about 76,000 views: the leading film, a host-read history essay. Its title matched our working title, so ours changed.
+- Bri Reads, "How to Write a Letter to Santa", 9:58, about 694,000 views: a writing lesson for children. Santatelevision, "Best letters to Santa Claus", Rovaniemi, 10:40, about 184,000: real footage from the Finnish post office. Global News, "How to send letters to Santa Claus from Canada", 1:41, about 33,000: news clip.
+- News clips on USPS Operation Santa (USPS, Good Morning America, CBS, FOX, local stations), each under 6,000 views; small how-to and faceless uploads under 1,000 ("What Happens to a Letter to Santa After You Mail It?", 4:06, 184 views; "There's a Real Town Where Letters to Santa Still Get Answered", 14:31).
+- Result: no result follows one drawn envelope through the redaction, the hidden label and four addresses, and none ends on the Finnish archive (0 of 24 by title). Opening and visual angle differ: run.

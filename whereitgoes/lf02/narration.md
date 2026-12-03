@@ -1,6 +1,6 @@
 # Where It Goes, long-form 2: narration draft (letter to Santa)
 
-Status: draft for gate 2, written 2026-12-02. Not recorded. Voice af_heart at speed 1.0, about 165 words a minute (long-form 1: 1,420 words ran 8:38).
+Status: the gate 2 draft of 2026-12-02 with its source tags. The FINAL text is script.py (1,408 words, voiced 2026-12-03); sources.md, section "Gate 2 and what changed after it", lists every change. Voice af_heart at speed 1.0, about 165 words a minute (long-form 1: 1,420 words ran 8:38).
 Thread: ONE envelope, written at a kitchen table in the United States by an unnamed child with a parent helping. It has a simple face and appears in every chapter. In chapter 5 only its address label changes.
 Numbers are spelled as words for the voice. Tags in brackets point to sources.md. A line marked (1) rests on a single source (see sources.md, "Single-source facts"). Lines with no tag are bridges with no factual claim.
 Ending type: twist (the U.S. program keeps no paper letters; a sample of Santa's mail is kept in Finland's National Archives).
