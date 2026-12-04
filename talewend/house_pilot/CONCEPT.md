@@ -23,6 +23,7 @@ A family moves into an old house. The house kept one object from everyone who ev
 11. Safety: campfire-level spooky only. No gore, no child harmed on screen, no adult horror with family-style characters. The finished film gets judged for child-directed signals, not the label (ChatGPT).
 
 ## Route for the pilot (decision of the chat session, reviewers' objection noted)
+OWNER ORDER 2026-12-04 16:47: "post it on youtube as well". From story 1 the pilot posts on Talewend's YouTube too (Short, not made for kids). The lines below that keep it off YouTube are overridden; their risk note stands as a thing to watch.
 - Talewend's TikTok and Instagram only, on the nights LAST STOP leaves free, 7 films. NOT on YouTube during the pilot: YouTube classifies family-style cartoons, the old Night Bus uploads were partly made for kids, and LAST STOP tells deaths and disappearances on that channel. TikTok is where the benchmark lives.
 - ChatGPT did not agree with sharing a channel and asked for a separate identity. Not adopted for the pilot: new accounts are frozen, need the owner, and start with no distribution. If the pilot wins, a separate identity is the first question for the owner.
 - One scoreboard at 48 hours (LEAD PLAN point 2), TikTok and Instagram, against the LAST STOP films of the same nights' neighbours. Read after 7 films.
