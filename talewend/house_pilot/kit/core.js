@@ -142,9 +142,10 @@ export function endCard(k, next, o = {}) {
   ctx.fillStyle = 'rgba(255,185,94,0.9)'; ctx.fillRect(W / 2 - 150, 1004 + up, 300, 3);
   ctx.font = `700 40px "${SANS}"`; try { ctx.letterSpacing = '8px'; } catch (e) {} ctx.fillStyle = 'rgba(244,235,221,0.8)'; ctx.fillText('NEXT', W / 2, 1082 + up);
   try { ctx.letterSpacing = '0px'; } catch (e) {} ctx.font = `700 96px "${SERIF}"`; ctx.fillStyle = P.amberCss; ctx.fillText(next, W / 2, 1180 + up);
+  const dy = o.next2 ? 104 : 0; if (o.next2) ctx.fillText(o.next2, W / 2, 1284 + up);          // a long title takes a second line (story 2 on); the words below move down with it
   ctx.restore();
-  chip('FOLLOW', W / 2, 1330, { a: clamp(k * 1.2), size: 38 });
-  ctx.save(); ctx.globalAlpha = clamp(k * 1.2) * 0.75; ctx.font = `600 30px "${SANS}"`; ctx.textAlign = 'center'; try { ctx.letterSpacing = '5px'; } catch (e) {} ctx.fillStyle = P.cream; ctx.fillText(o.label ?? 'FICTION', W / 2, 1420); ctx.restore();
+  chip('FOLLOW', W / 2, 1330 + dy, { a: clamp(k * 1.2), size: 38 });
+  ctx.save(); ctx.globalAlpha = clamp(k * 1.2) * 0.75; ctx.font = `600 30px "${SANS}"`; ctx.textAlign = 'center'; try { ctx.letterSpacing = '5px'; } catch (e) {} ctx.fillStyle = P.cream; ctx.fillText(o.label ?? 'FICTION', W / 2, 1420 + dy); ctx.restore();
 }
 // ---------- finishing: vignette, grain, fades, overlays, captions
 const vg = (() => { const c = document.createElement('canvas'); c.width = W / 4; c.height = H / 4; const g = c.getContext('2d'); const gr = g.createRadialGradient(c.width / 2, c.height * 0.46, c.height * 0.24, c.width / 2, c.height * 0.5, c.height * 0.74); gr.addColorStop(0, 'rgba(0,0,0,0)'); gr.addColorStop(1, 'rgba(2,3,14,0.6)'); g.fillStyle = gr; g.fillRect(0, 0, c.width, c.height); return c; })();

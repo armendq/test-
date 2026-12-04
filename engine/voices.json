@@ -151,6 +151,6 @@
    "narrator": "af_sarah",
    "speed": 1.0
   },
-  "note": "Talewend fiction pilot The House That Keeps Things (from 2026-12-04): ONE narrator, an adult woman looking back, no dialogue voices. No other key uses this voice. Tempo about 1.0, never above 1.05, set per film in voice.json. Picked on 2026-12-04 from four premade voices by a measured test line (lowest pitch movement, darkest spectrum): the three IDs named in the task (Matilda, Sarah, Laura) were already used by other keys."
+  "note": "Talewend fiction series The House That Keeps Things (from 2026-12-04): ONE narrator, an adult woman looking back, no dialogue voices. No other key uses this voice. Pace since story 2 (CONCEPT.md F5, owner verdict of 2026-12-04): she tells a story to someone, 3.3 to 3.6 words a second measured on the final file, tempo 1.08 to 1.16 set per film in voice.json, every silence inside a line capped at 0.18 s or less, gaps between lines 0.15 to 0.3 s, and only the holds the script names. Delivery since story 2: stability 0.30 and style 0.55, plus a direction in square brackets per line (model eleven_v4 acts on it and does not speak it); check every take with Whisper, because a direction can make the voice repeat a phrase. Story 1 ran at tempo 1.04 under the old rule (never above 1.05). Picked on 2026-12-04 from four premade voices by a measured test line (lowest pitch movement, darkest spectrum): the three IDs named in the task (Matilda, Sarah, Laura) were already used by other keys."
  }
 }

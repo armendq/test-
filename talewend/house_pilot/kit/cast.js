@@ -1,7 +1,10 @@
-// THE HOUSE THAT KEEPS THINGS: series kit, part 2 of 3. The cast: our own soft, clay-like figures with rounded heads and calm faces.
-// Small changes of brow, lid and mouth carry the feeling. No bouncing, no oversized eyes, nothing preschool, no block figures.
-// person(def) builds a figure (origin at the feet, facing +z). f.pose({...}) sets limbs and face. dog() is Mabel. shoe() is the hero of story 1.
-import { THREE, soft, basic, mesh, sph, cap, cyl, rbox, lathe, grp, glow, clamp, lerp, P } from './core.js';
+// THE HOUSE THAT KEEPS THINGS: series kit, part 2 of 3. The cast: our own soft, clay-like figures with rounded heads.
+// Since story 2 (owner verdict of 2026-12-04, CONCEPT.md F6) the faces ACT: eyes that widen in fright, a mouth that opens wide
+// (gasp, laugh, yawn), a real smile with cheeks, brows that jump, a tear. At rest the face is calm and the eyes are human-sized:
+// every new pose value defaults to 0, so story 1 renders as before. Still no block figures and no doll eyes at rest.
+// person(def) builds a figure (origin at the feet, facing +z). f.pose({...}) sets limbs and face. dog() is Mabel (story 2 adds lie, perked
+// ears, wide eyes, a tongue and a place for her collar). shoe() is the hero of story 1, collar() the hero of story 2.
+import { THREE, soft, basic, mesh, box, sph, cap, cyl, rbox, lathe, grp, glow, clamp, lerp, P } from './core.js';
 
 const dark = (hex, k) => new THREE.Color(hex).multiplyScalar(k).getHex();
 
@@ -67,7 +70,8 @@ export function person(d) {
     const hl = sph(er * 0.15, basic(0xFFFFFF), { p: [er * 0.2, er * 0.22, er * 0.56], to: g, cast: false });
     const lidP = grp({ to: g }); mesh(new THREE.SphereGeometry(er * 1.2, 16, 8, 0, Math.PI * 2, 0, Math.PI * 0.5), skin, { s: [1.14, 0.94, 0.62], to: lidP, cast: false });
     const lowP = grp({ to: g }); mesh(new THREE.SphereGeometry(er * 1.2, 16, 8, 0, Math.PI * 2, Math.PI * 0.5, Math.PI * 0.5), skin, { s: [1.14, 0.94, 0.62], to: lowP, cast: false });
-    return { g, ir, hl, lidP, lowP, s };
+    const joy = mesh(new THREE.TorusGeometry(er * 0.86, er * 0.2, 6, 14, Math.PI), soft(dark(d.hair, 0.5), { roughness: 1 }), { p: [0, -er * 0.34, er * 1.0], s: [1.12, 0.85, 0.5], to: g, cast: false }); joy.visible = false;
+    return { g, ir, hl, lidP, lowP, s, joy };
   });
   const browM = soft(d.brow ?? dark(d.hair, 0.8), { roughness: 1 });
   const brows = [-1, 1].map((s) => { const b = grp({ p: [s * ex, ey + hr * 0.27, ez * 1.04], to: head }); cap(hr * 0.032, hr * 0.2, browM, { r: [0, 0, Math.PI / 2], to: b, cast: false }); b.rotation.y = s * 0.32; return b; });
@@ -76,6 +80,19 @@ export function person(d) {
   const mouthP = grp({ p: [0, -hr * 0.45, hr * 0.885], r: [-0.14, 0, 0], to: head });
   const mHalf = [-1, 1].map((s) => { const g = grp({ to: mouthP }); cap(hr * 0.026, hr * 0.13, mouthM, { p: [s * hr * 0.075, 0, 0], r: [0, 0, Math.PI / 2], to: g, cast: false }); return g; });
   const mOpen = sph(hr * 0.075, soft(0x3A1616), { p: [0, -hr * 0.01, hr * 0.0], s: [1.2, 0.01, 0.4], to: mouthP, cast: false });
+  // the acting mouth (pose value "gape"): a dark opening with upper teeth and a tongue, a lower lip, and a chin that drops with it
+  const gapeG = grp({ to: mouthP }); gapeG.visible = false;
+  const cavity = sph(hr * 0.1, soft(0x2E0E10, { roughness: 0.9 }), { to: gapeG, cast: false });
+  const teeth = rbox(hr * 0.2, hr * 0.05, hr * 0.03, soft(0xF4EFE6, { roughness: 0.4 }), { to: gapeG, cast: false, rad: hr * 0.012 });
+  const tongueIn = sph(hr * 0.075, soft(0xC96A6A, { roughness: 0.7 }), { to: gapeG, cast: false });
+  const lipRing = mesh(new THREE.TorusGeometry(1, 0.13, 8, 28), soft(dark(d.mouth ?? 0x7A3A34, 0.8), { roughness: 0.85 }), { to: gapeG, cast: false });
+  const chin = sph(hr * 0.36, d.beard ? soft(d.beard, { roughness: 1 }) : skin, { p: [0, -hr * 0.52, hr * 0.5], s: [1, 0.9, 1], to: head, cast: false }); chin.visible = false;
+  const tongueTip = sph(hr * 0.062, soft(0xD97A7A, { roughness: 0.6 }), { p: [hr * 0.11, -hr * 0.47, hr * 0.915], s: [1, 0.75, 0.9], to: head, cast: false }); tongueTip.visible = false;
+  // cheeks that lift in a real smile, and one small bright tear
+  const cheekM = soft(new THREE.Color(d.skin).lerp(new THREE.Color(0xE0705E), 0.22).getHex());
+  const cheeks = [-1, 1].map((s) => { const m = sph(hr * 0.17, cheekM, { p: [s * hr * 0.6, -hr * 0.3, hr * 0.68], s: [1, 0.7, 0.4], to: head, cast: false }); m.visible = false; return m; });
+  const tearG = grp({ to: head }); sph(hr * 0.042, basic(0xE6F4FF), { s: [0.8, 1.3, 0.6], to: tearG, cast: false }); const tearGlow = glow(0xCFE6FF, hr * 0.5, { a: 0.55, to: tearG }); tearG.visible = false;
+  const tearTrail = cyl(hr * 0.012, hr * 0.012, 1, basic(0xBFDCF2, { transparent: true, opacity: 0.55 }), { to: head, cast: false }, 6); tearTrail.visible = false;
   // hair
   const hairG = grp({ to: head }); const shell = (th0, th1, o = {}) => mesh(new THREE.SphereGeometry(hr * (o.k ?? 1.07), 28, 16, 0, Math.PI * 2, th0, th1), hairM, Object.assign({ s: [1, 1.06, 1.0], to: hairG }, o));
   const st = d.style;
@@ -91,7 +108,9 @@ export function person(d) {
   if (d.cheek) for (const s of [-1, 1]) sph(hr * 0.2, soft(d.cheek, { transparent: true, opacity: 0.35 }), { p: [s * hr * 0.56, -hr * 0.26, hr * 0.74], s: [1, 0.7, 0.3], to: head, cast: false });
   const F = { root, body, head, aL, aR, lL, lR, eyes, brows, h, hr, def: d, legLen, torsoLen };
   // pose: every value optional. Arms: f forward raise, o outward, e elbow bend, t twist. Legs: f hip flex, k knee bend, o outward.
-  // Face: look [x, y] (-1..1), lid 0 open .. 1 shut, brow lift (-1..1), browIn (inner ends up = worried > 0, down = stern < 0), smile (-1..1), open 0..1.
+  // Face: look [x, y] (-1..1), lid 0 open .. 1 shut, brow lift (-1..2.2: above 1 the brows jump), browIn (inner ends up = worried > 0, down = stern < 0), smile (-1..1), open 0..1.
+  // Acting (story 2): wide 0..1 (eyes widen in fright or wonder), gape 0..1 (the mouth opens wide: gasp, laugh, yawn), round 0..1 (an "oh" instead of a wide mouth),
+  // joy 1 (laughing eyes: shut, in an upward arc), smile above 0.3 lifts the cheeks, tear 0..1 (a bright drop runs down the cheek; tearSide 1 or -1), tongue 0..1 (the tip at the corner of the mouth), shrug (shoulders up).
   F.pose = (p = {}) => {
     const A = (a, v = {}) => { a.sh.rotation.set(-(v.f ?? 0.05), v.t ?? 0, a.s * (v.o ?? 0.1)); a.el.rotation.set(-(v.e ?? 0.12), 0, a.s * (v.eo ?? 0)); };
     A(aL, p.armL); A(aR, p.armR);
@@ -99,16 +118,40 @@ export function person(d) {
     Lg(lL, p.legL); Lg(lR, p.legR);
     body.rotation.set(p.lean ?? 0, p.twist ?? 0, p.tilt ?? 0); body.position.y = legLen + (p.drop ?? 0); lL.hp.position.y = lR.hp.position.y = legLen + (p.drop ?? 0);
     const hd = p.head ?? [0, 0, 0]; head.rotation.set(-hd[1], hd[0], hd[2] ?? 0);
-    const look = p.look ?? [0, 0], lid = p.lid ?? 0.12, bl = p.brow ?? 0, bi = p.browIn ?? 0, sm = p.smile ?? 0, op = p.open ?? 0;
+    const look = p.look ?? [0, 0], bl = p.brow ?? 0, bi = p.browIn ?? 0, sm = p.smile ?? 0, op = p.open ?? 0;
+    const wd = clamp(p.wide ?? 0), gp = clamp(p.gape ?? 0), rd = clamp(p.round ?? 0), jy = (p.joy ?? 0) > 0.5, lid = jy ? 1 : (p.lid ?? 0.12) - 0.5 * wd, smc = clamp(sm, -1, 1);
     eyes.forEach((e) => { e.ir.position.x = er * 0.3 * look[0]; e.ir.position.y = er * 0.24 * look[1]; e.hl.position.x = er * 0.2 + er * 0.3 * look[0]; e.hl.position.y = er * 0.22 + er * 0.24 * look[1];
-      e.lidP.rotation.x = lerp(-0.75, 0.82, clamp(lid, -0.5, 1)); e.lowP.rotation.x = lerp(0.62, 0.02, clamp(lid, -0.5, 1)) - (p.squint ?? 0) * 0.3; });
-    brows.forEach((b, i) => { const s = i ? 1 : -1; b.position.y = ey + hr * (0.27 + 0.07 * bl); b.rotation.z = -s * bi * 0.34; });
-    mHalf.forEach((g, i) => { const s = i ? 1 : -1; g.rotation.set(0, s * 0.3, s * clamp(sm, -1, 1) * 0.42); g.position.y = -clamp(sm, -1, 1) * hr * 0.022; });
-    mOpen.scale.set(1.2 - 0.3 * op, Math.max(0.01, op * 0.9), 0.4); mOpen.visible = op > 0.03;
+      e.joy.visible = jy; e.g.scale.set(1 + 0.16 * wd, 1 + 0.5 * wd, 1); e.ir.scale.set((1 - 0.16 * wd) / (1 + 0.16 * wd), (1 - 0.16 * wd) / (1 + 0.5 * wd), 0.5);
+      e.lidP.rotation.x = lerp(-0.75, 0.82, clamp(lid, -0.6, 1)); e.lowP.rotation.x = lerp(0.62, 0.02, clamp(lid, -0.6, 1)) - (p.squint ?? 0) * 0.3; });
+    brows.forEach((b, i) => { const s = i ? 1 : -1; b.position.y = ey + hr * (0.27 + 0.07 * bl + 0.05 * wd); b.rotation.z = -s * bi * 0.34; });
+    const up = hr * 0.03 * gp;                                   // the upper lip lifts a little as the mouth opens
+    mHalf.forEach((g, i) => { const s = i ? 1 : -1; g.visible = gp < 0.12; g.rotation.set(0, s * 0.3, s * smc * (0.42 + 0.2 * Math.max(0, smc))); g.position.y = -smc * hr * 0.022 + up; g.scale.set(1 + 0.4 * Math.max(0, smc), 1, 1); });
+    mOpen.scale.set(1.2 - 0.3 * op, Math.max(0.01, op * 0.9), 0.4); mOpen.visible = op > 0.03 && gp < 0.03;
+    gapeG.visible = chin.visible = gp > 0.03;
+    if (gp > 0.03) { const hh = hr * 0.36 * gp, ww = hr * (0.21 + 0.07 * Math.max(0, smc) - 0.07 * rd);
+      cavity.position.set(0, -hh * 0.5 + up * 0.5, -hr * 0.03); cavity.scale.set(ww / (hr * 0.1), Math.max(0.05, hh * 0.56 / (hr * 0.1)), 0.42);
+      teeth.position.set(0, up - hr * 0.035, hr * 0.012); teeth.scale.set(ww / (hr * 0.115), 1, 1); teeth.visible = gp > 0.22 && rd < 0.6;
+      tongueIn.position.set(0, -hh * 0.82, -hr * 0.005); tongueIn.scale.set(ww / (hr * 0.1) * 0.75, 0.55, 0.5); tongueIn.visible = gp > 0.3;
+      lipRing.position.set(0, -hh * 0.5 + up * 0.5, -hr * 0.012); lipRing.scale.set(ww * 1.04, Math.max(hr * 0.03, hh * 0.56), hr * 0.16);
+      chin.position.set(0, -hr * (0.5 + 0.3 * gp), hr * (0.5 - 0.08 * gp)); mouthP.rotation.x = -0.14 - 0.22 * gp; } else mouthP.rotation.x = -0.14;
+    const ck = clamp((smc - 0.3) / 0.7); cheeks.forEach((m, i) => { m.visible = ck > 0.02; m.position.y = -hr * (0.3 - 0.06 * ck); m.scale.set(0.4 + 0.6 * ck, (0.4 + 0.6 * ck) * 0.7, 0.4); });
+    const tr = p.tear ?? 0; tearG.visible = tearTrail.visible = tr > 0.01;
+    if (tr > 0.01) { const ts = p.tearSide ?? 1, onFace = (y) => Math.sqrt(Math.max(0.04, 1 - (0.4 * 0.4) - (y / 1.06) * (y / 1.06))) * hr * 0.99, y0 = ey / hr - 0.2, y1 = y0 - 0.5 * clamp(tr);
+      tearG.position.set(ts * ex * 1.08, y1 * hr, onFace(y1) + hr * 0.02); tearGlow.material.opacity = 0.5 * clamp(tr * 4);
+      const ym = (y0 + y1) / 2; tearTrail.position.set(ts * ex * 1.08, ym * hr, onFace(ym) + hr * 0.004); tearTrail.scale.set(1, Math.max(0.001, (y0 - y1) * hr), 1); tearTrail.rotation.x = -0.35 - 0.5 * (y0 - ym); }
+    tongueTip.visible = (p.tongue ?? 0) > 0.05; tongueTip.position.x = hr * 0.1 * (p.tongueSide ?? 1);
+    aL.sh.position.y = aR.sh.position.y = torsoLen * 0.87 + (p.shrug ?? 0) * h * 0.022;
     return F;
   };
   F.legs = (v) => { lL.hp.visible = lR.hp.visible = v; return F; };
   F.at = (x, y, z, ry = 0) => { root.position.set(x, y, z); root.rotation.set(0, ry, 0); return F; };
+  // reach(which, worldPoint, swivel): after pose(), bends that arm so its hand lies on the point (as far as the arm is long). swivel turns the elbow out (+) or in (-).
+  F.reach = (which, target, swivel = 0) => { const a = which === 'R' ? aR : aL; root.updateMatrixWorld(true); const tl = body.worldToLocal(target.clone()).sub(a.sh.position), L1 = ua, L2 = fa + limb * 0.5;
+    const dd = Math.min(tl.length(), (L1 + L2) * 0.999), e = Math.PI - Math.acos(clamp((L1 * L1 + L2 * L2 - dd * dd) / (2 * L1 * L2), -1, 1)); a.el.rotation.set(-e, 0, 0);
+    const h0 = new THREE.Vector3(0, -L1 - L2 * Math.cos(e), L2 * Math.sin(e)).normalize(), q = new THREE.Quaternion().setFromUnitVectors(h0, tl.clone().normalize());
+    if (swivel) q.premultiply(new THREE.Quaternion().setFromAxisAngle(tl.clone().normalize(), a.s * swivel)); a.sh.quaternion.copy(q); root.updateMatrixWorld(true); return F; };
+  F.headPos = () => head.getWorldPosition(new THREE.Vector3());
+  F.mouthPos = () => head.localToWorld(new THREE.Vector3(0, -hr * 0.5, hr * 1.02));
   F.handPos = (which = 'R') => (which === 'R' ? aR : aL).hand.getWorldPosition(new THREE.Vector3());
   F.pose(); return F;
 }
@@ -120,6 +163,10 @@ export const CAST = {
   sister: { h: 1.08, hr: 0.128, skin: 0xDDA883, hair: 0x5A3822, style: 'pigtails', top: 0xA8322E, bottom: 0xA8322E, feet: 0xE9DFCF, collar: 0xEFE3CF, buttons: 0xEFE3CF, cuff: true, legK: 0.4, torsoK: 0.34 },   // six: red pyjamas
   mom: { h: 1.66, hr: 0.14, skin: 0xD7A07A, hair: 0x6A3A24, style: 'lowbun', top: 0xB9A88C, bottom: 0x39405A, feet: 0x8B6F5A, hem: true, collar: true, cuff: true },                 // oatmeal knit, dark trousers
   dad: { h: 1.82, hr: 0.143, skin: 0xCB926C, hair: 0x33241B, style: 'short', beard: 0x3B2A20, top: 0x34506E, bottom: 0x4A3B30, feet: 0x5B4A3F, hem: true, collar: true, cuff: true, sw: 0.25 },   // navy jumper, brown trousers, beard
+  // night clothes (story 2): the narrator in her bathrobe, Mom in a robe, Dad in striped pyjamas. The brother sleeps in his hoodie, the sister is always in red pyjamas.
+  kidNight: { h: 1.36, hr: 0.138, skin: 0xD9A27C, hair: 0x4A2E1E, style: 'bob', top: 0xB7A6D6, bottom: 0x8E86B8, feet: 0xE6DCCB, hem: true, collar: 0xD9CFF0, cuff: true, open: 0xEFE6F4 },     // lavender bathrobe over a pale nightshirt
+  momNight: { h: 1.66, hr: 0.14, skin: 0xD7A07A, hair: 0x6A3A24, style: 'lowbun', top: 0xB8707A, bottom: 0x7A4A58, feet: 0xD9C7B0, hem: true, collar: 0xD9A0A6, cuff: true, open: 0xEADFD2 },   // dusty rose robe
+  dadNight: { h: 1.82, hr: 0.143, skin: 0xCB926C, hair: 0x33241B, style: 'short', beard: 0x3B2A20, top: 0x8FB0D6, bottom: 0x8FB0D6, feet: 0x6A5A4A, collar: 0xDCE8F4, buttons: 0xF2F2EE, cuff: true, sw: 0.25 },   // pale blue pyjamas
   lady: { h: 1.54, hr: 0.136, skin: 0xE2B798, hair: 0xECE8E0, brow: 0xBDB6AC, style: 'bun', top: 0x58708A, bottom: 0x4B3A4E, feet: 0x54433A, open: 0xEFE6D6, skirt: 0.34, skirtColor: 0x4B3A4E, tights: 0x6B6170, glasses: 0xB89B62, cuff: true, legK: 0.43 },   // the old woman: white hair, dusty blue cardigan
   // the memory (sepia): the girl of six, and her parents
   girl: { h: 1.06, hr: 0.126, skin: 0xE0B090, hair: 0x6B4A30, style: 'pigtails', tie: 0xC9B79A, top: 0xB9A27C, bottom: 0xB9A27C, feet: 0xD8CDB8, skirt: 0.2, skirtColor: 0xB9A27C, tights: 0xD8CDB8, collar: 0xE9DEC8, legK: 0.4, torsoK: 0.34 },
@@ -138,24 +185,35 @@ export function dog(o = {}) {
   cap(0.046, 0.075, grey, { p: [0, -0.032, 0.115], r: [Math.PI / 2 + 0.1, 0, 0], s: [1.08, 1, 0.8], to: head }); sph(0.021, soft(0x1E1A1A, { roughness: 0.5 }), { p: [0, -0.014, 0.198], s: [1.2, 0.85, 0.9], to: head, cast: false });
   const jaw = cap(0.03, 0.05, grey, { p: [0, -0.064, 0.092], r: [Math.PI / 2 + 0.05, 0, 0], to: head, cast: false });
   const ears = [-1, 1].map((s) => { const e = grp({ p: [s * 0.086, 0.048, -0.015], to: head }); sph(0.06, coatD, { p: [s * 0.014, -0.072, 0], s: [0.4, 1.3, 0.85], to: e }); return e; });
-  const eyes = [-1, 1].map((s) => { const g = grp({ p: [s * 0.047, 0.022, 0.087], to: head }); sph(0.0175, soft(0x1A1210, { roughness: 0.3 }), { s: [1, 1, 0.6], to: g, cast: false }); sph(0.0045, basic(0xFFFFFF), { p: [0.005, 0.006, 0.011], to: g, cast: false });
-    const lid = grp({ to: g }); mesh(new THREE.SphereGeometry(0.022, 12, 6, 0, Math.PI * 2, 0, Math.PI * 0.5), coat, { s: [1.1, 1, 0.75], to: lid, cast: false }); return { g, lid }; });
+  const eyes = [-1, 1].map((s) => { const g = grp({ p: [s * 0.047, 0.022, 0.087], to: head }); const dk = sph(0.0175, soft(0x1A1210, { roughness: 0.3 }), { s: [1, 1, 0.6], to: g, cast: false }); const hl = sph(0.0045, basic(0xFFFFFF), { p: [0.005, 0.006, 0.011], to: g, cast: false });
+    const wh = sph(0.0185, soft(0xEDE6DA, { roughness: 0.5 }), { p: [0, 0, -0.002], s: [1.15, 1.1, 0.55], to: g, cast: false }); wh.visible = false;      // the white that shows when her eyes go wide
+    const lid = grp({ to: g }); mesh(new THREE.SphereGeometry(0.022, 12, 6, 0, Math.PI * 2, 0, Math.PI * 0.5), coat, { s: [1.1, 1, 0.75], to: lid, cast: false }); return { g, lid, wh, dk, hl }; });
+  const tongue = grp({ p: [0, -0.07, 0.125], to: head }); rbox(0.03, 0.007, 0.06, soft(0xD97A7A, { roughness: 0.6 }), { p: [0, 0, 0.022], to: tongue, cast: false, rad: 0.003 }); tongue.visible = false;
+  const collarMount = grp({ p: [0, 0.035, 0.024], r: [0.65, 0, 0], to: neck });          // a ring here circles her neck (see collar().ring)
+  if (o.headK) head.scale.setScalar(o.headK);
   const brows = [-1, 1].map((s) => sph(0.013, grey, { p: [s * 0.047, 0.053, 0.084], s: [1.5, 0.5, 0.6], to: head, cast: false }));
   const LY = 0.25, legs = [[0.08, 0.19], [-0.08, 0.19], [0.08, -0.2], [-0.08, -0.2]].map(([x, z], i) => { const hp = grp({ p: [x, LY, z], to: root }); cap(0.047, 0.1, coat, { p: [0, -0.095, 0], to: hp }); sph(0.07, coat, { p: [0, 0.03, 0], s: [0.8, 1.15, i < 2 ? 1.0 : 1.25], to: hp }); sph(0.05, grey, { p: [0, -0.205, 0.018], s: [1, 0.62, 1.3], to: hp }); return hp; });
   const tailP = grp({ p: [0, 0.07, -0.32], to: body }); cap(0.028, 0.2, coat, { p: [0, 0.0, -0.11], r: [Math.PI / 2, 0, 0], to: tailP }); sph(0.03, grey, { p: [0, 0, -0.23], to: tailP, cast: false });
-  const D = { root, body, head, neck, ears, legs, tailP, eyes, brows, jaw };
+  const D = { root, body, head, neck, ears, legs, tailP, eyes, brows, jaw, collarMount };
   // pose: head [yaw, pitch], neck (+ lowers the head), tail (-1 tucked down .. 0 level .. 1 up), wag (side angle), walk phase (radians),
   // crouch 0..1 (front down), lid 0..1, ear (0 hanging .. 1 pinned back), sit 0..1, brow, jaw
+  // story 2: lie 0..1 (down on her belly, legs folded), earUp 0..1 (ears perked), wide 0..1 (eyes wide, the whites show), tongue 0..1, roll (head tilt)
   D.pose = (p = {}) => {
     const hd = p.head ?? [0, 0]; neck.rotation.set(p.neck ?? 0, hd[0] * 0.5, 0); head.rotation.set(-hd[1], hd[0] * 0.5, p.roll ?? 0);
     tailP.rotation.set(lerp(0.15, -1.25, clamp(-(p.tail ?? 0))) + Math.max(0, p.tail ?? 0) * 0.9, p.wag ?? 0, 0);
     const ph = p.walk, cr = p.crouch ?? 0, sit = p.sit ?? 0; legs.forEach((l, i) => { const a = ph === undefined ? 0 : Math.sin(ph + (i === 0 || i === 3 ? 0 : Math.PI)) * 0.42; l.rotation.set(a, 0, 0); l.position.y = LY - cr * (i < 2 ? 0.05 : 0.015); });
     body.rotation.set(cr * 0.14 - sit * 0.62, 0, 0); body.position.y = BY - cr * 0.04 - sit * 0.1 + (ph === undefined ? 0 : Math.abs(Math.sin(ph)) * 0.008);
     if (sit) { legs[2].rotation.set(-1.25 * sit, 0, 0.25 * sit); legs[3].rotation.set(-1.25 * sit, 0, -0.25 * sit); legs[2].position.y = legs[3].position.y = LY - 0.13 * sit; legs[0].rotation.x = 0.1 * sit; legs[1].rotation.x = 0.1 * sit; }
-    eyes.forEach((e) => (e.lid.rotation.x = lerp(-0.8, 0.75, clamp(p.lid ?? 0.25)))); ears.forEach((e, i) => e.rotation.set(-(p.ear ?? 0) * 0.5, 0, (i ? -1 : 1) * (p.ear ?? 0) * 0.25));
+    const lie = p.lie ?? 0, wd = clamp(p.wide ?? 0), eu = p.earUp ?? 0;
+    if (lie) { body.position.y = lerp(body.position.y, 0.15, lie); body.rotation.x = lerp(body.rotation.x, 0, lie);
+      legs.forEach((l, i) => { const front = i < 2, s = i % 2 ? -1 : 1; l.position.y = lerp(l.position.y, 0.075, lie); l.rotation.set(lerp(l.rotation.x, front ? -1.42 : -1.3, lie), 0, lerp(l.rotation.z, front ? 0 : s * 0.5, lie)); }); }
+    eyes.forEach((e) => { e.lid.rotation.x = lerp(-0.8, 0.75, clamp((p.lid ?? 0.25) - 0.4 * wd, -0.4, 1)); e.wh.visible = wd > 0.05; e.g.scale.setScalar(1 + 0.32 * wd); e.dk.scale.set(1 - 0.28 * wd, 1 - 0.28 * wd, 0.6); });
+    ears.forEach((e, i) => e.rotation.set(-(p.ear ?? 0) * 0.5 + eu * 0.25, 0, (i ? -1 : 1) * (p.ear ?? 0) * 0.25 + (i ? 1 : -1) * eu * 0.85));
+    tongue.visible = (p.tongue ?? 0) > 0.05; tongue.rotation.x = 0.5 + 0.5 * (p.tongue ?? 0); tongue.scale.z = 0.4 + 0.8 * (p.tongue ?? 0);
     brows.forEach((b) => (b.position.y = 0.053 + (p.brow ?? 0) * 0.01)); jaw.rotation.x = Math.PI / 2 + 0.05 + (p.jaw ?? 0) * 0.3; return D;
   };
   D.at = (x, y, z, ry = 0) => { root.position.set(x, y, z); root.rotation.set(0, ry, 0); return D; };
+  if (o.s) root.scale.setScalar(o.s);
   D.pose(); return D;
 }
 
@@ -198,3 +256,73 @@ export function shoeWalk(t, t0, from, to, beat = 0.46, stride = 0.13) {
   const q = clamp((t - t0) / beat, 0, n), i = Math.min(n - 1, Math.floor(q)), ph = q >= n ? 1 : q - i; const move = clamp(ph / 0.8); const s = (i + (move * move * (3 - 2 * move))) / n;
   return { x: from[0] + dx * s, z: from[1] + dz * s, ry, ph: q >= n ? 0 : clamp(ph / 0.8), land: t0 + (i + 0.8) * beat, n, done: q >= n };
 }
+
+// ------------------------------------------------------------------ the dog's collar (story 2): worn red leather, a brass buckle, a round brass tag stamped PEPPER,
+// and the faint gold rim every returned object carries. It moves by itself like an inchworm. It never tightens: ring() is a loose, fixed circle.
+// Origin: the tail end of the strap on the floor; it crawls toward +z. o.name is the word stamped on the tag (a made-up pet name, never a real one).
+export function collar(o = {}) {
+  const L = o.L ?? 0.56, Wd = o.w ?? 0.034, TH = 0.007, N = 48, root = grp(), strap = grp({ to: root });
+  // the strap: one ribbon whose cross-section follows a curve (re-shaped every frame), with a painted leather face: worn patches, cream stitching, five punched holes near the tail end
+  const skinTex = canvasTexLocal(64, 1024, (g, w, h) => { g.fillStyle = '#A3130C'; g.fillRect(0, 0, w, h); let s = 11; const r = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+    for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${r() > 0.5 ? '60,8,6' : '190,40,30'},${r() * 0.12})`; g.fillRect(r() * w, r() * h, 2 + r() * 5, 2 + r() * 9); }
+    for (const [y, hh] of [[120, 60], [470, 90], [700, 40], [905, 70]]) { g.fillStyle = 'rgba(70,10,8,0.35)'; g.fillRect(0, y, w, hh); }
+    g.fillStyle = 'rgba(240,214,170,0.9)'; for (let y = 6; y < h; y += 15) { g.fillRect(6, y, 3, 8); g.fillRect(w - 9, y, 3, 8); }
+    g.fillStyle = '#1A0505'; for (let k = 0; k < 5; k++) { g.beginPath(); g.ellipse(w / 2, h - (90 + k * 52), 6, 8, 0, 0, 7); g.fill(); } });      // v runs from the buckle end (canvas top) to the tail (canvas bottom)
+  const rimU = { value: 1.0 }; const leather = new THREE.MeshStandardMaterial({ map: skinTex, roughness: 0.9, metalness: 0.0, side: THREE.DoubleSide });
+  leather.onBeforeCompile = (sh) => { sh.uniforms.rimK = rimU; sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float rimK;')
+    .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n float fr = pow(1.0 - saturate(abs(dot(normalize(normal), normalize(vViewPosition)))), 4.0); totalEmissiveRadiance += vec3(1.0, 0.72, 0.28) * fr * rimK * 0.22 + diffuseColor.rgb * rimK * 0.42;'); };
+  const brass = soft(0xD9B45A, { roughness: 0.28, metalness: 0.75, emissive: 0x4A3208, emissiveIntensity: 0.9 });
+  const NV = (N + 1) * 8, posA = new Float32Array(NV * 3), norA = new Float32Array(NV * 3), uvA = new Float32Array(NV * 2), idx = [];
+  for (let i = 0; i <= N; i++) for (let f = 0; f < 4; f++) for (let k = 0; k < 2; k++) { const v = i * 8 + f * 2 + k; uvA[v * 2] = f < 2 ? k : 0.5; uvA[v * 2 + 1] = i / N; }
+  for (let i = 0; i < N; i++) for (let f = 0; f < 4; f++) { const a = i * 8 + f * 2, b2 = a + 8; idx.push(a, a + 1, b2, b2, a + 1, b2 + 1); }
+  const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(posA, 3)); sg.setAttribute('normal', new THREE.BufferAttribute(norA, 3)); sg.setAttribute('uv', new THREE.BufferAttribute(uvA, 2)); sg.setIndex(idx);
+  const ribbon = mesh(sg, leather, { to: strap }); ribbon.frustumCulled = false;
+  // shape(fn): fn(i / N) gives the centre point p, the width axis w and the face normal n of the strap at that station (i = 0 is the tail)
+  const put = (v, p, w, n, sw, sn, nx, ny, nz) => { posA[v * 3] = p[0] + w[0] * sw + n[0] * sn; posA[v * 3 + 1] = p[1] + w[1] * sw + n[1] * sn; posA[v * 3 + 2] = p[2] + w[2] * sw + n[2] * sn; norA[v * 3] = nx; norA[v * 3 + 1] = ny; norA[v * 3 + 2] = nz; };
+  const shape = (fn) => { const hw = Wd / 2, ht = TH / 2; for (let i = 0; i <= N; i++) { const { p, w, n } = fn(i / N), v = i * 8;
+      put(v, p, w, n, -hw, ht, n[0], n[1], n[2]); put(v + 1, p, w, n, hw, ht, n[0], n[1], n[2]); put(v + 2, p, w, n, hw, -ht, -n[0], -n[1], -n[2]); put(v + 3, p, w, n, -hw, -ht, -n[0], -n[1], -n[2]);
+      put(v + 4, p, w, n, hw, ht, w[0], w[1], w[2]); put(v + 5, p, w, n, hw, -ht, w[0], w[1], w[2]); put(v + 6, p, w, n, -hw, -ht, -w[0], -w[1], -w[2]); put(v + 7, p, w, n, -hw, ht, -w[0], -w[1], -w[2]); }
+    sg.attributes.position.needsUpdate = true; sg.attributes.normal.needsUpdate = true; };
+  // the buckle at the head end: a brass frame and its prong
+  const buckle = grp({ to: strap }); mesh(new THREE.TorusGeometry(Wd * 0.62, 0.0042, 8, 20), brass, { r: [Math.PI / 2, 0, 0], s: [1, 0.72, 1], to: buckle }); cyl(0.0026, 0.0026, Wd * 0.8, brass, { p: [0, 0.002, -Wd * 0.1], r: [Math.PI / 2, 0, 0], to: buckle, cast: false }, 6);
+  // the tag: a round brass disc on a small ring at the middle of the strap
+  const name = (o.name ?? 'PEPPER'), TR = o.tagR ?? 0.027;
+  const face = canvasTexLocal(512, 512, (g, w, h) => { const gr = g.createRadialGradient(w * 0.4, h * 0.36, 20, w / 2, h / 2, w * 0.56); gr.addColorStop(0, '#F6DE98'); gr.addColorStop(0.55, '#D9B257'); gr.addColorStop(1, '#9A7430'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    let s = 7; const r = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; g.lineCap = 'round';
+    for (let i = 0; i < 60; i++) { g.strokeStyle = `rgba(${r() > 0.5 ? '255,240,200' : '90,60,20'},${0.08 + r() * 0.14})`; g.lineWidth = 1 + r() * 2; const x = r() * w, y = r() * h, a = r() * 6.28, l = 20 + r() * 90; g.beginPath(); g.moveTo(x, y); g.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); g.stroke(); }
+    g.strokeStyle = 'rgba(80,52,14,0.75)'; g.lineWidth = 9; g.beginPath(); g.arc(w / 2, h / 2, w * 0.43, 0, 7); g.stroke(); g.fillStyle = '#2A1A08'; g.beginPath(); g.arc(w / 2, h * 0.14, 20, 0, 7); g.fill();
+    g.textAlign = 'center'; g.textBaseline = 'middle'; let fs = 118; g.font = `700 ${fs}px "Crimson Text", Georgia, serif`; while (g.measureText(name).width > w * 0.74 && fs > 40) { fs -= 4; g.font = `700 ${fs}px "Crimson Text", Georgia, serif`; }
+    g.fillStyle = 'rgba(255,240,200,0.7)'; g.fillText(name, w / 2 + 3, h * 0.53 + 4); g.fillStyle = '#3A2408'; g.fillText(name, w / 2, h * 0.53); });
+  const faceM = new THREE.MeshStandardMaterial({ map: face, roughness: 0.42, metalness: 0.3, emissive: 0xFFE2A0, emissiveMap: face, emissiveIntensity: 0.22 });
+  const tagP = grp({ to: strap }), tagS = grp({ to: tagP }); mesh(new THREE.TorusGeometry(0.008, 0.0016, 6, 14), brass, { p: [0, -0.007, 0], r: [0, Math.PI / 2, 0], to: tagS, cast: false });
+  const disc = grp({ p: [0, -0.013 - TR, 0], to: tagS }); cyl(TR, TR, 0.0045, brass, { r: [Math.PI / 2, 0, 0], to: disc }, 28);
+  mesh(new THREE.CircleGeometry(TR * 0.985, 32), faceM, { p: [0, 0, 0.0026], to: disc, cast: false }); mesh(new THREE.CircleGeometry(TR * 0.985, 32), faceM, { p: [0, 0, -0.0026], r: [0, Math.PI, 0], to: disc, cast: false });
+  const halo = glow(P.gold, 0.5, { p: [0, 0.03, L / 2], a: 0.22, to: root });
+  const K = { root, strap, tagP, tagS, disc, buckle, halo, L, faceM, stride: 0 };
+  K.rim = (k) => { rimU.value = k; halo.material.opacity = 0.22 * k; brass.emissiveIntensity = 0.5 + 0.5 * k; return K; };
+  K.glint = (k) => { faceM.emissiveIntensity = 0.22 + 0.9 * k; return K; };
+  // the shape of the strap as an arch of height hh over a span D (arc length stays L): returns the height that fits
+  const fit = (D, lift) => { if (D >= L * 0.999) return 0; let a = 0, b = L; for (let it = 0; it < 22; it++) { const hh = (a + b) / 2; let len = 0; for (let k = 0; k < 24; k++) { const u = (k + 0.5) / 24; len += Math.hypot(D, hh * Math.PI * Math.sin(2 * Math.PI * u)) / 24; } if (len > L) b = hh; else a = hh; } return a; };
+  // crawl(ph): one hop, ph 0..1. The middle arches while the tail slides up, then the buckle end reaches out and lands at ph = 0.8. o2.reach is the hop length (default 0.16 m).
+  // It returns K; K.stride holds how far the collar has moved inside this hop (add n * reach for the hops before it).
+  K.crawl = (ph, o2 = {}) => { const reach = o2.reach ?? 0.16, q = clamp(ph / 0.8), up = clamp(q / 0.5), out = clamp((q - 0.5) / 0.5), e = (x) => x * x * (3 - 2 * x);
+    const tail = reach * e(up), headZ = L + reach * e(out), D = headZ - tail, hh = fit(D), look = Math.sin(Math.PI * clamp((q - 0.4) / 0.6)) * (o2.look ?? 0.035) + (o2.rear ?? 0);
+    const tab = [0]; const M = 64; for (let k = 1; k <= M; k++) { const u0 = (k - 1) / M, u1 = k / M; tab.push(tab[k - 1] + Math.hypot(D / M, hh * (Math.sin(Math.PI * u1) ** 2 - Math.sin(Math.PI * u0) ** 2))); }
+    const tot = tab[M]; let j = 1; const at = (s) => { const target = s / L * tot; while (j < M && tab[j] < target) j++; const f = (target - tab[j - 1]) / Math.max(1e-9, tab[j] - tab[j - 1]), u = (j - 1 + f) / M; return u; };
+    const Y = (u) => hh * Math.sin(Math.PI * u) ** 2 + look * Math.exp(-(((1 - u) / 0.16) ** 2)) * (1 + 3 * (o2.rear ? 1 : 0) * 0);
+    shape((f) => { j = 1; const u = at(f * L), du = 0.01, u0 = Math.max(0, u - du), u1 = Math.min(1, u + du), dy = Y(u1) - Y(u0), dz = D * (u1 - u0), len = Math.hypot(dy, dz) || 1; return { p: [0, Y(u) + TH / 2, tail + u * D], w: [1, 0, 0], n: [0, dz / len, -dy / len] }; });
+    const uh = 1, slh = Math.atan2(Y(1) - Y(0.985), D * 0.015); buckle.position.set(0, Y(uh) + TH / 2 + 0.001, tail + D + Wd * 0.25); buckle.rotation.set(-slh, 0, 0);
+    // the tag: flat beside the strap while the strap lies flat, hanging and swinging once the arch has lifted it
+    const ym = Y(0.5), hang = clamp(ym / (TR * 2 + 0.02)); tagP.position.set(Wd / 2 + 0.002, ym + TH / 2, tail + 0.5 * D); tagP.rotation.set(0, 0, 0); tagS.rotation.set((o2.swing ?? 0) * hang, (o2.turn ?? 0) * hang, lerp(Math.PI / 2, 0.12, hang)); disc.rotation.set(0, lerp(Math.PI / 2, 0, hang), 0); tagS.position.y = lerp(0.004, 0, hang);
+    halo.position.set(0, 0.03 + ym * 0.5, tail + D / 2); K.stride = tail; K.head = headZ; K.arch = ym; return K; };
+  // ring(r): the strap closed in a loose circle of radius r round the local y axis (put the root on dog().collarMount). The tag hangs in front; swing in radians.
+  K.ring = (r = L / (2 * Math.PI), o2 = {}) => { const a0 = o2.a0 ?? Math.PI * 0.62;
+    shape((f) => { const a = a0 + (1 - f) * Math.PI * 2 * 1.03, sn = Math.sin(a), cs = Math.cos(a); return { p: [sn * r, 0, cs * r], w: [0, 1, 0], n: [sn, 0, cs] }; });
+    buckle.position.set(Math.sin(a0) * (r + 0.004), 0, Math.cos(a0) * (r + 0.004)); buckle.rotation.set(0, a0 - Math.PI / 2, Math.PI / 2);
+    tagP.position.set(0, -Wd / 2 + 0.002, r + 0.004); tagP.rotation.set(o2.hang ?? -0.65, 0, 0); tagS.rotation.set(o2.swing ?? 0, 0, o2.side ?? 0); tagS.position.y = 0; disc.rotation.set(0, 0, 0); halo.position.set(0, 0, r); K.stride = 0; return K; };
+  K.at = (x, y, z, ry = 0) => { root.position.set(x, y, z); root.rotation.set(0, ry, 0); return K; };
+  K.crawl(0); return K;
+}
+function canvasTexLocal(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); draw(g, w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }
+// collarCrawl(t, t0, per, reach): hop number, phase and the distance covered at time t for a collar that starts a hop every `per` seconds from t0 (it lands at 0.8 of each hop)
+export function collarCrawl(t, t0, per = 0.42, reach = 0.16) { const q = Math.max(0, (t - t0) / per), n = Math.floor(q), ph = q - n; return { n, ph, base: n * reach, land: t0 + (n + 0.8) * per }; }

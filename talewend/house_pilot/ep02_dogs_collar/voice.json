@@ -1,0 +1,73 @@
+{
+ "tempo": 1.16,
+ "inner": 0.14,
+ "gap": 0.11,
+ "tail": 0.3,
+ "set": {
+  "stability": 0.3,
+  "style": 0.55,
+  "similarity": 0.8
+ },
+ "line": {
+  "5": {
+   "gain": 0.92
+  },
+  "6": {
+   "gain": 0.9
+  },
+  "10": {
+   "gain": 0.86
+  },
+  "11": {
+   "gain": 0.9
+  },
+  "12": {
+   "gain": 0.9
+  },
+  "15": {
+   "gain": 0.9
+  },
+  "7": {
+   "gain": 1.04
+  },
+  "9": {
+   "gain": 1.0
+  }
+ },
+ "take": {},
+ "pause": {
+  "7": 0.22,
+  "8": 0.2,
+  "9": 0.15,
+  "10": 0.84,
+  "12": 0.17,
+  "13": 0.18,
+  "14": 0.22,
+  "15": 1.14,
+  "17": 0.13,
+  "18": 0.2,
+  "19": 0.22
+ },
+ "say": {
+  "1": "[low, urgent] Our house gave things back. One midnight it gave back a dog's collar. And every night after, the collar crawled closer to our dog.",
+  "2": "[storytelling, hushed] That house kept one thing from everyone who had ever lived there. After midnight, those things went looking for their owners.",
+  "3": "The tag said Pepper. [amused] Our dog was Mabel, a shelter dog who had chewed through every collar we bought.",
+  "4": "[playfully spooky] My brother said Pepper was a ghost dog who wanted her house back. And Mabel was in the way.",
+  "5": "[hushed, uneasy] At the end of our hall was a door nobody opened. At night, something scratched behind it. Mabel would not go near it.",
+  "6": "[hushed, alarmed] Then one morning, Mabel's bed had moved. Halfway to that door.",
+  "7": "[amused] My brother built a trap from a laundry basket and a sausage. [laughing] He caught Dad.",
+  "8": "[fondly amused] My little sister wrote Pepper a note. Please pick a different dog.",
+  "9": "[determined] That night Mom locked the collar in a cookie tin, in the freezer. We all slept on the kitchen floor. I tied Mabel to my wrist with my bathrobe belt. [fierce] Nothing was taking her without taking me.",
+  "10": "[hushed, quick, scared] At midnight, the freezer opened. The flashlight died. In the dark, a jingle. Then a click.",
+  "11": "[hushed, astonished] The buckle had fastened itself. And Mabel stood up and walked out, with me still tied to her.",
+  "12": "[hushed] Straight to that door. She sat down.",
+  "13": "[tense, quick] Dad opened it. A back porch. A broken window. [surprised] And the scratching thing: an old poster, flapping on one nail.",
+  "14": "[quiet wonder] Lost puppy. Answers to Pepper. Ran out this door in a storm.",
+  "15": "[softly] My sister said it out loud. Pepper. And Mabel lifted her head, like someone was calling from very far away.",
+  "16": "[warm, moved] The collar had found its owner. There never was another dog.",
+  "17": "[warm, tender] Nine years. And the day we came to see this house, she sat at the gate and refused to leave.",
+  "18": "[dry, amused] Dad still says he chose it.",
+  "19": "[fondly, smiling] She never chewed that one.",
+  "20": "[warm, smiling] My brother was right. Pepper wanted her house back. She just brought a family with her."
+ }
+}

@@ -1,0 +1,102 @@
+The Dog's Collar: every shot with its second (from cuts.json, the film's own cut list). Shot names: L<line><letter>.
+
+LINE 1 [0.12 to 6.62] Our house gave things back. One midnight it gave back a dog's collar. And every night after, the collar crawled closer to our dog.
+    0.00  1.58 s  L01a  frame 0: the red collar mid-crawl on the moonlit tiles toward the dog bed; Mabel's wide eyes; the child's arms round her
+    1.58  1.16 s  L01b  the collar itself, in a blade of moonlight on the hall floor: worn red leather, a brass buckle, a round brass tag. It twitches.
+    2.74  0.84 s  L01c  it lifts its buckle end like a head, and starts toward us
+    3.58  1.14 s  L01d  first place: the cellar steps, far below, cold
+    4.72  0.72 s  L01e  second place: the staircase, closer
+    5.44  1.22 s  L01f  third place: the kitchen doorway, and past it the bed where Mabel sleeps
+LINE 2 [6.73 to 12.61] That house kept one thing from everyone who had ever lived there. After midnight, those things went looking for their owners.
+    6.66  1.54 s  L02a  the house from outside at midnight: one small round window glows gold
+    8.20  1.82 s  L02b  the shelves where it keeps one thing from everyone
+   10.02  1.12 s  L02c  after midnight: the things wake
+   11.14  1.51 s  L02d  and go looking along the hall floor: a marble, a key, a spinning top, and the collar
+LINE 3 [12.72 to 18.13] The tag said Pepper. Our dog was Mabel, a shelter dog who had chewed through every collar we bought.
+   12.65  1.45 s  L03a  the tag, close: PEPPER
+   14.10  1.29 s  L03b  our dog was Mabel: grey muzzle, bare neck, a tail that never stops
+   15.39  0.91 s  L03c  a shelter dog: the child's arms round her neck
+   16.30  0.94 s  L03d  who had chewed through every collar we bought: the shoebox
+   17.24  0.96 s  L03e  one still in her mouth; she looks proud
+LINE 4 [18.24 to 22.92] My brother said Pepper was a ghost dog who wanted her house back. And Mabel was in the way.
+   18.20  1.40 s  L04a  my brother, with a flashlight under his chin
+   19.60  1.82 s  L04b  his theory: a pale dog of mist at the end of the hall, wanting her house back
+   21.42  1.58 s  L04c  and Mabel was in the way: small in front of it
+LINE 5 [23.03 to 28.94] At the end of our hall was a door nobody opened. At night, something scratched behind it. Mabel would not go near it.
+   23.00  1.30 s  L05a  at the end of our hall was a door nobody opened (and beside it, a framed photo nobody mentions)
+   24.30  1.28 s  L05b  the door, close: dark wood, a keyhole
+   25.58  1.16 s  L05c  at night, something scratched behind it: the door shivers, dust falls, the light under it stirs
+   26.74  0.78 s  L05d  the two of us listening: one frightened, one who never is
+   27.52  1.53 s  L05e  Mabel would not go near it: she backs away, ears flat
+LINE 6 [29.05 to 32.41] Then one morning, Mabel's bed had moved. Halfway to that door.
+   29.05  1.93 s  L06a  one grey morning: a drag line in the rug, and at its end Mabel's bed, still sliding
+   30.98  1.58 s  L06c  halfway to that door: the family in pyjamas, staring; the sister points
+LINE 7 [32.52 to 37.01] My brother built a trap from a laundry basket and a sausage. He caught Dad.
+   32.56  1.19 s  L07a  my brother built a trap: he props a laundry basket on a wooden spoon, tongue out
+   33.75  1.31 s  L07b  from a laundry basket and a sausage: the bait, and a hand in pyjamas creeping in
+   35.06  0.84 s  L07c  the basket drops. He leaps up: got it!
+   35.90  1.32 s  L07d  he caught Dad: pyjamas, a sausage in his hand, caught
+LINE 8 [37.23 to 40.70] My little sister wrote Pepper a note. Please pick a different dog.
+   37.22  1.08 s  L08a  my little sister wrote Pepper a note: a crayon in her fist, her tongue out
+   38.30  0.98 s  L08b  the crayon on the paper: wobbly capitals
+   39.28  1.58 s  L08c  PLEASE PICK A DIFFERENT DOG, laid in front of the door. The collar crawls straight over it.
+LINE 9 [40.90 to 49.61] That night Mom locked the collar in a cookie tin, in the freezer. We all slept on the kitchen floor. I tied Mabel to my wrist with my bathrobe belt. Nothing was taking her without taking me.
+   40.86  1.50 s  L09a  that night Mom locked the collar in a cookie tin: it wriggles at arm's length, then in it goes
+   42.36  0.86 s  L09b  in a cookie tin: the lid goes on hard, and the tin rattles
+   43.22  0.70 s  L09c  in the freezer: she slams the door on it
+   43.92  1.44 s  L09d  we all slept on the kitchen floor: quilts, a hockey stick, a frying pan, a flashlight, and Mabel in the middle
+   45.36  1.04 s  L09e  I tied Mabel: a soft loop round her chest, behind her front legs
+   46.40  1.28 s  L09f  to my wrist with my bathrobe belt
+   47.68  0.88 s  L09g  nothing was taking her: her face, fierce
+   48.56  1.16 s  L09h  without taking me: both arms round her, and a lick for it
+LINE 10 [49.76 to 54.19] At midnight, the freezer opened. The flashlight died. In the dark, a jingle. Then a click.
+   49.72  0.80 s  L10a  at midnight: everyone asleep but me
+   50.52  0.94 s  L10b  the freezer opened: cold light and mist pour out, and the lid of the tin pops
+   51.46  0.96 s  L10d  the flashlight died
+   52.42  1.18 s  L10e  in the dark, a jingle: a small gold glint comes hopping across the floor
+   53.60  1.36 s  L10f  then a click. The jingle has stopped. Claws on the tile: she stands up.
+LINE 11 [55.03 to 59.92] The buckle had fastened itself. And Mabel stood up and walked out, with me still tied to her.
+   54.96  0.64 s  L11a  my sister shook the flashlight back on
+   55.60  1.28 s  L11b  the buckle had fastened itself: Mabel stands, calm, the collar on, the tag swinging
+   56.88  1.64 s  L11c  and Mabel stood up and walked out, with me on the end of the belt
+   58.52  1.50 s  L11d  with me still tied to her: and behind us, everyone
+LINE 12 [60.03 to 61.90] Straight to that door. She sat down.
+   60.02  1.14 s  L12a  straight to that door
+   61.16  0.84 s  L12b  she sat down, and looked back at us
+LINE 13 [62.07 to 67.32] Dad opened it. A back porch. A broken window. And the scratching thing: an old poster, flapping on one nail.
+   62.00  0.76 s  L13a  Dad opened it: his hand on the knob, his face
+   62.76  0.82 s  L13b  a back porch: the door swings in on moonlit boards, a rail, the night yard
+   63.58  0.84 s  L13c  a broken window: a jagged hole, cracks, shards on the sill
+   64.42  1.08 s  L13d  and the scratching thing: all of us round the door frame
+   65.50  1.00 s  L13e  an old poster, flapping
+   66.50  1.02 s  L13f  on one nail: its loose corner scrapes the boards of the wall
+LINE 14 [67.50 to 70.97] Lost puppy. Answers to Pepper. Ran out this door in a storm.
+   67.52  1.86 s  L14a  LOST PUPPY. ANSWERS TO "PEPPER".
+   69.38  1.74 s  L14c  RAN OUT THIS DOOR IN THE STORM
+LINE 15 [71.19 to 76.50] My sister said it out loud. Pepper. And Mabel lifted her head, like someone was calling from very far away.
+   71.12  1.50 s  L15a  my sister said it out loud: she reads it by her flashlight, lips moving
+   72.62  0.52 s  L15b  Pepper.
+   73.14  1.06 s  L15c  and Mabel lifted her head: ears up, eyes bright
+   74.20  1.04 s  L15d  her tail thumps the floor
+   75.24  1.24 s  L15e  like someone was calling from very far away: her face, looking past us
+   76.48  1.52 s  L15f  the hold: the name lands. Mom's hand goes to her mouth; a tear on the child's cheek.
+LINE 16 [77.64 to 80.91] The collar had found its owner. There never was another dog.
+   78.00  1.32 s  L16a  the collar had found its owner: the tag catches the light on Mabel's neck
+   79.32  1.64 s  L16b  there never was another dog: the pale dog walks down the hall and is Mabel
+LINE 17 [81.02 to 85.78] Nine years. And the day we came to see this house, she sat at the gate and refused to leave.
+   80.96  1.04 s  L17a  nine years: a puppy bolts out of this door into the storm; her red collar stays on its hook
+   82.00  0.84 s  L17b  a shelter pen
+   82.84  0.82 s  L17c  the day we came to see this house: the framed photo in the hall
+   83.66  1.00 s  L17d  she sat at the gate: the photo, alive. We call her; she will not move.
+   84.66  1.25 s  L17e  and refused to leave: she looks back at the house, then at us, and stays
+LINE 18 [85.91 to 87.74] Dad still says he chose it.
+   85.91  1.93 s  L18a  Dad still says he chose it: one proud arm for the house, and Mabel's side-eye
+LINE 19 [87.94 to 89.73] She never chewed that one.
+   87.84  0.90 s  L19a  she never chewed that one: the shoebox of chewed collars, pushed away
+   88.74  1.18 s  L19b  Mabel asleep, the red collar on
+LINE 20 [89.95 to 94.20] My brother was right. Pepper wanted her house back. She just brought a family with her.
+   89.92  1.44 s  L20a  my brother was right: arms crossed, smug
+   91.36  1.44 s  L20b  Pepper wanted her house back: all six in the porch doorway as the sun comes up
+   92.80  1.36 s  L20c  she just brought a family with her
+   94.16  1.22 s  L20d  the last picture: Mabel asleep in the sun on the back porch, the door open, the poster folded on the sill
+   95.38  2.32 s  END CARD  THE HOUSE THAT KEEPS THINGS / a Talewend story / NEXT / THE KEY THAT FITS NO LOCK / FOLLOW / FICTION
