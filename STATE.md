@@ -373,6 +373,8 @@ Owner, 2026-11-30 02:05: "if possible maybe we turn them into 3D in both channel
 
 READ FIRST: the LEAD PLAN block at the top of this file binds this series, points 1 to 8 (scoreboard, the pattern viewers chose, freeze to 2026-12-12, capacity, cold-viewer test of the final file, viewer signal).
 
+CONCEPT ON THE SIDE (2026-12-04, no change to LAST STOP): a 7-film fiction pilot for Talewend's TikTok and Instagram, "The House That Keeps Things", sits in `talewend/house_pilot/CONCEPT.md`. Concept only. No run builds or schedules it before a work order appears here.
+
 Owner, 2026-12-02 18:13: "I will leave on you to make decision what is the best approach, and for the telewend, should we make it scary one ... analyze the market about it ... maybe not change the characters, still night buss ... but its so scary so users would want to come back, again and again, would sant to share it, comment on it, like scary real interesting stories, and that we can combine 2 times long videos, and every 2 days shorts."
 
 Decision (chat session 2026-12-02 18:15 to 19:00, gate 1 with ChatGPT and Grok, both "Agreed"; market read and full answers in the private project): Talewend becomes LAST STOP, disturbing TRUE mysteries told as a night-bus anthology. A 30-day pilot from the first Short (read on 2027-01-05). No new pivot before that read.
