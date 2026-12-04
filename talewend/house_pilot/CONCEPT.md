@@ -41,3 +41,26 @@ Draft sentence one (ChatGPT, to rework into the adult voice): "Every night our h
 - The narrator's voice (an adult, warm, a little dry).
 - Copy check for each premise (YouTube and TikTok).
 - Whether TikTok pays creators in the owner's country: NOT verified. A TikTok hit may bring reach and no money.
+
+## OWNER VERDICT ON STORY 1 AND THE FIX RULES (2026-12-04 19:11). These rules override rules 4 to 9 above where they differ.
+
+Owner, after watching The Little Shoe on Talewend: "the new video on the telewend is lame, is lomg, not interesting, not twist, predictive, not fun to watch, not scary, nor damily, its just terrible, lets leave it there and test it out, but the one scheduled to be posted later need to fix all these."
+
+Story 1 stays up as the test. Nothing deleted, nothing reuploaded.
+
+What the script and the work order of story 1 did wrong (read against his words):
+- Long: 318 words in 111 s, 2.88 words a second, pauses up to 1.75 s, one picture held 6.1 s. The benchmark hits run 3.4 to 3.6 words a second at the same length. The work order capped the tempo at 1.05.
+- Not scary: line 9 ("It wasn't haunting us. It wanted out.") ends the fear at one third of the film.
+- No twist, predictable: the story runs in a straight line to the owner. The ending rewrites no earlier detail.
+- Not family: brother, sister and Mom get one line each, Dad never appears, and the payoff lands on a stranger.
+- Not fun: no funny detail in 21 lines. The work order asked for restrained faces, "no playful effects" and no music.
+- The file checks (loudness, frames, words) passed. None of them measures boredom. The owner's eyes were the first human review.
+
+F1. THE TWIST LANDS ON THE FAMILY. The object's secret is about one of the six (five people and Mabel), never about a stranger. The ending rewrites at least two earlier details that looked like jokes or habits.
+F2. FEAR HOLDS UNTIL THE LAST THIRD. Sentence one names what the family stands to lose. No line explains the threat away before the twist.
+F3. ALL SIX ACT. Brother, sister, Mom, Dad and Mabel each do one thing only they would do. The family faces the night together.
+F4. THREE TO FIVE FUNNY DETAILS of living with the house's rule, in the first half.
+F5. DENSITY. 300 to 340 words, 3.3 to 3.6 words a second measured on the final file, 88 to 98 s. A new picture every 1.2 to 1.8 s. No pause over 0.4 s and no picture over 2 s, with ONE exception: the hold at the twist (up to 1.5 s of silence).
+F6. FACES AND SOUND CARRY FEELING. Expressive faces (wide eyes, open-mouthed fright, laughter, tears at the payoff). A music bed: tension under the fear, a warm theme at the flip. Sound effects that make the object alive.
+F7. THE OWNER SEES THE CUT BEFORE IT POSTS. The chat session sends him the hosted file. Checks on the file do not replace his eyes.
+F8. Unchanged: fiction label, our own cast and look, campfire level, no child harmed, nothing from the benchmark channel, no moving walls, no clock, an adult narrator.
