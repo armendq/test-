@@ -4,6 +4,26 @@ READ FIRST: the LEAD PLAN block at the top of the root STATE.md binds this serie
 
 Brand: Odd Postcards (@oddpostcards), Metricool blogId 8449978, Instagram, TikTok and YouTube. Started 2026-11-30 on the owner's instruction of 2026-11-30 00:12 ("lets run multiple channels ... create another channel, and define a distinctive ... story telling series"). Production code for the series lives in this folder (the working title was Dropped Pin). Post IDs and analytics stay in the private Posting project, never here.
 
+## LONG-FORM PILOT (owner idea of 2026-12-04, agreed with ChatGPT and Grok the same day)
+
+Owner, 2026-12-04 12:32: "you have really good stories on odd postcards, they are short, but if we extend them into long videos it would be so much fund, and extend the stories as well, make them emotional, and good, e.g the hotel, the heimaey ... try to make them kind of real using real images and animations".
+
+Decision (chat session, concept round with both reviewers, both "Agreed"): ONE pilot, then a read. No series before the read. The daily Short and its rules stay untouched, so the freeze of LEAD PLAN point 4 holds: the pilot adds a second format and publishes on or after 2026-12-12.
+
+- Film: the hotel on the French-Swiss border (episode 2, the one film viewers chose on all three platforms). Heimaey is the second candidate, only if the pilot earns it.
+- Format: 16:9, 1920x1080, 7 to 8 minutes, about 1,000 to 1,150 words, the Odd Postcards look and narrator at a slower pace. No padding (both reviewers). A historical short film, never an extended explainer (ChatGPT).
+- Structure: open in the war with the people and the stakes, the staircase moment first (both). The 1862 treaty and the smuggler's house come only when the viewer needs them, in under 90 seconds (Grok). End on the border line in today's dining room (Grok).
+- Two accounts stay apart (ChatGPT, and `ep02_hotel_arbez/sources.md` claim 12): the staircase and the hidden fugitives rest on the family's testimony and carry that label; the Righteous Among the Nations file documents one rescue, a family of four in December 1941, across the demarcation line, and says nothing about the staircase. Never merge them.
+- Emotion comes from the record only: testimony quoted as testimony, documents, outcomes. No invented scene, no invented dialogue.
+- Name: the long-form names the innkeeper as Yad Vashem publishes him (both reviewers). Name in narration and on the source card. No likeness, no photo of him or of any identifiable person.
+- Real media: public domain, CC0 or CC BY only, each credited on screen and in the description: the treaty page, present-day photos of the building, the border marker, maps. Drop any photo that looks worse than the animation.
+- The traveler in the yellow raincoat appears in present-day scenes only. No cartoon reactions in the rescue scenes: documents and photos carry them (ChatGPT). This replaces the first draft's "traveler in every real shot".
+- To verify from primary sources before any script line uses it (a reviewer's claim, unverified): that the rescued family had reached Switzerland and was sent back by Swiss police before the innkeeper took them across the demarcation line, the route named in the file, and that all four survived. Source to read: the Yad Vashem file and the Comite Francais pour Yad Vashem dossier listed in `ep02_hotel_arbez/sources.md`.
+- Distribution: title around the phrase people search, custom 1280x720 thumbnail, chapters and sources in the description, YouTube only, type video, not made for kids. The hotel Short's Related video points to the long-form once Studio unlocks that field. Risk named by Grok: a Short past its peak sends few new viewers.
+- Read at 7 and 14 days, reach and retention judged apart (ChatGPT): impressions and click-through rate for reach; retention at 0:30, average view duration and average percentage viewed for the film. Internal pilot targets, experiments and no YouTube rule: 6 percent click-through, 70 percent retention at 0:30, 45 percent average percentage viewed. A second long-form only if the pilot clearly beats the studio's other long-forms.
+- Gates: outline (title, question, cold open, chapters with kickers, thumbnail idea) through gate 1 with both reviewers before any build work, then research into sources.md, then the narration through gate 2 with the copy check. LEAD PLAN points 7 and 8 apply.
+- Status 2026-12-04: concept agreed. Next: verification of the rescue record, photo licence check, outline. Nothing built, nothing scheduled.
+
 ## Series (strategy v1, 2026-11-30, from episode 2)
 
 Owner, 2026-11-30 09:52: "create a full strategy as similar to the youtube channel i sent ... we need to find what that person did". The benchmark read (public pages and five transcripts) found a story engine, not volume: a human conflict in second 0, the explanation held back, an ending people argue with. Full evidence and the decision rules sit in the private Posting project (odd-postcards-strategy-v1).
