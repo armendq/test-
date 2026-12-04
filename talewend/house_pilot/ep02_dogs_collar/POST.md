@@ -1,6 +1,6 @@
 Post data for story 2, The Dog's Collar (the chat session posts it after the owner has seen the cut and after its own inspection of the hosted file).
 
-Owner rule from 2026-12-04 19:11 (CONCEPT.md F7): the owner sees the cut before it posts. Planned slot: Monday 2026-12-07 01:50 Europe/Budapest, the free Talewend night between LAST STOP 1 (2026-12-06 01:50) and LAST STOP 2 (2026-12-08 01:50). Read the queue before creating the post. No duplicate.
+Owner rule from 2026-12-04 19:11 (CONCEPT.md F7): the owner sees the cut before it posts. OWNER ORDER 2026-12-04 19:32: "the old stories in telewend need to be replaced witht he new one. in full". Slot: Sunday 2026-12-06 01:50 Europe/Budapest, in the place of LAST STOP 1. METHOD: update the existing DRAFT item of that window in place with updateScheduledPost (new media, this text, these network fields, draft false), never a second post. Its identifiers sit in the private doc claude/house-pilot-ops.md. Read the queue first, reopen it after, download the Metricool media and compare the sha256. If no house film passed inspection by the evening of 2026-12-05, the item stays a draft and the window stays empty.
 
 Talewend, Metricool blogId 8346815, providers instagram, tiktok and youtube (owner order of 2026-12-04 16:47).
 

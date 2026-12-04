@@ -64,3 +64,6 @@ F5. DENSITY. 300 to 340 words, 3.3 to 3.6 words a second measured on the final f
 F6. FACES AND SOUND CARRY FEELING. Expressive faces (wide eyes, open-mouthed fright, laughter, tears at the payoff). A music bed: tension under the fear, a warm theme at the flip. Sound effects that make the object alive.
 F7. THE OWNER SEES THE CUT BEFORE IT POSTS. The chat session sends him the hosted file. Checks on the file do not replace his eyes.
 F8. Unchanged: fiction label, our own cast and look, campfire level, no child harmed, nothing from the benchmark channel, no moving walls, no clock, an adult narrator.
+
+## ROUTE SINCE THE OWNER ORDER OF 2026-12-04 19:32
+"the old stories in telewend need to be replaced witht he new one. in full". Talewend runs only this series on TikTok, Instagram and YouTube. LAST STOP is off. Slots: 01:50 Europe/Budapest every 2 days from 2026-12-06 (story 2), 2026-12-08 (story 3, The Key That Fits No Lock). The pilot limit of 7 films and the "free nights" wording above no longer apply. Every story: script and gate by the chat session, a one-off build task, inspection, the cut to the owner, then the slot.
