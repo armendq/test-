@@ -1,0 +1,107 @@
+[
+ {
+  "i": 1,
+  "text": "These men are camped on an Arctic beach, watching a ship locked in ice.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 4.633
+ },
+ {
+  "i": 2,
+  "text": "Their steamer, the Baychimo, still holds her furs. They must stand by her until summer.",
+  "who": "narrator",
+  "t0": 4.933,
+  "t1": 10.613
+ },
+ {
+  "i": 3,
+  "text": "That night, a storm sweeps the coast.",
+  "who": "narrator",
+  "t0": 11.013,
+  "t1": 13.613
+ },
+ {
+  "i": 4,
+  "text": "By morning, where the ship stood, a ridge of crushed ice is growing.",
+  "who": "narrator",
+  "t0": 14.063,
+  "t1": 18.089
+ },
+ {
+  "i": 5,
+  "text": "Three days later, the men walk out to the spot.",
+  "who": "narrator",
+  "t0": 18.439,
+  "t1": 21.26
+ },
+ {
+  "i": 6,
+  "text": "The ridge. Nothing at all of the ship.",
+  "who": "narrator",
+  "t0": 21.51,
+  "t1": 24.272
+ },
+ {
+  "i": 7,
+  "text": "Crushed and sunk, or carried out to sea? They report they do not know.",
+  "who": "narrator",
+  "t0": 24.672,
+  "t1": 29.189
+ },
+ {
+  "i": 8,
+  "text": "A trapper finds her forty-five miles north. Little damaged, he says.",
+  "who": "narrator",
+  "t0": 29.689,
+  "t1": 33.985
+ },
+ {
+  "i": 9,
+  "text": "She vanishes again.",
+  "who": "narrator",
+  "t0": 34.285,
+  "t1": 35.541
+ },
+ {
+  "i": 10,
+  "text": "In spring, men fishing off Point Barrow watch her loom up out of the pack.",
+  "who": "narrator",
+  "t0": 35.991,
+  "t1": 40.412
+ },
+ {
+  "i": 11,
+  "text": "Later, a botanist climbs aboard. The ice has lifted her giant hull almost clear of the water.",
+  "who": "narrator",
+  "t0": 40.812,
+  "t1": 46.811
+ },
+ {
+  "i": 12,
+  "text": "By morning, she is gone again.",
+  "who": "narrator",
+  "t0": 47.111,
+  "t1": 48.957
+ },
+ {
+  "i": 13,
+  "text": "The company's archives note one last sighting, thirty-eight years after the storm.",
+  "who": "narrator",
+  "t0": 49.457,
+  "t1": 54.597
+ },
+ {
+  "i": 14,
+  "text": "She has never been found.",
+  "who": "narrator",
+  "t0": 54.897,
+  "t1": 56.411
+ },
+ {
+  "i": 15,
+  "text": "A ghost ship is only a ship no one is watching.",
+  "who": "narrator",
+  "t0": 56.861,
+  "t1": 59.764
+ }
+]
