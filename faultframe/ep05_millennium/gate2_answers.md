@@ -1,4 +1,4 @@
-# Fault Frame 5, gate 2 answers (2026-12-04, about 17:35 to 17:45 Prague)
+# Fault Frame 5, gate 2 answers (2026-12-04, about 16:49 to 16:53 Prague)
 
 One message to both, the same text (gate2.txt, 7,712 characters, one line, plain ASCII). No post IDs, video IDs, keys, emails or per-video numbers of ours went into either chat; public view counts of other channels' videos (copy check) did.
 
