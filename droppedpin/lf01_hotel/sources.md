@@ -81,3 +81,10 @@ Rule: public domain, CC0 or CC BY only, credited on screen and in the descriptio
 - "hotel border France Switzerland staircase German soldiers": nothing on this story in the top 15 beyond a 387-view explainer.
 - "Max Arbez Lande family Christmas 1941": 1 result, 13 views, a two-countries explainer.
 - Reading: the hotel as a border curiosity is covered by travel channels. The documented rescue of December 1941 has no film at all in these results. Our angle (the record carries the film, the staircase is attributed) is not taken. None of the listed films was watched in full: differences in opening and structure get confirmed from the top two before the build.
+
+## I. Added at gate 2 (2026-12-04)
+
+- Key U1: United States Holocaust Memorial Museum, Holocaust Encyclopedia, "The Netherlands" (https://encyclopedia.ushmm.org/content/en/article/the-netherlands, read through a summary fetch): Germany invaded the Netherlands on 10 May 1940; German occupation authorities ran the country from 1940; the yellow star became compulsory there as of 29 April 1942; deportations began in the summer of 1942. Used for line 18 ("German-occupied Holland") and for the rule: no star in the Holland scene of November 1941.
+- "The Landes were Jewish": the hotel's history calls Alexander Lande "un juif hollandais" (S2), and the record is an entry of the Righteous Among the Nations database, which lists rescues of Jews.
+- Line 60: published descriptions of which rooms the border crosses differ (ChatGPT's check). The film says only that in some rooms the border runs across the bed (S5, S6).
+- Still to open in full before the voice: M1 (the resistance museum's person record). If it does not load, line 6 changes "the man who ran it" to "the hotel's Max Arbez".
