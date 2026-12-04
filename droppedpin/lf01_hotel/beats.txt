@@ -1,0 +1,60 @@
+ODD POSTCARDS LONG-FORM 1 (pilot), beats DRAFT 1 for gate 2 (2026-12-04). 16:9, 1920x1080, 24 fps, about 7:20. Times are targets until the voice exists. Each shot: time, script lines, what the frame shows, period status from period.md (SRC = sourced, GEN = period-generic, RM = real media). Labels in capitals appear on screen. No moon, no clock time, no falling snow, no insignia, no yellow star, no likeness, no dialogue. The traveler in the yellow raincoat appears only in chapter 6.
+
+COLD OPEN
+0:00 L1-2  Frame 0: a wooden hotel staircase seen from below, warm lamp light above, cold blue below. A band of light crosses the middle step: the border. A soldier's boots and coat hem on the lowest step (plain field-grey, no insignia, face out of frame). A woman's hand grips the rail above. Label AS THE FAMILY TELLS IT, chip LA CURE, 1940s. GEN, layout SRC (border crosses the stairs).
+0:07 L3    Close on the band of light on the step, tags FRANCE below, SWITZERLAND above. Caption: "HIGHER UP, IT IS SWITZERLAND", marked as reported.
+0:13 L4    Tilt up the stairwell into the dark: shapes of people sitting close together on the upper landing, still, no faces drawn. The boots step back.
+0:20 L5-7  The stairwell freezes. A paper card slides in: YAD VASHEM, FILE M.31.2/12306/4. The staircase shrinks to a miniature on a table.
+0:28 L8    SIGNATURE SHOT (ChatGPT's): the table under the miniature becomes a relief map of the Jura. Four small silhouettes (two adults, a girl, a small boy) appear at the map's edge and start to walk. The lit staircase stays behind, small. Title card.
+
+CHAPTER 1, THE LINE
+0:40 L9-10  RM: the treaty page of 8 December 1862 (Swiss federal publication), our highlight on the date. Credit strip.
+0:48 L11    Miniature: a house rises astride a dotted line, a door on each side, signs BAR and MAGASIN (French). Tags FRANCE, SWITZERLAND. GEN.
+0:56 L12-13 The same house with a painted board HOTEL FRANCO-SUISSE (name SRC, lettering GEN). Cutaway: the dotted line crosses a dining table and the staircase. Chip 1921.
+1:04 L14-15 Map, DECEMBER 1941 (to be drawn from a checked source before build): OCCUPIED FRANCE, UNOCCUPIED ZONE, SWITZERLAND, the hotel as one point where they meet. Label for the line past the door: BY THE HOTEL'S OWN HISTORY.
+
+CHAPTER 2, FOUR PEOPLE FROM HOLLAND
+1:20 L16-17 Source stamp FROM THE YAD VASHEM RECORD (stays through chapters 2 to 4). A plain room, a table, four coats on hooks: two large, two small. Name cards LEO, BEILA, NINA b. 1927, ALEXANDER b. 1936. No faces of real people: the series' plain figures, seen from behind or in silhouette.
+1:34 L18-19 The room emptied, the door open. On the table: a small pile of coins and notes (GEN, no readable currency) and a few pieces of jewellery going into a coat pocket. Chip NOVEMBER 1941.
+1:46 L20-21 Map: a dotted route HOLLAND, BELGIUM, FRANCE, then two ghost arrows, SWITZERLAND and beyond it UNITED STATES, both marked THE PLAN.
+1:58 L22-24 A hotel desk in Besancon (GEN), a man's hand turns a road map toward four waiting figures. Then a village on a slope above a river, chip LE BARBOUX, MID-DECEMBER 1941.
+2:12 L25    Two lit windows in two separate houses at night. In one, two silhouettes (a woman, a girl). In the other, two (a man, a small boy).
+2:22 L26    A car's dim lamps stop at the top of a river bank (car GEN, a dark 1930s saloon shape, no badge). The river below, the far bank labelled SWITZERLAND. The crossing itself is not shown.
+2:32 L27    The far bank: four silhouettes among trees, turning one way, then the other.
+2:40 L28    Lanterns approach between the trunks (distant dark figures, no uniform detail). Chip SWISS POLICE. The four are walked back toward the river. Tag SENT BACK TO FRANCE.
+2:52 L29    Two silhouettes side by side at child height against the river. Caption with the two birth years.
+3:00 L30-31 The two lit windows again. A woman's silhouette at one door, name card LUCIENNE DEVAUX.
+
+CHAPTER 3, LUCIENNE'S BROTHER
+3:10 L32-34 Name card MAX ARBEZ (no face: a figure in a coat and hat, seen from behind at the door). Map: the plan flips from the Swiss arrow to an arrow south, across a heavy dashed line: DEMARCATION LINE. Tag UNOCCUPIED ZONE.
+3:26 L35    Chip 22 DECEMBER 1941. The dark car on a winter road, five silhouettes inside.
+3:36 L36    A hotel corridor in Pontarlier at night (GEN): four pairs of shoes outside two doors, two of them small. One figure sits awake on a chair at the end of the corridor.
+3:46 L37    Chip 23 DECEMBER. A steam train in a mountain valley (GEN, no company lettering). Inside a compartment: five silhouettes, the small boy asleep against a coat.
+3:58 L38    Morez station (GEN): the platform, a barrier, distant dark figures checking papers. Source stamp: "FULL OF POLICEMEN LOOKING FOR REFUGEES", YAD VASHEM RECORD.
+4:06 L39    The valley darkens. Chip 24 DECEMBER 1941.
+
+CHAPTER 4, CHRISTMAS EVE
+4:10 L40    Wide: a dark mountainside, forest, a pale path. Five small silhouettes in single file, the smallest carried or led by the hand (choose one, neither is documented: shown at a distance where it cannot be told). No moon, no stars drawn as a claim, the series' low ambient light.
+4:24 L41    The relief map from the cold open, now at night: the heavy dashed line across the hills, one stretch drawn thinner. Tag WHERE HE KNEW THE WATCH WAS THIN.
+4:34 L42    Black frame with one line of text from the record, then three empty brackets: THE HOUR [ ], THE WEATHER [ ], WHAT WAS SAID [ ]. Held in silence.
+4:46 L43    Grok's shot, without the traveler: the line as a dashed strip on the ground. Five silhouettes step over it, one by one. The last one looks back.
+4:58 L44    Beyond the strip: one figure waits by a wall. Name card CLAUDIUS CHAVASSUS.
+5:06 L45    A village at night, chip LAMOURA. Then daylight: a country bus (GEN 1930s) on a road down to a town, chip SAINT-CLAUDE.
+5:18 L46    Map: the four dots now south of the dashed line. Tag UNOCCUPIED ZONE.
+5:26 L47-48 Chip 27 DECEMBER 1941. A station platform, steam. The figure in the coat and hat stands with the four at a carriage door. Chip TO LYON.
+5:38 L49    The train leaves. On the empty platform the source stamp lands: ALL FOUR MEMBERS OF THE LANDE FAMILY SURVIVED THE WAR. Held.
+
+CHAPTER 5, THE RECORD AND THE STAIRS
+5:50 L50-52 Back to the miniature staircase, label AS THE HOTEL AND THE FAMILY TELL IT. Small counters of people pass up the stairs, tag SEVERAL HUNDRED, THE HOTEL'S OWN HISTORY. Bullet holes in the dining-room wall of the French half, nobody firing.
+6:06 L53-54 A calendar leaf 1992. A hand, older, writes a letter at a desk (no face), envelope addressed YAD VASHEM, JERUSALEM. Label BY THE HOTEL'S ACCOUNT.
+6:20 L55    Source stamp: RIGHTEOUS AMONG THE NATIONS, 22 APRIL 2012. No ceremony, no medal close-up.
+6:28 L56    The record card typed in our typography: PROFESSION: INSURANCE AGENT. PLACE: MOREZ, JURA. A blank line where a hotel would be.
+6:38 L57    Split screen: left the lit staircase, label A FAMILY'S ACCOUNT. Right the dashed strip on the mountain, label THE RECORD.
+
+CHAPTER 6, THE LINE TODAY
+6:50 L58    RM: the present-day photo of the French customs office at La Cure (CC BY 4.0, Arkelin), credit strip. The traveler in the yellow raincoat walks into frame for the first time.
+6:58 L59-60 The series' miniature of the hotel today, the dotted line through the dining room and a bedroom, tags HEAD: SWITZERLAND, FEET: FRANCE.
+7:06 L61    The relief map by day. The staircase small and lit on one side, the dashed strip on the other, the route of December 1941 drawn between the place names.
+7:14 L62    Hold on the route. Then the postcard: GREETINGS FROM LA CURE, BORDER: UP THE STAIRS, ODD POSTCARDS @oddpostcards. The subscribe line fades in after the last word. End about 7:22.
+
+SOUND: no music bed under chapters 2 to 4 beyond a low drone. Wind, a train, footsteps, breath. Silence at 4:34. No church bell (not documented). A soft warm theme only in chapter 6.
