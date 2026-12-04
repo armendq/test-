@@ -1,0 +1,20 @@
+TITLE (59 characters)
+Millennium Bridge: The Crowd Made It Wobble | Fault Frame 5
+
+CAPTION: see the scheduled post text (first line "Why did the Millennium Bridge wobble?", ends on "Nobody tried to shake the bridge. Everybody tried to stay upright.", then #faultframe #millenniumbridge #engineering).
+
+TAGS (8)
+fault frame, millennium bridge, millennium bridge wobble, wobbly bridge london, london 2000, synchronous lateral excitation, bridge engineering, engineering mistakes
+
+FILE
+media/faultframe_ep05_millennium_bridge_2000.mp4 (media branch), 14,795,646 bytes, sha256 3b78a306a571d85cc58241a111aae81d444b0faaaad72047bf3ed91a350c0d0c
+
+FOR STUDIO UPKEEP AFTER IT GOES LIVE (2026-12-06 02:30): playlist "Fault Frame: every fault in order"; video language English (United States) with the channel-default box unticked; then replace YouTube's automatic Spanish and Portuguese rows with the texts below. Related video: still blocked on Fault Frame by the phone verification prompt, do not click it.
+
+SPANISH (Latin America)
+Title: Puente del Milenio: la multitud lo hizo oscilar | Fault Frame 5
+Description: El 10 de junio de 2000 abrió el nuevo puente peatonal de Londres sobre el Támesis y empezó a oscilar de lado bajo sus propios caminantes. La gente se sujetaba de las barandas. Dos días después, el 12 de junio, lo cerraron. Los ingenieros habían previsto el movimiento vertical de los pasos, y esa parte se comportó como en el diseño. Para el empuje lateral de una multitud no existía un cálculo. Había un aviso: en 1975 filmaron el puente del puerto de Auckland oscilando de lado bajo una multitud de manifestantes, pero esos casos se publicaron poco. Las pruebas con grupos sobre el puente cerrado mostraron un umbral: con pocos caminantes casi nada, con suficientes la oscilación crece. Cada paso también empuja de lado, y sobre un tablero que se mueve esos empujes alimentan el movimiento. Un estudio de 2021 sostiene que caminar al mismo paso es resultado de la oscilación, no su causa. La solución: 37 amortiguadores viscosos más amortiguadores de masa sintonizada. El puente reabrió el 22 de febrero de 2002. Fuentes: Fitzpatrick y Ridsdill Smith (Arup), Ingenia, 2001; Newland, 2003; Taylor, Modern Steel Construction, 2002; Belykh y otros, Nature Communications, 2021. Modelos y gráficos esquemáticos, no a escala; la comparación de dos puentes ilustra el estudio de 2021, no una prueba real.
+
+PORTUGUESE (Brazil)
+Title: Ponte do Milênio: a multidão a fez balançar | Fault Frame 5
+Description: Em 10 de junho de 2000 a nova ponte de pedestres de Londres sobre o Tâmisa foi aberta e começou a balançar de lado sob os próprios pedestres. As pessoas se seguravam nos corrimãos. Dois dias depois, em 12 de junho, ela foi fechada. Os engenheiros tinham previsto o movimento vertical dos passos, e essa parte se comportou como no projeto. Para o empurrão lateral de uma multidão não existia cálculo. Havia um aviso: em 1975 a ponte do porto de Auckland foi filmada balançando de lado sob uma multidão de manifestantes, mas esses casos foram pouco publicados. Os testes com grupos na ponte fechada mostraram um limiar: com poucos pedestres quase nada, com pedestres suficientes o balanço cresce. Cada passo também empurra para o lado, e sobre um tabuleiro que se move esses empurrões alimentam o movimento. Um estudo de 2021 defende que andar no mesmo passo é resultado do balanço, não a causa. A solução: 37 amortecedores viscosos mais amortecedores de massa sintonizada. A ponte reabriu em 22 de fevereiro de 2002. Fontes: Fitzpatrick e Ridsdill Smith (Arup), Ingenia, 2001; Newland, 2003; Taylor, Modern Steel Construction, 2002; Belykh e outros, Nature Communications, 2021. Modelos e gráficos esquemáticos, fora de escala; a comparação de duas pontes ilustra o estudo de 2021, não um teste real.

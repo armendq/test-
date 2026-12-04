@@ -45,6 +45,7 @@ The film therefore never says the crowd marched in step. The voice says walkers 
 - The crowd of the day in the voice. S1: up to 100,000 crossed, up to 2,000 at once (on screen once). S7 says an estimated 80,000.
 - Any money figure. No primary source read.
 - The word "resonance" for the cause, and marching soldiers. S1 names a feedback between the deck and the walkers, not a march.
+- Which side each footprint lands on in shot 11. The sources fix the direction of the net push (with the deck's motion: S1, force follows the deck's velocity; S6, negative damping on average, step width adapts). The footprint pattern is a drawing of that, not measured steps: the caption says so ("The footprints show the direction of the net push, not measured steps").
 - The fix in the voice. The series ends on the error found (decision of episode 2). The dampers sit on screen in the last shot and in the caption.
 
 ## Next fault (episode 6): the Vasa, 1628 (FF-V1)
