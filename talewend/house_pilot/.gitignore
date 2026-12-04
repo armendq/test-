@@ -1,0 +1,12 @@
+# never committed: audio, video, raw TTS cache, node modules, working stills
+.ttscache/
+node_modules/
+package.json
+package-lock.json
+*.wav
+*.mp3
+*.mp4
+*.jpg
+*.png
+*.log
+*.mbtree

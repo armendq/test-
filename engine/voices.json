@@ -140,5 +140,17 @@
   },
   "tempo_dialogue": 1.02,
   "note": "Talewend series LAST STOP (from 2026-12-06): the channel narrator George. Shorts: tempo about 1.10 to 1.17, set per film in voice.json so the pace lands at 2.6 to 2.8 words a second (episode 1: 162 words, 61.4 s at 1.17; 68.4 s at 1.05; episode 2: 161 words of short sentences, 60.2 s at 1.10; 57.0 s at 1.17). Check each take with Whisper small.en before the picture. Long-form: tempo about 0.98."
+ },
+ "house": {
+  "narrator": "el:LcfcDJNUP1GQjkzn1xUU",
+  "narrator_name": "Emily (female, warm and calm, US)",
+  "model": "eleven_v4",
+  "speed": 1.0,
+  "tempo": 1.0,
+  "kokoro": {
+   "narrator": "af_sarah",
+   "speed": 1.0
+  },
+  "note": "Talewend fiction pilot The House That Keeps Things (from 2026-12-04): ONE narrator, an adult woman looking back, no dialogue voices. No other key uses this voice. Tempo about 1.0, never above 1.05, set per film in voice.json. Picked on 2026-12-04 from four premade voices by a measured test line (lowest pitch movement, darkest spectrum): the three IDs named in the task (Matilda, Sarah, Laura) were already used by other keys."
  }
 }
