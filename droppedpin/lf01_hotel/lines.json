@@ -1,0 +1,436 @@
+[
+ {
+  "i": 1,
+  "text": "A German soldier stands at the foot of a hotel staircase.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 3.547
+ },
+ {
+  "i": 2,
+  "text": "Partway up, the family says, a woman bars his way.",
+  "who": "narrator",
+  "t0": 4.097,
+  "t1": 7.807
+ },
+ {
+  "i": 3,
+  "text": "They still repeat what she told him: higher up, it is Switzerland.",
+  "who": "narrator",
+  "t0": 8.357,
+  "t1": 12.637
+ },
+ {
+  "i": 4,
+  "text": "Switzerland is neutral. By the family's account, the soldiers stayed downstairs, and the people hidden above them stayed hidden.",
+  "who": "narrator",
+  "t0": 13.437,
+  "t1": 20.871
+ },
+ {
+  "i": 5,
+  "text": "This is the story the hotel tells.",
+  "who": "narrator",
+  "t0": 21.871,
+  "t1": 24.057
+ },
+ {
+  "i": 6,
+  "text": "But one rescue by the hotel's Max Arbez sits in an official record, with names and dates.",
+  "who": "narrator",
+  "t0": 24.757,
+  "t1": 30.887
+ },
+ {
+  "i": 7,
+  "text": "That record does not mention these stairs.",
+  "who": "narrator",
+  "t0": 31.587,
+  "t1": 34.107
+ },
+ {
+  "i": 8,
+  "text": "It begins with a family Switzerland had already turned away.",
+  "who": "narrator",
+  "t0": 35.107,
+  "t1": 38.798
+ },
+ {
+  "i": 9,
+  "text": "The border runs through this building because of a treaty.",
+  "who": "narrator",
+  "t0": 42.598,
+  "t1": 45.606
+ },
+ {
+  "i": 10,
+  "text": "In December 1862, France and Switzerland agreed to move their frontier.",
+  "who": "narrator",
+  "t0": 46.156,
+  "t1": 51.161
+ },
+ {
+  "i": 11,
+  "text": "By the hotel's history, a local man built a house across the new line before the treaty took force: a bar in France, a shop in Switzerland.",
+  "who": "narrator",
+  "t0": 51.861,
+  "t1": 60.468
+ },
+ {
+  "i": 12,
+  "text": "In 1921 the Arbez family took it over and named it the Hotel Franco-Suisse.",
+  "who": "narrator",
+  "t0": 61.168,
+  "t1": 66.5
+ },
+ {
+  "i": 13,
+  "text": "The border crossed the dining room, and it crossed the staircase.",
+  "who": "narrator",
+  "t0": 67.1,
+  "t1": 70.981
+ },
+ {
+  "i": 14,
+  "text": "In 1940, Germany occupied this part of France.",
+  "who": "narrator",
+  "t0": 71.881,
+  "t1": 75.535
+ },
+ {
+  "i": 15,
+  "text": "By the hotel's own history, the line between occupied France and the unoccupied zone ran past its front door. Switzerland began inside.",
+  "who": "narrator",
+  "t0": 76.135,
+  "t1": 85.119
+ },
+ {
+  "i": 16,
+  "text": "In 1933, Leo and Beila Lande left Germany for Holland with their daughter, Nina.",
+  "who": "narrator",
+  "t0": 87.719,
+  "t1": 93.714
+ },
+ {
+  "i": 17,
+  "text": "Their son, Alexander, was born in 1936.",
+  "who": "narrator",
+  "t0": 94.314,
+  "t1": 98.292
+ },
+ {
+  "i": 18,
+  "text": "The Landes were Jewish. In November 1941, they fled German-occupied Holland.",
+  "who": "narrator",
+  "t0": 99.092,
+  "t1": 104.848
+ },
+ {
+  "i": 19,
+  "text": "They left everything they owned. They carried some money, and their jewellery.",
+  "who": "narrator",
+  "t0": 105.548,
+  "t1": 110.201
+ },
+ {
+  "i": 20,
+  "text": "Smugglers got them into Belgium, and then into France.",
+  "who": "narrator",
+  "t0": 111.101,
+  "t1": 114.613
+ },
+ {
+  "i": 21,
+  "text": "The plan was to cross into Switzerland, and go on from there to the United States.",
+  "who": "narrator",
+  "t0": 115.213,
+  "t1": 119.885
+ },
+ {
+  "i": 22,
+  "text": "In Besancon, the owner of their hotel made them an offer.",
+  "who": "narrator",
+  "t0": 120.885,
+  "t1": 124.314
+ },
+ {
+  "i": 23,
+  "text": "He knew a village near the Doubs river, where crossing into Switzerland was easier.",
+  "who": "narrator",
+  "t0": 124.864,
+  "t1": 129.15
+ },
+ {
+  "i": 24,
+  "text": "In mid-December he brought them there.",
+  "who": "narrator",
+  "t0": 129.75,
+  "t1": 131.827
+ },
+ {
+  "i": 25,
+  "text": "The family was split between two houses. Beila and Nina stayed in one. Leo and Alexander stayed in the other.",
+  "who": "narrator",
+  "t0": 132.727,
+  "t1": 139.712
+ },
+ {
+  "i": 26,
+  "text": "Then two local men drove them to the river, and one of them helped them across.",
+  "who": "narrator",
+  "t0": 140.612,
+  "t1": 145.12
+ },
+ {
+  "i": 27,
+  "text": "On the Swiss side, the family lost its way.",
+  "who": "narrator",
+  "t0": 145.92,
+  "t1": 148.847
+ },
+ {
+  "i": 28,
+  "text": "Swiss police caught them, and sent them back to France.",
+  "who": "narrator",
+  "t0": 149.647,
+  "t1": 152.775
+ },
+ {
+  "i": 29,
+  "text": "Nina was thirteen or fourteen. Alexander was four or five.",
+  "who": "narrator",
+  "t0": 153.975,
+  "t1": 158.49
+ },
+ {
+  "i": 30,
+  "text": "They returned to the village, to the people who had sheltered them.",
+  "who": "narrator",
+  "t0": 159.79,
+  "t1": 163.167
+ },
+ {
+  "i": 31,
+  "text": "One of those people was a woman named Lucienne Devaux. She had a brother.",
+  "who": "narrator",
+  "t0": 163.967,
+  "t1": 168.376
+ },
+ {
+  "i": 32,
+  "text": "His name was Max Arbez.",
+  "who": "narrator",
+  "t0": 170.776,
+  "t1": 172.808
+ },
+ {
+  "i": 33,
+  "text": "The decision was made to try the other direction: south, into the part of France that Germany did not yet occupy.",
+  "who": "narrator",
+  "t0": 173.808,
+  "t1": 180.63
+ },
+ {
+  "i": 34,
+  "text": "To get there, the family had to cross the demarcation line, the guarded border that cut France in two.",
+  "who": "narrator",
+  "t0": 181.33,
+  "t1": 187.267
+ },
+ {
+  "i": 35,
+  "text": "On the twenty-second of December, Arbez collected the four of them and drove to the town of Pontarlier.",
+  "who": "narrator",
+  "t0": 188.267,
+  "t1": 193.709
+ },
+ {
+  "i": 36,
+  "text": "He spent the night with them in a hotel there.",
+  "who": "narrator",
+  "t0": 194.409,
+  "t1": 196.674
+ },
+ {
+  "i": 37,
+  "text": "The next morning he rode with them on the train to Morez, in the Jura mountains.",
+  "who": "narrator",
+  "t0": 197.574,
+  "t1": 201.929
+ },
+ {
+  "i": 38,
+  "text": "The record describes the country around them: full of policemen, looking for refugees who were trying to cross.",
+  "who": "narrator",
+  "t0": 202.629,
+  "t1": 208.651
+ },
+ {
+  "i": 39,
+  "text": "The next day was Christmas Eve.",
+  "who": "narrator",
+  "t0": 209.751,
+  "t1": 211.77
+ },
+ {
+  "i": 40,
+  "text": "On Christmas Eve 1941, Max Arbez led Leo, Beila, Nina and Alexander across the mountains.",
+  "who": "narrator",
+  "t0": 214.57,
+  "t1": 222.13
+ },
+ {
+  "i": 41,
+  "text": "He was making for a place on the line where he knew the watch was thin.",
+  "who": "narrator",
+  "t0": 222.93,
+  "t1": 226.563
+ },
+ {
+  "i": 42,
+  "text": "The published record gives that crossing a single sentence. It does not give the hour, or the weather, or how they travelled, or one word that anyone said.",
+  "who": "narrator",
+  "t0": 227.663,
+  "t1": 237.177
+ },
+ {
+  "i": 43,
+  "text": "It gives this: he got them across.",
+  "who": "narrator",
+  "t0": 239.377,
+  "t1": 242.065
+ },
+ {
+  "i": 44,
+  "text": "On the far side, a friend of his, Claudius Chavassus, was waiting.",
+  "who": "narrator",
+  "t0": 243.665,
+  "t1": 247.875
+ },
+ {
+  "i": 45,
+  "text": "He took the family to the village of Lamoura. From there they caught a bus to the town of Saint-Claude.",
+  "who": "narrator",
+  "t0": 248.575,
+  "t1": 254.071
+ },
+ {
+  "i": 46,
+  "text": "They were in unoccupied France.",
+  "who": "narrator",
+  "t0": 254.871,
+  "t1": 256.954
+ },
+ {
+  "i": 47,
+  "text": "Three days later, on the twenty-seventh, Arbez came back for them.",
+  "who": "narrator",
+  "t0": 258.054,
+  "t1": 261.875
+ },
+ {
+  "i": 48,
+  "text": "He rode with them on one more train, to Lyon.",
+  "who": "narrator",
+  "t0": 262.475,
+  "t1": 265.259
+ },
+ {
+  "i": 49,
+  "text": "There the record lets them go, with one last line. All four members of the Lande family survived the war.",
+  "who": "narrator",
+  "t0": 266.259,
+  "t1": 273.161
+ },
+ {
+  "i": 50,
+  "text": "By the hotel's own history, Max Arbez and his wife Angele helped several hundred people across during the war.",
+  "who": "narrator",
+  "t0": 276.761,
+  "t1": 283.841
+ },
+ {
+  "i": 51,
+  "text": "That is where the staircase belongs: in the family's telling, along with shots fired in the dining room.",
+  "who": "narrator",
+  "t0": 284.541,
+  "t1": 290.261
+ },
+ {
+  "i": 52,
+  "text": "The family's testimony and the documented rescue preserve different parts of his wartime story.",
+  "who": "narrator",
+  "t0": 291.061,
+  "t1": 296.676
+ },
+ {
+  "i": 53,
+  "text": "Max Arbez died in 1992.",
+  "who": "narrator",
+  "t0": 297.776,
+  "t1": 300.501
+ },
+ {
+  "i": 54,
+  "text": "Some years later, by the hotel's account, the boy he had led across the line on Christmas Eve asked Yad Vashem to honour him.",
+  "who": "narrator",
+  "t0": 301.201,
+  "t1": 308.749
+ },
+ {
+  "i": 55,
+  "text": "On the twenty-second of April 2012, Yad Vashem named Max Arbez Righteous Among the Nations.",
+  "who": "narrator",
+  "t0": 309.649,
+  "t1": 316.03
+ },
+ {
+  "i": 56,
+  "text": "The file lists him as an insurance agent from Morez. It does not mention a hotel.",
+  "who": "narrator",
+  "t0": 316.93,
+  "t1": 322.072
+ },
+ {
+  "i": 57,
+  "text": "So there are two accounts. One is a family's memory of a staircase. The other is a page in an archive, about a mountain crossing with two children.",
+  "who": "narrator",
+  "t0": 323.172,
+  "t1": 332.672
+ },
+ {
+  "i": 58,
+  "text": "The hotel is still open.",
+  "who": "narrator",
+  "t0": 335.472,
+  "t1": 337.073
+ },
+ {
+  "i": 59,
+  "text": "The border still runs through the dining room, and up the stairs.",
+  "who": "narrator",
+  "t0": 337.773,
+  "t1": 341.412
+ },
+ {
+  "i": 60,
+  "text": "In some of its rooms, the border runs across the bed.",
+  "who": "narrator",
+  "t0": 342.112,
+  "t1": 345.316
+ },
+ {
+  "i": 61,
+  "text": "The staircase is the story people come for. The record keeps four people, a mountain line, and a man who came back for them.",
+  "who": "narrator",
+  "t0": 346.316,
+  "t1": 354.051
+ },
+ {
+  "i": 62,
+  "text": "Borders divided their world. Max Arbez and those who helped him refused to abandon them.",
+  "who": "narrator",
+  "t0": 355.151,
+  "t1": 361.349
+ }
+]
