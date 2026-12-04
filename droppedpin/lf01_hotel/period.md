@@ -4,7 +4,7 @@ Rule: every thing on screen is either (a) documented, with its source in sources
 
 ## Time and light
 
-- Christmas Eve 1941, the Jura above Morez. Computed with PyEphem for 46.48 N, 6.07 E: sunset about 15:53 UTC, a moon 44 to 45 percent lit (first quarter fell on 25 December at 10:43 UTC), high in the south-west in the early evening and setting about 23:06 UTC. New moon was 18 December, full moon 2 January 1942. SOURCED (computation). So: a half moon over the first part of the night, a dark sky after it sets. No full moon, no moonless early evening.
+- Christmas Eve 1941, the Jura above Morez. Computed with PyEphem for 46.48 N, 6.07 E: sunset about 15:53 UTC, a moon 44 to 45 percent lit (first quarter fell on 25 December at 10:43 UTC), high in the south-west in the early evening and setting about 23:06 UTC. New moon was 18 December, full moon 2 January 1942. SOURCED (computation). DECISION at gate 1 (ChatGPT, adopted): the hour of the crossing and the cloud cover are unknown, so the film shows NO moon disc and makes NO moonlight claim. The computed phase serves one purpose: it forbids a full moon anywhere in the Christmas Eve scenes. The night is lit by the series' own low ambient light, with no visible source in the sky.
 - 20 December (the family caught by Swiss police): a thin crescent, 8 percent. 22 December (the drive to Pontarlier): 24 percent. 27 December (train to Lyon): 72 percent.
 - Clock times: none documented. NEVER show a clock time or a timestamp.
 - Weather and snow: not in the record. TO SOURCE (a weather record for late December 1941 in the Jura). Until then: cold shown by breath, coats and bare trees, the ground in shadow. Deep fresh snowfall is not drawn as fact.
