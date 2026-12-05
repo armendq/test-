@@ -1,0 +1,107 @@
+[
+ {
+  "i": 1,
+  "text": "A skipper is ordered to plug a broken dike with his own boat.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 3.914
+ },
+ {
+  "i": 2,
+  "text": "Behind that dike, flooding threatens an area home to about three million people.",
+  "who": "narrator",
+  "t0": 4.314,
+  "t1": 9.023
+ },
+ {
+  "i": 3,
+  "text": "All night, a storm drives the river up. Before dawn, the dike breaks.",
+  "who": "narrator",
+  "t0": 9.473,
+  "t1": 14.745
+ },
+ {
+  "i": 4,
+  "text": "Sandbags thrown into the gap wash away.",
+  "who": "narrator",
+  "t0": 15.095,
+  "t1": 17.682
+ },
+ {
+  "i": 5,
+  "text": "A sand dealer finds the skippers sheltering across the river.",
+  "who": "narrator",
+  "t0": 18.082,
+  "t1": 21.371
+ },
+ {
+  "i": 6,
+  "text": "Boys, the dike has broken. You have to put your boat in it.",
+  "who": "dialogue_m",
+  "t0": 21.671,
+  "t1": 25.768
+ },
+ {
+  "i": 7,
+  "text": "The mayor commandeers a boat, in the name of the Queen.",
+  "who": "narrator",
+  "t0": 26.168,
+  "t1": 28.949
+ },
+ {
+  "i": 8,
+  "text": "The biggest boat's skipper refuses, so the order falls on a smaller one.",
+  "who": "narrator",
+  "t0": 29.249,
+  "t1": 33.504
+ },
+ {
+  "i": 9,
+  "text": "Her skipper brings a rowing boat in case the current pulls her through the gap.",
+  "who": "narrator",
+  "t0": 33.804,
+  "t1": 37.358
+ },
+ {
+  "i": 10,
+  "text": "He sets her nose against the dike and opens the throttle.",
+  "who": "narrator",
+  "t0": 37.808,
+  "t1": 40.811
+ },
+ {
+  "i": 11,
+  "text": "She swings across the gap like a lock gate.",
+  "who": "narrator",
+  "t0": 41.011,
+  "t1": 43.528
+ },
+ {
+  "i": 12,
+  "text": "They hear the thud across the river.",
+  "who": "narrator",
+  "t0": 43.828,
+  "t1": 45.92
+ },
+ {
+  "i": 13,
+  "text": "Her hull takes the river's force. Now the sandbags stay.",
+  "who": "narrator",
+  "t0": 46.47,
+  "t1": 50.242
+ },
+ {
+  "i": 14,
+  "text": "Weeks later, a crane lifts her back into the river.",
+  "who": "narrator",
+  "t0": 50.742,
+  "t1": 53.943
+ },
+ {
+  "i": 15,
+  "text": "The dike didn't hold that morning. The boat did.",
+  "who": "narrator",
+  "t0": 54.443,
+  "t1": 57.264
+ }
+]
