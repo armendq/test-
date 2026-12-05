@@ -6,6 +6,7 @@ Brand: Odd Postcards (@oddpostcards), Metricool blogId 8449978, Instagram, TikTo
 
 ## LONG-FORM PILOT (owner idea of 2026-12-04, agreed with ChatGPT and Grok the same day)
 
+RELATED VIDEO EXCEPTION (2026-12-05, root LEAD PLAN point 11 e): the Hotel Arbez Short points to the Hotel Arbez long-form. Leave it; step 9 (c) of the task applies to every other Short.
 OWNER ORDER OF 2026-12-05 08:31, read first: long-forms stay, rare and trend-led. Root STATE.md LEAD PLAN point 10 binds: at most one Odd Postcards long-form every 14 days (the next one no earlier than 2026-12-19), only on a topic that passes the DEMAND GATE (3 videos over 1M views in the YouTube top 20 for the phrase, one from the last 12 months). Long-form 1 (Hotel Arbez) published 2026-12-05 02:00 on YouTube. The daily Short never stops for long-form work.
 
 Owner, 2026-12-04 12:32: "you have really good stories on odd postcards, they are short, but if we extend them into long videos it would be so much fund, and extend the stories as well, make them emotional, and good, e.g the hotel, the heimaey ... try to make them kind of real using real images and animations".
