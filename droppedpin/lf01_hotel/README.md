@@ -1,6 +1,6 @@
 # Odd Postcards long-form 1: Hotel Arbez, two countries and a Christmas Eve escape
 
-Step 4 of the long-form pilot (droppedpin/STATE.md, section LONG-FORM PILOT). Built by the one-off run of 2026-12-04 22:30 Prague. NOT SCHEDULED: the final cut goes to Armend first.
+Step 4 of the long-form pilot (droppedpin/STATE.md, section LONG-FORM PILOT). Built by the one-off run of 2026-12-04 22:30 Prague. The final cut went to Armend first. He answered "yes post it" on 2026-12-05, and the film was scheduled for 2026-12-05 02:00 Europe/Budapest on YouTube only (type video, EDUCATION, not made for kids, custom thumbnail).
 
 - Film: `media/odd_postcards_lf01_hotel.mp4` on the media branch. 6:07 (367.17 s), 1920x1080, 24 fps, 8,812 frames, h264 yuv420p, AAC 48 kHz stereo, 76.17 MB.
 - Thumbnail: `media/odd_postcards_lf01_hotel_thumb.jpg`, 1280x720: the staircase split by a bright line, boots and a coat hem below it in cold blue, a hand on the rail above in warm light, SWITZERLAND SENT THEM BACK. No family on the stairs, no emblem.
