@@ -1,0 +1,114 @@
+[
+ {
+  "i": 1,
+  "text": "Thirty men run back and forth across a warship's deck to make her roll.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 4.108
+ },
+ {
+  "i": 2,
+  "text": "A few runs, and she rolls so hard they stop: she could capsize.",
+  "who": "narrator",
+  "t0": 4.328,
+  "t1": 8.283
+ },
+ {
+  "i": 3,
+  "text": "She is the king's newest warship, and he wants her at sea.",
+  "who": "narrator",
+  "t0": 8.523,
+  "t1": 11.843
+ },
+ {
+  "i": 4,
+  "text": "The master overhears the vice admiral:",
+  "who": "narrator",
+  "t0": 11.963,
+  "t1": 14.243
+ },
+ {
+  "i": 5,
+  "text": "If only His Majesty were at home!",
+  "who": "dialogue_m",
+  "t0": 14.343,
+  "t1": 16.8
+ },
+ {
+  "i": 6,
+  "text": "Then the admiral orders her to sail anyway.",
+  "who": "narrator",
+  "t0": 17.06,
+  "t1": 19.599
+ },
+ {
+  "i": 7,
+  "text": "A Sunday in August: sails up, a salute, families aboard.",
+  "who": "narrator",
+  "t0": 19.839,
+  "t1": 23.456
+ },
+ {
+  "i": 8,
+  "text": "A gust. She heels, then slowly comes back.",
+  "who": "narrator",
+  "t0": 23.596,
+  "t1": 26.318
+ },
+ {
+  "i": 9,
+  "text": "A stronger gust. Water pours in through her open gunports.",
+  "who": "narrator",
+  "t0": 26.458,
+  "t1": 30.335
+ },
+ {
+  "i": 10,
+  "text": "She sinks in the harbour. About thirty people die.",
+  "who": "narrator",
+  "t0": 30.555,
+  "t1": 33.815
+ },
+ {
+  "i": 11,
+  "text": "At the inquest, everyone is asked: was it your fault?",
+  "who": "narrator",
+  "t0": 34.175,
+  "t1": 37.49
+ },
+ {
+  "i": 12,
+  "text": "Their testimony: crew sober, guns lashed, ballast as deep as it should go.",
+  "who": "narrator",
+  "t0": 37.63,
+  "t1": 42.095
+ },
+ {
+  "i": 13,
+  "text": "And the ship matched the design the king approved.",
+  "who": "narrator",
+  "t0": 42.235,
+  "t1": 44.752
+ },
+ {
+  "i": 14,
+  "text": "Here's the fault: her upper hull was too tall and too heavy.",
+  "who": "narrator",
+  "t0": 45.092,
+  "t1": 48.288
+ },
+ {
+  "i": 15,
+  "text": "Below the water, too little hull to carry it, so her weight sat high.",
+  "who": "narrator",
+  "t0": 48.428,
+  "t1": 52.035
+ },
+ {
+  "i": 16,
+  "text": "The inquest blamed no one. Thirty running men found the fault first.",
+  "who": "narrator",
+  "t0": 52.335,
+  "t1": 56.344
+ }
+]

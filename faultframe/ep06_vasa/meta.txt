@@ -1,0 +1,20 @@
+TITLE (55 characters)
+Vasa: The Warship Nobody Was Blamed For | Fault Frame 6
+
+CAPTION: see the scheduled post text (first line "Why did the Vasa sink?", ends on "The inquest blamed no one. Thirty running men found the fault first.", then #faultframe #vasa #engineering).
+
+TAGS (8)
+fault frame, vasa, vasa ship, vasa warship 1628, vasa museum, stockholm, ship stability, engineering mistakes
+
+FILE
+media/faultframe_ep06_vasa_1628.mp4 (media branch), 14,157,963 bytes, sha256 435f64d5f097017715f91e5299365ec51ef09900b6644d050f8a31fca5da3f85
+
+FOR STUDIO UPKEEP AFTER IT GOES LIVE (2026-12-07 02:30): playlist "Fault Frame: every fault in order"; video language English (United States) with the channel-default box unticked; then replace YouTube's automatic Spanish and Portuguese rows with the texts below. Related video: blocked on Fault Frame by the phone verification prompt, do not click it.
+
+SPANISH (Latin America)
+Title: Vasa: el barco de guerra del que nadie fue culpable | Fault Frame 6
+Description: En el verano de 1628, antes de zarpar, treinta hombres corrieron de borda a borda sobre la cubierta del nuevo buque de guerra sueco para hacerlo balancear. Tras unas pocas carreras se escoró tanto que la prueba se detuvo, por miedo a que zozobrara en el muelle. El maestre recordó después que el vicealmirante dijo: "¡Si Su Majestad estuviera en casa!". Bajo la presión del rey para que saliera al mar, el vicealmirante ordenó zarpar de todos modos. El domingo 10 de agosto de 1628 el Vasa salió de Estocolmo con cuatro de sus diez velas, una salva y familias a bordo. Una ráfaga lo escoró a babor y se recuperó despacio; otra más fuerte lo tumbó hasta que el agua entró por las portas de los cañones abiertas. Se hundió a unos 1.300 metros del muelle; las puntas de los mástiles quedaron fuera del agua. Según el Museo Vasa, murieron unas 30 personas. En la investigación, desde el 5 de septiembre de 1628, se preguntó a todos si había sido culpa suya. El capitán juró que la tripulación estaba sobria, los cañones bien amarrados y el lastre (120 toneladas de piedra) tan hondo como debía; los constructores dijeron que el barco seguía el diseño que el rey había aprobado. Nadie fue culpado ni castigado oficialmente. El fallo estaba en su forma: obra muerta demasiado alta y pesada, y muy poco casco bajo el agua para sostenerla. Modelos esquemáticos, no a escala; las figuras no son personas reales. Fuente: Museo Vasa (vasamuseet.se).
+
+PORTUGUESE (Brazil)
+Title: Vasa: o navio de guerra que ninguém foi culpado | Fault Frame 6
+Description: No verão de 1628, antes de zarpar, trinta homens correram de um lado ao outro do convés do novo navio de guerra sueco para fazê-lo balançar. Depois de poucas corridas ele adernou tanto que o teste foi interrompido, por medo de que virasse no cais. O mestre lembrou depois que o vice-almirante disse: "Se Sua Majestade estivesse em casa!". Sob pressão do rei para levá-lo ao mar, o vice-almirante mandou zarpar assim mesmo. No domingo, 10 de agosto de 1628, o Vasa deixou Estocolmo com quatro de suas dez velas, uma salva de tiros e famílias a bordo. Uma rajada o inclinou para bombordo e ele voltou devagar; outra mais forte o deitou até a água entrar pelas portinholas dos canhões abertas. Afundou a cerca de 1.300 metros do cais; as pontas dos mastros ficaram fora da água. Segundo o Museu Vasa, cerca de 30 pessoas morreram. No inquérito, aberto em 5 de setembro de 1628, todos foram perguntados se a culpa era deles. O capitão jurou que a tripulação estava sóbria, os canhões bem amarrados e o lastro (120 toneladas de pedra) tão fundo quanto devia; os construtores disseram que o navio seguia o projeto aprovado pelo rei. Ninguém foi oficialmente culpado ou punido. A falha estava na forma: a parte acima da água alta e pesada demais, e pouco casco abaixo da água para sustentá-la. Modelos esquemáticos, fora de escala; as figuras não são pessoas reais. Fonte: Museu Vasa (vasamuseet.se).
