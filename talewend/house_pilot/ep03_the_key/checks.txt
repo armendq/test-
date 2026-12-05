@@ -1,0 +1,13 @@
+a. length 95.50 s (92 to 98) | 1080x1920 | 30/1 fps | 2865 frames | audio present | 36.7 MB (under 60)
+a. loudness -15.05 LUFS integrated | true peak -2.24 dBTP (under -1.5)
+b. density: 330 words / 95.5 s = 3.46 words a second (at least 3.3)
+b. silences in the voice over 0.4 s (start, length): [(np.float64(78.18), np.float64(1.11))] | allowed: the one hold after line 18
+b. pictures: 73 shots, no end card | mean 1.31 s | longest ('L22c', 1.86) | over 1.9 s: [] | hold shot after line 18: 1.74 s | last picture 1.86 s, ends 1.16 s after the last word
+b. cuts found in the picture by scene detection: 61 | list cuts the detector did not see: ['L01b', 'L01d', 'L07e', 'L08c', 'L10c', 'L11a', 'L11b', 'L12a', 'L12b', 'L15a', 'L16e', 'L18c', 'L20b'] | longest stretch without a detected cut 7.27 s
+c. black frames (d=0.1, pix_th=0.06): 0
+c. black frames (d=0.1, pix_th=0.10): 0
+c. frozen frames (default): 0
+c. frozen frames (-60 dB over 0.5 s): 0
+c. frozen frames (-50 dB over 0.4 s): 0
+f. caption words 330 against script 330: all equal
+f. Whisper small.en on the final file: heard 331 words, script 330 | differences: [('replace', ['fifteen'], ['15']), ('replace', ['nightlight'], ['night', 'light'])] | Mabel heard 2 times (script: 2)

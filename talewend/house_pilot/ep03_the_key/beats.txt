@@ -1,0 +1,77 @@
+The Key That Fits No Lock: beat sheet and cut list of the final file (seconds; written from cuts.json). 73 shots, no end card.
+LOOP (LEAD PLAN 11 b): line 22 ends on "that little click"; the last picture (L22c) uses frame 0's exact camera, door, plate, hanger and light; the key's jitter runs on t minus the film length, so its motion is continuous into frame 0.
+SHARE (LEAD PLAN 11 c): line 21 names the person to send it to (a brother who protects you); line 20 gives the picture (the sister plugs in the light and holds his hand).
+
+L01a   0.00 1.68  FRAME 0 (fear): his door at night, the brass key at the keyhole scratching, the KNOCK FIRST hanger swings; headline A KEY CAME FOR MY BROTHER, chip FICTION
+L01b   1.68 0.90  fear: the key lying on the hall carpet at midnight, its gold rim wakes
+L01c   2.58 1.12  fear: it hops end over end along the carpet
+L01d   3.70 1.14  fear: it hops to his door
+L02a   4.84 1.60  the house from outside at midnight, the attic window glows
+L02b   6.44 1.72  the keeping shelves (the key's place is empty)
+L02c   8.16 1.18  the kept things stir
+L02d   9.34 1.66  fear: they go looking: a marble rolls, the key hops down the hall
+L03a  11.00 1.30  laugh: Dad squints at the big key
+L03b  12.30 0.90  laugh: the key on the table, the family shrugs
+L03c  13.20 0.92  the key in the front door lock, it will not turn
+L03d  14.12 0.88  the shed padlock, too small
+L03e  15.00 1.14  laugh: Dad crouched at his car with the key, puzzled
+L04a  16.14 1.22  the brother: grey hoodie, headphones, leaning, smug
+L04b  17.36 1.42  laugh: scared of nothing: a huge bored yawn
+L04c  18.78 1.58  he checks the girls' window latch while they watch from bed
+L04d  20.36 1.68  laugh: at the table, arms spread: a burglar wants his room; the family unconvinced
+L05a  22.04 1.52  fear: NIGHT 1, the key at his keyhole, a few scratches
+L05b  23.56 1.74  fear: NIGHT 2, closer, more scratches
+L05c  25.30 1.50  fear: NIGHT 3, the plate scored all round, louder
+L06a  26.80 1.20  laugh: Dad in pyjamas at 2 a.m. oiling the front door lock (seen from the stairs)
+L06b  28.00 1.04  laugh: Dad oiling the window latch, yawning
+L06c  29.04 1.30  laugh: Dad oiling the cat flap, it swings
+L06d  30.34 1.24  laugh: the family on the stairs, staring (comic pluck after "cat")
+L07a  31.58 1.66  laugh: Mom holds up the key at the open freezer
+L07b  33.24 1.62  laugh: inside the freezer: story 2's cookie tin, a slipper, the remote, peas; the key lands; the door slams
+L07c  34.86 1.26  fear: midnight: the freezer door swings open by itself, cold light and mist
+L07d  36.12 1.18  fear: the key hops up the stairs
+L07e  37.30 1.06  fear: closer, at the top of the stairs
+L08a  38.36 1.38  laugh: the sister, calm, knocks twice on her own palm
+L08b  39.74 1.40  fear: the key knocks twice on his door, tap, tap
+L08c  41.14 1.08  laugh: very polite: the key gives a little bow
+L09a  42.22 1.40  Mabel lies across his doorway, awake
+L09b  43.62 1.16  laugh: he steps over her, annoyed
+L09c  44.78 1.00  Mabel's eyes follow him, then go back to his door
+L10a  45.78 1.02  fear: in bed, awake in the dark
+L10b  46.80 1.06  fear: his door handle goes down, slowly, from outside
+L10c  47.86 0.74  fear: his eyes, wide
+L11a  48.60 1.52  he sits up and yells "very funny" at the door
+L11b  50.12 1.20  fear: the hall: nobody; the handle rises back by itself
+L12a  51.32 1.30  fear: floor level, a gold light grows in the gap under his door
+L12b  52.62 1.44  fear: the key slides in over the floorboards, gold glint
+L13a  54.06 0.94  the family bursts in with the hall light
+L13b  55.00 1.62  laugh: he is standing on his bed in his bike helmet (comic pluck after "helmet")
+L13c  56.62 1.40  fear: the key scratches at the wallpaper behind the headboard
+L13d  58.02 1.30  the family stares at the wall
+L14a  59.32 1.12  Dad heaves the bed out from the wall
+L14b  60.44 1.20  fear: the old wallpaper, the key hanging in the air before something small
+L14c  61.64 1.40  fear: a keyhole no bigger than a button; the big key shrinks toward it
+L15a  63.04 1.14  it fits and turns: click
+L15b  64.18 1.10  fear: a little door the size of a book swings open inside the wall
+L15c  65.28 1.24  their faces (Dad, the narrator, Mom, the brother in his helmet, the sister calm)
+L16a  66.52 1.26  TWIST: an old plain night-light and a folded note
+L16b  67.78 1.34  Dad unfolds the note; the others lean in
+L16c  69.12 1.70  TWIST: the note full frame, a boy's pencil capitals
+L16d  70.82 1.50  closer: SCARED OF THE DARK (underlined)
+L16e  72.32 1.30  IT HELPED ME. DON'T TELL.
+L17a  73.62 1.42  TWIST: the helmet comes off; his face goes quiet, eyes open
+L18a  75.04 1.36  TWIST: reprise, warm and faded: him checking their window (line 4)
+L18b  76.40 1.20  his face, eyes open, a tear starts
+L18c  77.60 1.74  THE HOLD (1.11 s of silence): his face, the tear runs; the warm theme starts
+L19a  79.34 1.00  Mabel in his doorway, tail thumping, looking up at him
+L19b  80.34 1.54  he kneels, his hand on her head, she leans in; he smiles
+L20a  81.88 1.38  Dad turns the old night-light over, checks it, hands it down
+L20b  83.26 1.46  the sister plugs it in: a warm glow
+L20c  84.72 0.84  she holds his hand
+L20d  85.56 1.48  in profile, a hand at her lips: don't tell
+L21a  87.04 1.18  SHARE: the brother at his window latch, the sister beside him, warm light
+L21b  88.22 1.36  him at the latch, the sister beside him (low, across the room)
+L21c  89.58 1.16  their faces: she looks up at him, he smiles
+L22a  90.74 1.44  years later: the night-light glowing on a shelf in a grown-up room, no face
+L22b  92.18 1.46  the dark hall at night toward his door, a gold point at the keyhole
+L22c  93.64 1.86  LOOP: frame 0's camera, door and light; the key at the keyhole; one soft click; lower third from "click"; the film ends 1.16 s after the last word

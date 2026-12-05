@@ -1,0 +1,75 @@
+{
+ "tempo": 1.14,
+ "inner": 0.14,
+ "gap": 0.12,
+ "tail": 0.3,
+ "set": {
+  "stability": 0.3,
+  "style": 0.55,
+  "similarity": 0.8
+ },
+ "line": {
+  "1": {
+   "gain": 0.95
+  },
+  "5": {
+   "gain": 0.9
+  },
+  "10": {
+   "gain": 0.88
+  },
+  "11": {
+   "gain": 0.92
+  },
+  "12": {
+   "gain": 0.88
+  },
+  "14": {
+   "gain": 0.9
+  },
+  "15": {
+   "gain": 0.9
+  },
+  "16": {
+   "gain": 0.95
+  },
+  "17": {
+   "gain": 0.9
+  },
+  "7": {
+   "inner": 0.09
+  }
+ },
+ "take": {},
+ "pause": {
+  "18": 1.02,
+  "3": 0.04,
+  "7": 0.15,
+  "13": 0.06,
+  "14": 0.04
+ },
+ "say": {
+  "1": "[hushed, quick, tense] One midnight, our house gave back a key. Every night after, it tried to get into my brother's room.",
+  "2": "[storytelling, hushed] That house kept one thing from everyone who ever lived there. After midnight, those things went looking for their owners.",
+  "3": "[amused] The key fit no lock we could find. Not the front door. Not the shed. Not Dad's car.",
+  "4": "[dry, amused] My brother was fifteen and scared of nothing. He checked every window for us. He said a burglar wanted his room.",
+  "5": "[hushed, quick, scared] Every night, scratch, scratch. Always outside his room. A little louder each night.",
+  "6": "[amused] Dad oiled every lock at two in the morning. Even the cat flap. We don't have a cat.",
+  "7": "[amused] Mom put the key in the freezer. Mom puts everything in the freezer. [hushed, quick, scared] At midnight, the freezer opened. And the scratching came back, closer.",
+  "8": "[fondly amused] My little sister said it knocked first. Twice. Very polite.",
+  "9": "[hushed, tender] Mabel started sleeping across my brother's doorway. He said she was in the way.",
+  "10": "[hushed, quick, scared] Then one night his door handle turned. From the outside.",
+  "11": "[quick] Very funny, he yelled. [quietly] Nobody was in the hall.",
+  "12": "[hushed, scared] And under his door, the key slid in.",
+  "13": "[quick, amused] We ran in. He stood on his bed in his bike helmet. [hushed, scared] The key was scratching at the wall behind it.",
+  "14": "[hushed, tense] Dad pulled the bed out. Behind it, a keyhole no bigger than a button.",
+  "15": "[hushed] It fit. A little door opened inside the wall.",
+  "16": "[softly] Inside, an old night-light and a note in a boy's handwriting. [younger, plainly] This key belongs to whoever sleeps here next and is scared of the dark. It helped me. Don't tell.",
+  "17": "[softly] My brother went quiet.",
+  "18": "[softly, moved] The boy who checked every window for us was scared of the dark.",
+  "19": "[softly, warm] Mabel knew first. That's why she slept at his door.",
+  "20": "[softly, tender] My little sister, who's scared of nothing, plugged in the light and held his hand. Don't tell, she said.",
+  "21": "[softly, warm] Some brothers check every lock so you never notice they're scared too.",
+  "22": "[softly, warm] Mine still keeps that light. [hushed] And some nights I still hear that little click."
+ }
+}

@@ -326,3 +326,41 @@ export function collar(o = {}) {
 function canvasTexLocal(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); draw(g, w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }
 // collarCrawl(t, t0, per, reach): hop number, phase and the distance covered at time t for a collar that starts a hop every `per` seconds from t0 (it lands at 0.8 of each hop)
 export function collarCrawl(t, t0, per = 0.42, reach = 0.16) { const q = Math.max(0, (t - t0) / per), n = Math.floor(q), ph = q - n; return { n, ph, base: n * reach, land: t0 + (n + 0.8) * per }; }
+
+// ------------------------------------------------------------------ the brass key (story 3): a big old skeleton key in warm brass, with the faint gold rim every returned object carries.
+// Origin at its centre, lying flat (faces up), length along z: the bow (the ring) toward -z, the bit (the end that goes into a lock) toward +z, the bit's
+// teeth toward +x. o.L is the length (default 0.2 m). hop(ph, n) tumbles it end over end like a hop: it pivots on its front end and lands one length ahead
+// (keyHop() gives n and ph from the time). turn(a) twists it about its own axis (a key turning in a lock). rim(k) and glint(k) as on the shoe and the collar.
+export function key(o = {}) {
+  const L = o.L ?? 0.2, root = grp(), body = grp({ to: root }), spin = grp({ to: body }), rimU = { value: 1.0 };
+  const mat = new THREE.MeshStandardMaterial({ color: 0xE0B85A, roughness: 0.32, metalness: 0.55, emissive: 0x6A4810, emissiveIntensity: 0.55 });
+  mat.onBeforeCompile = (sh) => { sh.uniforms.rimK = rimU; sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float rimK;')
+    .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n float fr = pow(1.0 - saturate(abs(dot(normalize(normal), normalize(vViewPosition)))), 2.0); totalEmissiveRadiance += vec3(1.0, 0.74, 0.3) * fr * rimK * 1.1;'); };
+  const dk = soft(0x7A5A20, { roughness: 0.5, metalness: 0.4 });
+  const k = L / 0.2, z0 = -L / 2;
+  // the bow: an oval ring with a small inner ring and a cross, worn smooth
+  mesh(new THREE.TorusGeometry(0.03 * k, 0.0075 * k, 10, 28), mat, { p: [0, 0, z0 + 0.032 * k], r: [PI2, 0, 0], s: [1, 1.12, 1], to: spin });
+  mesh(new THREE.TorusGeometry(0.011 * k, 0.0035 * k, 8, 18), mat, { p: [0, 0, z0 + 0.032 * k], r: [PI2, 0, 0], to: spin });
+  for (const a of [0, Math.PI / 2]) box(0.04 * k, 0.004 * k, 0.004 * k, mat, { p: [0, 0, z0 + 0.032 * k], r: [0, a, 0], to: spin });
+  // the collar rings and the shaft
+  for (const z of [0.068, 0.078]) cyl(0.0095 * k, 0.0095 * k, 0.006 * k, mat, { p: [0, 0, z0 + z * k], r: [PI2, 0, 0], to: spin }, 16);
+  cyl(0.0058 * k, 0.0058 * k, 0.125 * k, mat, { p: [0, 0, z0 + 0.135 * k], r: [PI2, 0, 0], to: spin }, 14);
+  sph(0.0062 * k, mat, { p: [0, 0, z0 + 0.197 * k], to: spin });
+  // the bit: three wards of different lengths with gaps between them
+  for (const [z, w] of [[0.162, 0.03], [0.176, 0.022], [0.19, 0.034]]) rbox(w * k, 0.0055 * k, 0.011 * k, mat, { p: [w * k / 2 + 0.004 * k, 0, z0 + z * k], to: spin, rad: 0.0018 * k });
+  box(0.004 * k, 0.0056 * k, 0.04 * k, dk, { p: [0.012 * k, 0, z0 + 0.177 * k], to: spin, cast: false });
+  const halo = glow(P.gold, 0.42 * k, { a: 0.3, to: root }), spark = glow(0xFFF2C8, 0.12 * k, { a: 0, p: [0.02 * k, 0.01, L * 0.35], to: spin });
+  const K = { root, body, spin, halo, spark, L };
+  K.rim = (v) => { rimU.value = v; halo.material.opacity = 0.3 * v; mat.emissiveIntensity = 0.35 + 0.35 * v; return K; };
+  K.glint = (v) => { spark.material.opacity = clamp(v); spark.scale.setScalar((0.12 + 0.1 * v) * k); return K; };
+  K.turn = (a) => { spin.rotation.z = a; return K; };
+  K.flat = () => { body.position.set(0, 0.0075 * k, 0); body.rotation.set(0, 0, 0); halo.position.set(0, 0.03, 0); return K; };
+  // hop(ph, n): ph 0..1 one hop, it lands at ph = 0.8 one length ahead (+z). n = hops already made (it lies the other way up after an odd number).
+  K.hop = (ph, n = 0) => { const q = clamp(ph / 0.8), e = q * q * (3 - 2 * q), a = Math.PI * e, h = 0.0075 * k;
+    body.position.set(0, h + (L / 2) * Math.sin(a), L / 2 - (L / 2) * Math.cos(a)); body.rotation.set(Math.PI * (n % 2) + a, 0, 0); halo.position.set(0, 0.03 + (L / 2) * Math.sin(a) * 0.6, L / 2 - (L / 2) * Math.cos(a)); return K; };
+  K.at = (x, y, z, ry = 0) => { root.position.set(x, y, z); root.rotation.set(0, ry, 0); return K; };
+  K.flat(); root.scale.setScalar(o.s ?? 1); return K;
+}
+const PI2 = Math.PI / 2;
+// keyHop(t, t0, per): hop number and phase at time t for a key that starts a hop every `per` seconds from t0; base is the distance covered (n lengths)
+export function keyHop(t, t0, per = 0.4, L = 0.2) { const q = Math.max(0, (t - t0) / per), n = Math.floor(q), ph = q - n; return { n, ph, base: n * L, land: t0 + (n + 0.8) * per }; }
