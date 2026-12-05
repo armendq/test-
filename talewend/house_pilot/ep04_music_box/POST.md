@@ -1,6 +1,6 @@
 Post data for story 4, The Music Box Nobody Wound. The build run schedules it itself once every check passes (WORKORDER.md point 13). No review step (owner order of 2026-12-05 about 12:00).
 
-Slot: 2026-12-09 03:30 Europe/Budapest on Talewend, a NEW post (createScheduledPost). Read the queue first: never a second post between 02:45 and 04:15. Fault Frame posts at 02:30 on the same Google account.
+Slot: 2026-12-08 03:30 Europe/Budapest on Talewend, a NEW post (createScheduledPost). Moved from 2026-12-09 when Talewend went daily (LEAD PLAN 12d). Read the queue first: never a second post between 02:45 and 04:15. Fault Frame posts at 02:30 on the same Google account.
 
 Talewend, Metricool blogId 8346815, providers instagram, tiktok and youtube.
 
