@@ -15,5 +15,25 @@ HERO IMAGE (designed before the script): the shrinking reef from above. Hazy mor
 55.4  The landing creek next day: a boat waits; a stamp lands on screen "NO BOAT LEAVES WITHOUT THE MEN IT BROUGHT", "ORDER, 4 SEP 1807". A brief cut: the finished tower on the same rock at dusk, its light turning, label "the lighthouse they were building: lit 1811, still working".
 60.0  Last line: the pilot at anchor in the haze, line in the water, the traveler beside him; the empty reef going under the sea at the frame-0 angle. The postcard flips in over the last words: "Greetings from BELL ROCK", "Lifeboat: the morning post", "ODD POSTCARDS @oddpostcards", postmark "BELL ROCK 1807". After the last word "NEXT POSTCARD TOMORROW · SUBSCRIBE" fades in small. The film ends within 1.5 s after the last word, on the reef going under.
 
-LOOP: the last picture is the reef going under at the frame-0 angle (waterline level, foam sliding across the rock); frame 0 is the same rock at the same angle with the men on it and the first sheet of foam over the kneeling man's boots. The replay continues the tide. The last line ("...had gone fishing") hands over to line 1 ("Thirty-two men are working on a reef...").
+LOOP: the last picture is the frame-0 camera over the reef with the sea over it; frame 0 is the same camera, the same sun and horizon, with the rock bare, the men kneeling on it and foam washing their boots. A replay brings the rock and the men back up at the same angle. The last line ("...had gone fishing") hands over to line 1 ("Thirty-two men are working on a reef...").
 SHARE: a friend who delivers mail or parcels (the post saved thirty-two lives that morning), or the team lead who has to decide what to tell the team. The picture worth sending: the pilot fishing beside the bundle of letters while the men count.
+
+AS BUILT (cut times from timing.json, final file 60.47 s). The plan above stands where this list is silent; gate 2 changes are marked.
+
+0.00   Frame 0, in motion: over the reef at a low angle in warm hazy morning light, kneeling men hammering, foam washing over the edge at their boots, the smith's forge glowing, the engineer in a top hat and the traveler in the yellow raincoat at the back, the sloop small on the horizon. Headline "THEIR SHIP IS GONE. THE SEA IS COMING.", chip "Bell Rock, Scotland · 2 Sep 1807", tag "dramatized". 1.1 s a ring on the sloop, "their ship, adrift". 3.0 s "a reef about 11 miles out at sea". The camera pushes in.
+4.75   From above: the tide rises over the reef in a ghost time-lapse, the men fade, a dashed line marks "the rock"; "high tide", "at least 12 ft of sea over the rock", "his account, 1824"; then "back to that morning".
+7.53   NEVER-SEEN SHOT (ChatGPT, gate 2): the engineer's view from his ledge: translucent figures fill the two boats one seat at a time, "seats: 1" to "seats: 16", "in this sea: 8 to a boat"; the view turns to the men, "32 men on the rock", "no seat for half of them".
+10.85  The engineer close on his ledge, the sloop ringed far off on the horizon; "only two men know", "the engineer and the landing-master".
+13.44  WHAT HE FEARED (sepia, dashed frame): men run at the two boats, the boats tip; "a fight for the seats: his account, 1824".
+17.10  Kneeling men hammering in a row, white water at the edge; "the water reaches the lowest workers".
+21.72  The forge glowing, a wave of spray, steam, the glow dies; "the forge goes out".
+24.26  HERO IMAGE, one continuous move: the reef from high above, the tide around it, the men walking to the creek, two boats and a trailing rope; "about three hours later", "three boats came. two are here."; the spiral down to the crowd at the boats; "not a word: his account".
+32.42  The engineer opens his mouth; the card "HIS PLAN: the rest hang on the sides, in the sea" draws itself; "too dry to speak: his account".
+37.21  He kneels at a rock pool; "a rock pool: his account".
+39.17  A young workman points at a brown sail coming out of the haze and shouts the line; "his words, as the engineer printed them".
+41.17  REVERSAL: the pilot standing in his anchored boat with a fishing rod, the bundle of letters ringed; "the Bell Rock pilot, from Arbroath", "he came with the letters", "he did not think they needed his boat: the engineer's account".
+47.79  The pilot boat and the two rowing boats full of men leave the rock; "16 by the pilot boat, 16 in the two boats", "off the rock by about 9 a.m.".
+49.84  MECHANISM: the mooring rope over the cask buoy's cross-head rubs, frays and parts; "the mooring rope rubs on the buoy's cross-head", "chafed through: the master's account, 4 Sep 1807".
+52.40  Men step into a boat at the creek; the stamp "NO BOAT LEAVES WITHOUT THE MEN IT BROUGHT · ORDER, 4 SEP 1807".
+55.22  The finished tower on the reef at dusk, its light turning; chip "Bell Rock · today", "the lighthouse they were building", "lit 1811 · still working".
+56.58  The pilot fishing in his boat with the traveler, "the boatman, fishing"; the camera pans to the frame-0 angle as the sea covers the reef. The postcard flips in at 57.6 over the upper part: "Greetings from BELL ROCK", "Lifeboat: the morning post", "Scotland, 1807", "ODD POSTCARDS @oddpostcards", postmark "BELL ROCK 1807". The last word ends at 59.0; "NEXT POSTCARD TOMORROW · SUBSCRIBE" fades in; the film ends at 60.47.
