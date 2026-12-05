@@ -1,6 +1,6 @@
 # The House That Keeps Things, story 3: The Key That Fits No Lock (Talewend, fiction)
 
-Built and hosted on 2026-12-05 by the one-off build task (about 08:45 to 10:35 UTC). NOT scheduled: the owner sees the cut first (CONCEPT.md F7), then the chat session posts it (POST.md).
+Built and hosted on 2026-12-05 by the one-off build task (about 08:45 to 10:35 UTC). Scheduled for 2026-12-07 03:30 Europe/Budapest by the build session after the owner's "its good" (2026-12-05 about 12:00). No review step since then (CONCEPT.md F7).
 
 Hosted file: `media/talewend_house_ep03_the_key.mp4` on the media branch (commit 88204dd). 95.50 s, 1080x1920, 30 fps, 2,865 frames, H.264 + AAC stereo 44.1 kHz, 36,717,429 bytes.
 sha256 `57a6bd04bfe765b2d31082f12c532cf56256db5884817e04e285894895205e18`. The raw link returned 200, the same byte count and the same sha256 after the push.

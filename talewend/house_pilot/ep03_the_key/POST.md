@@ -1,6 +1,6 @@
 Post data for story 3, The Key That Fits No Lock (the chat session posts it after the owner has seen the cut and after its own inspection of the hosted file).
 
-Slot: 2026-12-08 on Talewend. Method: update the existing DRAFT item of 2026-12-08 01:50 in place (updateScheduledPost: new media, this text, these network fields, the time below, draft false). Its uuid sits in the private doc claude/house-pilot-ops.md; read the queue for its current id. Never a second post. Time: the owner said "the schedule was 3:30" on 2026-12-05; confirm the time with him when the cut goes to him, default 03:30 Europe/Budapest. Fault Frame posts at 02:30 on the same Google account: keep 40 minutes or more between them. Reopen the queue after, download the Metricool media and compare the sha256.
+Slot: SCHEDULED for 2026-12-07 03:30 Europe/Budapest on Talewend (Instagram, TikTok, YouTube) by the build session on 2026-12-05 about 12:05, by updating the former 2026-12-08 01:50 draft item in place (same uuid, no second post; identifiers in the private doc claude/house-pilot-build docs). Owner order of the same hour: "its good. dont ever send for review anymore, proceed with scheduling omediately after creating".
 
 Talewend, Metricool blogId 8346815, providers instagram, tiktok and youtube.
 

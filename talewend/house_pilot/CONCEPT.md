@@ -62,7 +62,7 @@ F3. ALL SIX ACT. Brother, sister, Mom, Dad and Mabel each do one thing only they
 F4. THREE TO FIVE FUNNY DETAILS of living with the house's rule, in the first half.
 F5. DENSITY. 300 to 340 words, 3.3 to 3.6 words a second measured on the final file, 88 to 98 s. A new picture every 1.2 to 1.8 s. No pause over 0.4 s and no picture over 2 s, with ONE exception: the hold at the twist (up to 1.5 s of silence).
 F6. FACES AND SOUND CARRY FEELING. Expressive faces (wide eyes, open-mouthed fright, laughter, tears at the payoff). A music bed: tension under the fear, a warm theme at the flip. Sound effects that make the object alive.
-F7. THE OWNER SEES THE CUT BEFORE IT POSTS. The chat session sends him the hosted file. Checks on the file do not replace his eyes.
+F7. NO REVIEW BEFORE POSTING (owner order of 2026-12-05 about 12:00, after story 3: "its good. dont ever send for review anymore, proceed with scheduling omediately after creating"). The build run schedules its film as soon as every check on the final file passes. No cut goes to the owner for review. Checks on the file still do not prove a film is good: the 48-hour read judges it.
 F8. Unchanged: fiction label, our own cast and look, campfire level, no child harmed, nothing from the benchmark channel, no moving walls, no clock, an adult narrator.
 
 ## INSPIRATION ROUND OF 2026-12-05 (owner examples @fakerdown and a stickman Reels account; chat session decision under the owner order of 11:27, "You are on charge of everything, so you make decisions on your own")
