@@ -118,7 +118,8 @@
    "dialogue_f": "bf_alice",
    "speed": 1.1
   },
-  "note": "Second Talewend-account channel, renamed from Animal Docket on 2026-12-01: The Mistake That series."
+  "note": "Second Talewend-account channel, renamed from Animal Docket on 2026-12-01: The Mistake That series. OWNER ORDER 2026-12-05 15:13: \"we are not doing bigger elevenlabs plan, we can use free voice in fault frame, and make sure we have enough credits on eleven labs for the rest\". From Fault Frame 6 on, every film uses the Kokoro block (bf_isabella narrator, bm_lewis and bf_alice dialogue), never ElevenLabs. Films 1 to 5 keep their Alice voice.",
+  "engine": "kokoro"
  },
  "laststop": {
   "narrator": "el:JBFqnCBsd6RMkjVDRZzb",
