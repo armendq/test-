@@ -1,0 +1,24 @@
+Odd Postcards episode 10, the false epidemic (OP-E2). Planned beats before gate 2 (seconds are estimates until the voice is timed).
+
+HERO IMAGE (designed before the script): THE PAPER EPIDEMIC. Winter dusk over a valley of about a dozen toy villages with warm windows; each village gets a red dashed quarantine ring as a test tube on the doctor's windowsill turns cloudy; the snow melts to summer and rings fade, the snow returns and the rings spread; a truck with headlights stops at a ring under a small warning sign and backs away. Light: blue snow dusk against warm practical lights (the doctor's lamp, the windows, the headlights). Scale: a toy truck and specks of people against the whole valley. One continuous camera move: from the rack of tubes on the lamp-lit windowsill, out through the window and up over the valley.
+
+FRAME 0 (the Hotel opening, no strip): a lit surgery in daylight, front on. Left, large: a young labourer in a work jacket and cap leans over the desk with both hands raised in a plea. Right, large: the doctor in a white coat, one palm up in refusal. Between them on the desk, the odd rule as a thing: a syringe on a tray beside a rack of test tubes. Third figure, small: the traveler in the yellow raincoat at the window. In motion at 0.0 (shaking hands, the doctor steps back, the camera pushes in). Place chip "near Rozwadow, occupied Poland, 1941" and the tag "dramatized". No headline strip or card.
+
+0.0  line 1  FRAME 0 as above.
+3.3  line 2  First cut keeps the same two people, closer. Label on the man: "on leave from forced labour in Germany".
+8.0  line 3  Closer still: the doctor lifts the syringe from the tray and injects the man's upper arm. Label on the syringe: "killed Proteus bacteria".
+11.5 line 4  Chip "six days later". The man flexes his arm and grins; the doctor holds a test tube to the window: the liquid turns grainy. Label "Weil-Felix test: positive".
+16.5 line 5  Outside the family's cottage, daylight. A German gendarme with a list reads a notice on the door and steps back; the man watches from the window. Label "a registered typhus case: isolated, not deported".
+21.0 line 6  Night, one lamp: the two doctors over the rack of tubes in a back-room laboratory; through a doorway their wives at a lit table, backs turned. Label "a strict secret".
+26.0 line 7  Day, the surgery: three villagers with red cheeks wait, a thermometer in one mouth; the doctor injects the first. Label "told: protein stimulation therapy".
+29.0 line 8  A German laboratory: a technician in uniform under a white coat holds up a tube and stamps a form. Label "blood samples went to German laboratories".
+32.5 lines 9 and 10  HERO IMAGE, one continuous move, about 9 s (see top). Labels: "winter: more cases", "summer: fewer", "about a dozen villages declared epidemic", the sign "Achtung! Fleckfieber" small at the road.
+41.5 line 11  Chip "1944". A staff car at the edge of a village, three German army doctors step out.
+43.5 line 12  A cottage doorway: the inspectors stay on the threshold, handkerchiefs at their faces; inside, the doctor draws blood from a patient in bed and passes the tube at arm's length. Label "as the doctors told it".
+49.5 line 13  The tube turns cloudy in the inspector's hand; the car drives off.
+51.5 line 14  MECHANISM as a picture: the camera dives into the test tube. Rod-shaped bacteria drift ("the test's own bacteria: Proteus OX19"); a drop of blood serum falls in and the rods lock into one clump ("clumps = read as typhus"); pull back to the syringe filled with the same rods ("the shot: the same bacteria, killed").
+58.5 line 15  The frame-0 camera on the same surgery: the doctor at the desk with the needle, the next villager steps in rolling up a sleeve. The postcard lands over the last words: "Greetings from ROZWADOW", "Typhus: in the test tubes only", postmark ROZWADOW 1941. After the last word the line NEXT POSTCARD TOMORROW · SUBSCRIBE.
+
+LOOP: the last picture is the frame-0 camera and desk with a new patient stepping up to the needle, which leads into frame 0's plea.
+SHARE: a friend who is a nurse or works in a laboratory. The line to send: "The test never looked for typhus."
+LAST LESSON (LEAD PLAN 8, learnings L3, L4, L23): viewers left at night or storm frames and at the first cut to a wide view. This film opens in a lit room with two large figures and the needle between them, carries no strip, and keeps the same two people closer through the first two cuts; the first wide view comes at about 16 s and the valley at about 32 s.
