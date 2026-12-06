@@ -30,7 +30,7 @@ The code is drop-in. The staging is not. A film framed for the round cast needs 
   - Same methods and parts: `pose`, `legs`, `at`, `reach`, `headPos`, `mouthPos`, `handPos`; `root`, `body`, `head`, `aL`, `aR` (sh, el, hand), `lL`, `lR` (hp, kn, foot), `eyes`, `brows`, `h`, `hr`, `def`, `legLen`, `torsoLen`. Added: `block: true`, `headSize`.
   - Our proportions: legs 4 points of height shorter and the torso 4 points longer than the kit's, so the head stays at the kit's height. A big head (face unit 1.14 head radii).
   - `blockDog(o)`: Mabel as blocks (grey muzzle, grey painted brows, grey paws and tail tip), the kit's pose values (`head`, `neck`, `tail`, `wag`, `walk`, `crouch`, `lid`, `ear`, `sit`, `brow`, `jaw`, `lie`, `earUp`, `wide`, `tongue`, `roll`), options `coat`, `grey`, `s`, `headK`, and `collarMount` (the kit's collar ring fits).
-- `test_cast.js`: the cast sheet page. Rows 1 to 3: all six neutral, in fright, laughing. Row 4: tear, blink, yawn, hand to the mouth, tongue, stern. Row 5: the family turned 0, 52, 90 and 137 degrees.
+- `test_cast.js`: the cast sheet page. Rows 1 to 3: all six neutral, in fright, laughing. Row 4: tear, blink, yawn, hand to the mouth, tongue, stern. Row 5: the family turned 0, 52, 90 and 137 degrees. Rows 6 to 8: the night clothes and the guests of stories 1 to 4 (all build and paint; only looked at standing).
   The sheet is a still, and this series commits no stills (../.gitignore): render it with the first command below. Each cell comes out near phone size.
 - `look_test/`: the 11.2 s test film (three shots of The Key), nothing posted.
   - `film.js`: the film. `?kit=block` or `?kit=current` picks the cast: the same shots with either.
@@ -38,7 +38,7 @@ The code is drop-in. The staging is not. A film framed for the round cast needs 
 
 ```sh
 cd talewend/house_pilot/kit_block/look_test && npm i three@0.170.0
-FILM=../test_cast.js python3 render.py sheet cast_sheet $(seq 0 29)
+FILM=../test_cast.js python3 render.py sheet cast_sheet $(seq 0 42)
 python3 render.py full 0 3.9 part1.mp4 && python3 render.py full 3.9 7.5 part2.mp4 && python3 render.py full 7.5 11.2 part3.mp4
 python3 audio.py && ./mux.sh 25
 python3 render.py frames cmp_block 2.9 5.0 10.7 && KIT=current python3 render.py frames cmp_current 2.9 5.0 10.7 && python3 compare.py
