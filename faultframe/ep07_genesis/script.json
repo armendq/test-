@@ -1,0 +1,17 @@
+[
+ "A helicopter crew waits over Utah to catch a capsule falling from space.",
+ "Inside: delicate samples of the solar wind, three years after launch.",
+ "The catch needs a parachute. The parachute needs a tiny switch to feel the capsule slow.",
+ "Years earlier, a spin test is planned, to prove those switches face the right way.",
+ "The schedule slips. The test is cut.",
+ "Instead, the drawings are checked, and someone lifts the box quickly by hand. The switches connect.",
+ "One line tells the managers:",
+ {"text": "Separate test not required.", "who": "dialogue_m"},
+ "Nobody questions it.",
+ "Now the capsule hits the air and slows. Nothing fires.",
+ "It tumbles, and strikes the desert at nearly two hundred miles an hour.",
+ "Here's the fault: on the drawing, every switch sits upside down.",
+ "Slowing down pushes its weight away from the contact, not onto it.",
+ "The hand lift checked contact. The cancelled spin would have checked direction.",
+ "The parachute did not fail. It was never told to open."
+]

@@ -1,0 +1,36 @@
+TITLE (60 characters)
+Genesis Capsule Crash: The Test Done by Hand | Fault Frame 7
+
+CAPTION
+Why did NASA's Genesis capsule crash?
+On 8 September 2004 NASA's Genesis sample return capsule came back from space with samples of the solar wind, three years and one month after its launch. Helicopters were in the air over the Utah Test and Training Range to catch it in mid-air: a hook on a pole was meant to snag its parachute, so the delicate samples would not be disturbed by the impact of a parachute landing. No parachute opened. The capsule tumbled and struck the desert floor at 193 mph (311 km/h), the figure of NASA's Mishap Investigation Board.
+
+The parachutes were to be triggered by small G-switch sensors, each "somewhat smaller than the metal ferrule of a common wooden pencil". Inside each, a plunger had to press against a spring as the capsule slowed and touch a contact. On the relay card drawing the switches were laid out in an inverted orientation, and they were installed as drawn. Inverted, the plunger could not compress its spring, the circuit never closed, the event timer never started and no parachute was fired.
+
+A centrifuge test to verify the direction of the switches had been planned. It was deleted, primarily because of schedule pressure (delivery of the avionics unit had slipped by 4 months), in favour of an inspection of the drawings. A manual quick-lift test, raising the box rapidly by hand, checked only that the switches made contact, not which way they faced. Managers believed it had replaced the centrifuge test. The only record that they were told is one bullet shown at two management reviews in September 1999: "SRC-AU 3-G test approach validated; moved to unit test; separate test not required." No one recalled any discussion of it.
+
+The board wrote that it was highly likely most of the mission's science goals would still be met.
+
+Schematic, not to scale. The opening puts the helicopter and the falling capsule in one frame; the record gives no distance between them. The lamp stands for the continuity check. The voice reading the bullet is a reconstruction; the words are the bullet's, as quoted by the board. The figures are plain models, not real people.
+
+Sources: NASA, Genesis Mishap Investigation Board Report, Volume I (nasa.gov/pdf/149414main_Genesis_MIB.pdf); NASA, Genesis Launch Press Kit, July 2001.
+
+The parachute did not fail. It was never told to open.
+
+#faultframe #nasa #spaceflight
+
+TAGS (8)
+fault frame, genesis capsule, nasa genesis, genesis capsule crash 2004, genesis mission, sample return capsule, parachute failure, engineering mistakes
+
+FILE
+media/faultframe_ep07_genesis_2004.mp4 (media branch), 14,578,819 bytes, sha256 75a083f9a3c612a78fce25fca6e8b1e2d6f4d76c74e00c0fd2d7239e8c4e9c83
+
+FOR STUDIO UPKEEP AFTER IT GOES LIVE (2026-12-08 02:30): playlist "Fault Frame: every fault in order"; video language English (United States) with the channel-default box unticked; then replace YouTube's automatic Spanish and Portuguese rows with the texts below. Related video: blocked on Fault Frame by the phone verification prompt, do not click it.
+
+SPANISH (Latin America)
+Title: Cápsula Genesis: la prueba que se hizo a mano | Fault Frame 7
+Description: El 8 de septiembre de 2004 la cápsula Genesis de la NASA volvió del espacio con muestras del viento solar, tres años después de su lanzamiento. Había helicópteros en el aire sobre el campo de pruebas de Utah para atraparla en pleno vuelo con un gancho, y así proteger las delicadas muestras del golpe de un aterrizaje. Ningún paracaídas se abrió: la cápsula dio tumbos y golpeó el desierto a 193 mph (311 km/h), según la junta de investigación de la NASA. Los paracaídas dependían de unos interruptores de aceleración más pequeños que la virola metálica de un lápiz. En el plano de la tarjeta de relés estaban dibujados al revés y se instalaron tal como estaban dibujados: al frenar la cápsula, el peso interior no podía comprimir su resorte ni cerrar el contacto, y el temporizador nunca arrancó. Se había previsto una prueba en centrifugadora para comprobar la dirección de los interruptores. Se eliminó, sobre todo por la presión del calendario, y se sustituyó por una inspección de los planos. Una prueba manual, levantar la caja rápidamente con las manos, solo comprobó el contacto eléctrico, no la orientación. Los directivos creyeron que esa prueba había reemplazado a la centrifugadora. Solo consta una línea mostrada en dos reuniones de septiembre de 1999: "no se requiere una prueba aparte". Nadie recordó que se discutiera. La junta consideró muy probable que la mayoría de los objetivos científicos se cumplieran. Modelos esquemáticos, no a escala; las figuras no son personas reales; la lectura de la línea es una reconstrucción. Fuentes: NASA, Genesis Mishap Investigation Board Report, volumen I; NASA, Genesis Launch Press Kit, 2001.
+
+PORTUGUESE (Brazil)
+Title: Cápsula Genesis: o teste feito à mão | Fault Frame 7
+Description: Em 8 de setembro de 2004 a cápsula Genesis da NASA voltou do espaço com amostras do vento solar, três anos depois do lançamento. Havia helicópteros no ar sobre o campo de testes de Utah para apanhá-la em pleno voo com um gancho e proteger as delicadas amostras do impacto de um pouso. Nenhum paraquedas abriu: a cápsula rodopiou e bateu no deserto a 193 mph (311 km/h), segundo a comissão de investigação da NASA. Os paraquedas dependiam de pequenos interruptores de aceleração, menores que o anel metálico de um lápis. No desenho da placa de relés eles estavam invertidos e foram instalados exatamente como desenhados: quando a cápsula desacelerou, o peso interno não podia comprimir a mola nem fechar o contato, e o temporizador nunca começou. Um teste em centrífuga para verificar a direção dos interruptores estava planejado. Foi cortado, principalmente por pressão de cronograma, e substituído por uma inspeção dos desenhos. Um teste manual, levantar a caixa rapidamente com as mãos, verificou apenas o contato elétrico, não a orientação. Os gerentes acreditaram que esse teste tinha substituído a centrífuga. O único registro é uma linha mostrada em duas reuniões de setembro de 1999: "teste separado não necessário". Ninguém se lembrou de qualquer discussão. A comissão considerou muito provável que a maioria dos objetivos científicos fosse cumprida. Modelos esquemáticos, fora de escala; as figuras não são pessoas reais; a leitura da linha é uma reconstrução. Fontes: NASA, Genesis Mishap Investigation Board Report, volume I; NASA, Genesis Launch Press Kit, 2001.
