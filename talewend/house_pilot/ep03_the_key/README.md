@@ -95,3 +95,5 @@ Campfire level. The brother is never hurt or in danger on screen: the room is hi
 3. Stills: `python3 render.py sheet <name> t1 t2 ...`; positions: `python3 render.py probe t1 t2 ...`.
 4. Full render in eight foreground parts of 12 s, two at a time (about 3.5 minutes a pair): `python3 render.py full 0 12 part1.mp4` ... `84 95.5 part8.mp4`, then `ffmpeg -f concat -safe 0 -i parts.txt -c copy video.mp4` (2,865 frames).
 5. `python3 audio.py`, `TRIM=0.4 sh mux.sh 26`, `python3 checks.py final.mp4`.
+
+Update 2026-12-06 17:08 (chat session, root STATE.md LEAD PLAN 16, CONCEPT.md F15): v2 opening without the headline A KEY CAME / FOR MY BROTHER. film.js line 29 keeps the FICTION chip with its fade. Only 0 to 2.58 s (frames 0 to 77, shots L01a and L01b) were re-rendered, then spliced onto the hosted film from frame 78 (the cut to L01c), hqdn3d and crf 23 as in mux.sh, the original audio copied (-15.0 LUFS, 95.5 s, 2865 frames). Hosted as media/talewend_house_ep03_the_key_v2.mp4 and swapped into the same Metricool post (2026-12-07 03:30).

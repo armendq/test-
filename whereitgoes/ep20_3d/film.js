@@ -552,7 +552,7 @@ function heroShot(t, tA, o = {}) {
   brush2d(PV(H), PV(tip), { s: 1.0 });
   sirenArcs(...PX(LX, 1.25, 0.6).slice(0, 2), t, { a: 0.55, r: 60, R: 90, w: 8 });
 }
-function s01(t) { heroShot(t, 0); tape('AMBULANCE,', W / 2, 132, { size: 76 }); tape('WRITTEN BACKWARDS', W / 2, 240, { size: 70, rot: 0.015 }); dramatized(); }
+function s01(t) { heroShot(t, 0); dramatized(); }   // LEAD PLAN 16 (2026-12-06): no headline card on frame 0; the hook is the picture and the first spoken line
 function s02(t) {        // the same hood closer, from in front and above: the wet letters fill the frame, a drip runs, the brush lifts, she grins up at us; the eyes swivel from the paint to her
   const t0 = C.s02, t1 = C.s03, lift = ease(seg(t, T(1, 'backwards') - 0.05, T(1, 'backwards') + 0.4)), grin = t > T(1, 'purpose') - 0.17, rv = Math.min(1, revAt(t, 0) + 0.02);
   const sw = t > T(1, 'backwards') + 0.2;

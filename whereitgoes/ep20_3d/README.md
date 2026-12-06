@@ -41,3 +41,5 @@ Open issues:
 - His hood is repainted mirror image too after line 8 ("the whole ambulance"), but no shot after s10 shows his hood except the schematic boards of s14, which show the test words (his normal).
 
 Media and build outputs are not committed (final.mp4, video.mp4, part1 to part4.mp4, parts.txt, bed.wav, mix.wav, check frames, sheets, node_modules, package.json, package-lock.json).
+
+Update 2026-12-06 17:08 (chat session, root STATE.md LEAD PLAN 16): v2 opening without the tape headline. s01 in film.js no longer draws the tape words AMBULANCE, / WRITTEN BACKWARDS (the DRAMATIZED chip stays). Only 0 to 2.03 s (frames 0 to 60, the first shot) were re-rendered, with a timing.json rebuilt from captions.json (the cut C.s02 = 2.02 matches the original; shot 1 uses no other word time), then spliced onto the hosted film from frame 61, the original audio copied (-15.0 LUFS, 59.5 s, 1785 frames, cuts unchanged at 2.03, 5.10, 6.97, 8.47, 11.03 s). Hosted as media/where_it_goes_ep20_ambulance_backwards_3d_v2.mp4 and swapped into the same Metricool post. The rebuilt timing.json is approximate after shot 1 and is not committed.

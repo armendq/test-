@@ -26,7 +26,7 @@ function frame(t) {
   const post = SHOTS[i][1](t);                                   // a shot may return a function that draws over the picture (2D), under the captions
   finish(t, { caps: t < LAST + 0.3, overlay: () => {
     if (post) post();
-    if (t < C.L01c) { const a = 1 - seg(t, C.L01c - 0.35, C.L01c); headline(['A KEY CAME', 'FOR MY BROTHER'], t, { a, y: 226, size: 100, hi: [] }); chip('FICTION', W / 2, 470, { a, size: 32 }); }
+    if (t < C.L01c) { const a = 1 - seg(t, C.L01c - 0.35, C.L01c); chip('FICTION', W / 2, 470, { a, size: 32 }); /* LEAD PLAN 16 (2026-12-06): no headline card on frame 0 */ }
     lowerThird(seg(t, EV.lowerThird, EV.lowerThird + 0.3));
   } });
 }
