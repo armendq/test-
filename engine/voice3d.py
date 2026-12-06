@@ -25,6 +25,7 @@ chars = sum(len(spoken(l['text'])) for l in lines)
 forced = cfg.get('engine') == 'kokoro'  # series set to the free voice on purpose (voices.json)
 use_el = (not forced) and cfg['narrator'].startswith('el:') and tts.usable(chars)
 v = cfg if use_el else cfg['kokoro']
+if use_el and ep.get('voices'): v = {**v, **ep['voices']}   # per-film voice test (LEAD PLAN 17e): voice.json {"voices": {"narrator": "el:<id>", "dialogue_m": "el:<id>"}}
 speed = float(ep.get('speed', v['speed']))
 if forced: print('engine: Kokoro by series setting (voices.json "engine": "kokoro"), no ElevenLabs credits used. This is not a fallback.')
 elif not use_el and cfg['narrator'].startswith('el:'): print('TTS FALLBACK: whole film on Kokoro (no key, credit check failed, or credits short). Needed', chars, 'credits.')
