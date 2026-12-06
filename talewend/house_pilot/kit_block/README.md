@@ -12,7 +12,7 @@ import { person, CAST, dog, collar, key, keyHop } from '../kit_block/cast.js';  
 
 `kit_block/cast.js` exports `blockPerson(def)` and `blockDog(o)`, and the same two under the kit's names `person` and `dog`. Everything else (`CAST`, `shoe`, `collar`, `key`, `musicBox`, every prop and helper) is passed through from `../kit/cast.js` unchanged. `core.js` and `sets.js` stay the kit's: the house, the light, the captions and the cards do not change.
 
-Checked on 2026-12-06: story 3 (ep03_the_key) in a scratch copy with only that import changed. One picture of each of the 73 shots painted with no error. The episode folder itself was not touched.
+Checked on 2026-12-06: stories 1 to 4 in scratch copies with only that import changed. One picture of each shot painted with no error (60, 79, 73 and 94 shots). The episode folders themselves were not touched. Painting without error is all this check says: see the next section for how those pictures look.
 
 ## What the swap does NOT do (read before story 5)
 The code is drop-in. The staging is not. A film framed for the round cast needs these changes:
