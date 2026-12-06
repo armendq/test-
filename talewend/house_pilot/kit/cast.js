@@ -98,6 +98,8 @@ export function person(d) {
   const st = d.style;
   if (st === 'bob') { shell(0, Math.PI * 0.5, { r: [-0.42, 0, 0] }); for (const s of [-1, 1]) sph(hr * 0.46, hairM, { p: [s * hr * 0.82, -hr * 0.38, -hr * 0.12], s: [0.62, 1.5, 1.05], to: hairG }); sph(hr * 0.8, hairM, { p: [0, -hr * 0.3, -hr * 0.42], s: [1.12, 1.25, 0.8], to: hairG }); sph(hr * 0.5, hairM, { p: [hr * 0.12, hr * 0.76, hr * 0.6], s: [1.5, 0.4, 0.6], r: [0.5, 0, -0.14], to: hairG }); }
   if (st === 'short') { shell(0, Math.PI * 0.46, { r: [-0.36, 0, 0] }); sph(hr * 0.74, hairM, { p: [0, -hr * 0.12, -hr * 0.42], s: [1.15, 1.0, 0.8], to: hairG }); sph(hr * 0.42, hairM, { p: [hr * 0.18, hr * 0.8, hr * 0.5], s: [1.5, 0.5, 0.8], r: [0.4, 0, -0.2], to: hairG }); sph(hr * 0.36, hairM, { p: [-hr * 0.4, hr * 0.84, hr * 0.38], s: [1.2, 0.55, 0.9], r: [0.3, 0, 0.5], to: hairG }); sph(hr * 0.3, hairM, { p: [hr * 0.05, hr * 1.02, -hr * 0.05], s: [1.3, 0.5, 1.2], to: hairG }); for (const s of [-1, 1]) sph(hr * 0.3, hairM, { p: [s * hr * 0.9, hr * 0.3, -hr * 0.05], s: [0.45, 1.0, 1.1], to: hairG }); }
+  if (st === 'braid') { shell(0, Math.PI * 0.5, { r: [-0.42, 0, 0] }); sph(hr * 0.72, hairM, { p: [0, -hr * 0.12, -hr * 0.42], s: [1.14, 1.02, 0.8], to: hairG }); sph(hr * 0.5, hairM, { p: [hr * 0.1, hr * 0.72, hr * 0.62], s: [1.5, 0.4, 0.6], r: [0.5, 0, -0.1], to: hairG });   // story 4: one braid down the back (little Mom)
+    for (let i = 0; i < 5; i++) sph(hr * (0.2 - i * 0.016), hairM, { p: [hr * 0.05 * (i % 2 ? 1 : -1), -hr * (0.55 + i * 0.26), -hr * (0.9 + i * 0.04)], s: [1, 1.25, 0.9], to: hairG }); sph(hr * 0.09, soft(d.tie ?? 0xC9B79A), { p: [0, -hr * 1.82, -hr * 1.08], to: hairG }); }
   if (st === 'pigtails') { shell(0, Math.PI * 0.5, { r: [-0.4, 0, 0] }); for (const s of [-1, 1]) { sph(hr * 0.34, hairM, { p: [s * hr * 1.08, hr * 0.3, -hr * 0.12], s: [0.9, 1.15, 0.9], to: hairG }); sph(hr * 0.1, soft(d.tie ?? 0xE8DCC4), { p: [s * hr * 0.92, hr * 0.36, -hr * 0.1], to: hairG }); } sph(hr * 0.5, hairM, { p: [0, hr * 0.7, hr * 0.64], s: [1.6, 0.4, 0.6], r: [0.5, 0, 0], to: hairG }); sph(hr * 0.7, hairM, { p: [0, -hr * 0.1, -hr * 0.42], s: [1.15, 1.0, 0.8], to: hairG }); }
   if (st === 'bun') { shell(0, Math.PI * 0.46, { r: [-0.5, 0, 0] }); sph(hr * 0.4, hairM, { p: [0, hr * 0.98, -hr * 0.42], to: hairG }); sph(hr * 0.76, hairM, { p: [0, -hr * 0.06, -hr * 0.4], s: [1.14, 1.0, 0.8], to: hairG });
     for (const s of [-1, 1]) { sph(hr * 0.42, hairM, { p: [s * hr * 0.8, hr * 0.22, hr * 0.1], s: [0.5, 1.0, 1.15], to: hairG }); sph(hr * 0.4, hairM, { p: [s * hr * 0.42, hr * 0.78, hr * 0.52], s: [1.1, 0.5, 0.7], r: [0.5, 0, -s * 0.5], to: hairG }); } }
@@ -364,3 +366,94 @@ export function key(o = {}) {
 const PI2 = Math.PI / 2;
 // keyHop(t, t0, per): hop number and phase at time t for a key that starts a hop every `per` seconds from t0; base is the distance covered (n lengths)
 export function keyHop(t, t0, per = 0.4, L = 0.2) { const q = Math.max(0, (t - t0) / per), n = Math.floor(q), ph = q - n; return { n, ph, base: n * L, land: t0 + (n + 0.8) * per }; }
+
+// ------------------------------------------------------------------ story 4 (The Music Box Nobody Wound): the hero, the opponent, his props, the flashback cast.
+// Appended only: nothing above changed except the new hair style 'braid', so stories 1 to 3 render as before.
+// The faint gold rim of a returned object, as a material: a fresnel glow added to the emitted light (rimU.value 0..1).
+function rimMat(o, rimU, tone = [1.0, 0.72, 0.3], pow = 2.0, gain = 1.0) {
+  const m = new THREE.MeshStandardMaterial(o);
+  m.onBeforeCompile = (sh) => { sh.uniforms.rimK = rimU; sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nuniform float rimK;')
+    .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>\n float fr = pow(1.0 - saturate(abs(dot(normalize(normal), normalize(vViewPosition)))), ${pow.toFixed(1)}); totalEmissiveRadiance += vec3(${tone.join(',')}) * fr * rimK * ${gain.toFixed(2)};`); };
+  return m;
+}
+// THE MUSIC BOX: a small box in warm walnut with brass corners and a brass keyhole plate, the gold rim of returned things. Origin at the middle of
+// its base, front toward +z, width along x. Inside (no figurine, no dancer): red velvet, a brass cylinder with pins and a steel comb.
+// open(k) 0 shut .. 1 open (the lid swings about its back edge), spin(a) turns the cylinder, wind(a) turns the winding key on its right side (it never
+// turns by itself: only a hand winds it), frost(k) lays frost on it, rim(k), glint(k). o.s scales it (default: 0.22 m wide).
+export function musicBox(o = {}) {
+  const rimU = { value: 1.0 }, root = grp(), body = grp({ to: root }), W0 = 0.22, D0 = 0.15, H0 = 0.085, LH = 0.032, T0 = 0.012;
+  const wal = rimMat({ color: 0x6E3E22, roughness: 0.36, metalness: 0.0, emissive: 0x1E0C04, emissiveIntensity: 0.5 }, rimU, [1.0, 0.72, 0.3], 2.4, 0.8);
+  const brass = rimMat({ color: 0xE6BE60, roughness: 0.28, metalness: 0.6, emissive: 0x5A3C0C, emissiveIntensity: 0.55 }, rimU, [1.0, 0.8, 0.4], 2.0, 0.8);
+  const steel = soft(0xC9CED6, { roughness: 0.25, metalness: 0.75 }), velvet = soft(0x7A1E2A, { roughness: 1 }), inlay = soft(0xC99A5A, { roughness: 0.5 });
+  rbox(W0, H0, D0, wal, { p: [0, H0 / 2, 0], to: body, rad: 0.006 });
+  for (const [x, z, w, d] of [[0, D0 / 2 - 0.005, W0, 0.01], [0, -D0 / 2 + 0.005, W0, 0.01], [W0 / 2 - 0.005, 0, 0.01, D0], [-W0 / 2 + 0.005, 0, 0.01, D0]]) box(w, T0, d, wal, { p: [x, H0 + T0 / 2, z], to: body });   // the tray walls
+  box(W0 - 0.02, 0.002, D0 - 0.02, velvet, { p: [0, H0 + 0.001, 0], to: body, cast: false });
+  box(W0 * 0.8, 0.003, 0.004, inlay, { p: [0, H0 * 0.55, D0 / 2 + 0.001], to: body, cast: false });                                   // a thin inlaid line round the front
+  const plate = rbox(0.03, 0.036, 0.004, brass, { p: [0, H0 * 0.62, D0 / 2 + 0.002], to: body, rad: 0.004 }); mesh(new THREE.CircleGeometry(0.004, 12), basic(0x140A04), { p: [0, H0 * 0.66, D0 / 2 + 0.0045], to: body, cast: false });
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) { rbox(0.022, 0.022, 0.022, brass, { p: [sx * (W0 / 2 - 0.008), 0.009, sz * (D0 / 2 - 0.008)], to: body, rad: 0.004 }); rbox(0.022, 0.016, 0.022, brass, { p: [sx * (W0 / 2 - 0.008), H0 + T0 - 0.008, sz * (D0 / 2 - 0.008)], to: body, rad: 0.004 }); }
+  // the mechanism: a pinned brass cylinder along x and a steel comb in front of it
+  const cylG = grp({ p: [-0.01, H0 + 0.022, -0.025], to: body }), drum = grp({ to: cylG }); cyl(0.017, 0.017, 0.11, brass, { r: [0, 0, Math.PI / 2], to: drum }, 24);
+  for (let i = 0; i < 36; i++) { const a = i * 2.39996, x = -0.05 + (i * 0.0029) % 0.1; sph(0.0022, steel, { p: [x, Math.cos(a) * 0.0185, Math.sin(a) * 0.0185], to: drum, cast: false }, 6); }
+  for (const x of [-0.062, 0.062]) cyl(0.006, 0.006, 0.03, brass, { p: [x, -0.012, 0], to: cylG }, 10);
+  rbox(0.12, 0.008, 0.02, steel, { p: [-0.01, H0 + 0.006, 0.006], to: body, rad: 0.002 });
+  for (let i = 0; i < 14; i++) box(0.0055, 0.002, 0.03 - (i % 7) * 0.0012, steel, { p: [-0.065 + i * 0.0084, H0 + 0.011, -0.004], r: [-0.12, 0, 0], to: body, cast: false });
+  const gear = mesh(new THREE.TorusGeometry(0.012, 0.003, 6, 16), brass, { p: [0.062, H0 + 0.022, 0.03], r: [0, Math.PI / 2, 0], to: body });
+  // the lid: hinged on the back edge; a mirror-dark inside with a brass rim
+  const lidP = grp({ p: [0, H0 + T0, -D0 / 2], to: body }), lid = grp({ p: [0, 0, D0 / 2], to: lidP });
+  rbox(W0 + 0.004, LH, D0 + 0.004, wal, { p: [0, LH / 2, 0], to: lid, rad: 0.008 }); box(W0 * 0.7, 0.002, D0 * 0.6, inlay, { p: [0, LH + 0.0005, 0], to: lid, cast: false });
+  mesh(new THREE.PlaneGeometry(W0 - 0.03, D0 - 0.03), soft(0x2A1A22, { roughness: 0.3, metalness: 0.3 }), { p: [0, -0.0008, 0], r: [Math.PI / 2, 0, 0], to: lid, cast: false });
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) rbox(0.022, 0.02, 0.022, brass, { p: [sx * (W0 / 2 - 0.008), LH / 2, sz * (D0 / 2 - 0.008)], to: lid, rad: 0.004 });
+  // the winding key on the right side: a stem and a butterfly grip
+  const windG = grp({ p: [W0 / 2 + 0.004, H0 * 0.5, 0], to: body }); cyl(0.004, 0.004, 0.022, brass, { p: [0.011, 0, 0], r: [0, 0, Math.PI / 2], to: windG }, 10);
+  for (const s of [-1, 1]) sph(0.013, brass, { p: [0.026, s * 0.014, 0], s: [0.35, 1, 0.75], to: windG }); sph(0.005, brass, { p: [0.024, 0, 0], to: windG });
+  // frost: a pale shell over the box and the lid, with a few bright crystals
+  const frM = new THREE.MeshStandardMaterial({ color: 0xEAF4FF, roughness: 0.9, transparent: true, opacity: 0, depthWrite: false, emissive: 0x9FC8EE, emissiveIntensity: 0.25 });
+  rbox(W0 + 0.01, H0 + 0.006, D0 + 0.01, frM, { p: [0, H0 / 2, 0], to: body, rad: 0.008, cast: false }); rbox(W0 + 0.012, LH + 0.008, D0 + 0.012, frM, { p: [0, LH / 2, 0], to: lid, rad: 0.009, cast: false });
+  const crystals = [...Array(10)].map((_, i) => glow(0xF2FAFF, 0.012 + (i % 3) * 0.006, { p: [-W0 / 2 + (i * 0.37 % 1) * W0, 0.01 + ((i * 0.61) % 1) * H0, D0 / 2 + 0.008], a: 0, to: body }));
+  const halo = glow(P.gold, 0.5, { p: [0, 0.07, 0], a: 0.3, to: root }), spark = glow(0xFFF2C8, 0.05, { p: [0.03, H0 + 0.03, 0.0], a: 0, to: body });
+  const B = { root, body, lid, lidP, drum, gear, windG, halo, spark, W: W0, D: D0, H: H0 + T0 };
+  B.open = (k) => { lidP.rotation.x = -clamp(k) * 1.78; return B; };
+  B.spin = (a) => { drum.rotation.x = a; gear.rotation.z = a * 1.6; return B; };
+  B.wind = (a) => { windG.rotation.x = a; return B; };
+  B.rim = (v) => { rimU.value = v; halo.material.opacity = 0.32 * v; return B; };
+  B.glint = (v) => { spark.material.opacity = clamp(v); return B; };
+  B.frost = (k) => { frM.opacity = 0.4 * clamp(k); crystals.forEach((c, i) => (c.material.opacity = clamp(k * 1.5 - i * 0.05) * 0.8)); return B; };
+  B.at = (x, y, z, ry = 0) => { root.position.set(x, y, z); root.rotation.set(0, ry, 0); return B; };
+  root.scale.setScalar(o.s ?? 1); B.open(0).spin(0).wind(0).frost(0).rim(1); return B;
+}
+// MR. HUSH'S LISTENING HORN: an old brass ear trumpet. Origin at the ear piece; the horn runs along +y and flares to a bell 0.15 m wide at its end.
+export function earHorn(o = {}) {
+  const g = grp(), m = soft(0xD9B45A, { roughness: 0.3, metalness: 0.65, emissive: 0x3A2808, emissiveIntensity: 0.55, side: THREE.DoubleSide }), dk = soft(0x5A3A10, { roughness: 0.6, side: THREE.DoubleSide });
+  const pr = [[0.006, 0], [0.008, 0.06], [0.01, 0.14], [0.014, 0.21], [0.022, 0.26], [0.036, 0.295], [0.056, 0.318], [0.078, 0.33]];
+  lathe(pr, m, { to: g }, 28); lathe(pr.map(([x, y]) => [x * 0.9, y + 0.002]), dk, { to: g }, 28);
+  mesh(new THREE.TorusGeometry(0.078, 0.004, 8, 32), m, { p: [0, 0.33, 0], r: [Math.PI / 2, 0, 0], to: g }); sph(0.011, m, { p: [0, -0.004, 0], s: [1, 0.7, 1], to: g });
+  for (const y of [0.1, 0.2]) mesh(new THREE.TorusGeometry(0.0115 + y * 0.012, 0.0022, 6, 18), m, { p: [0, y, 0], r: [Math.PI / 2, 0, 0], to: g });
+  g.scale.setScalar(o.s ?? 1); return { g, bell: 0.33 * (o.s ?? 1) };
+}
+// a plain notebook (closed: a dark grey-green cover; open(k) swings the cover), and a plain pencil (no brand, no writing)
+export function notebook(pageTex) {
+  const g = grp(), cover = soft(0x3E4A44, { roughness: 0.8 });
+  rbox(0.1, 0.012, 0.15, soft(0xEEE8D8, { roughness: 1 }), { p: [0, 0.006, 0], to: g, rad: 0.002 });
+  const page = mesh(new THREE.PlaneGeometry(0.095, 0.145), new THREE.MeshStandardMaterial({ map: pageTex ?? null, color: 0xFFFFFF, roughness: 1 }), { p: [0, 0.0125, 0], r: [-Math.PI / 2, 0, 0], to: g, cast: false });
+  box(0.104, 0.003, 0.154, cover, { p: [0, -0.0005, 0], to: g }); const coverP = grp({ p: [-0.052, 0.013, 0], to: g }); box(0.104, 0.003, 0.154, cover, { p: [-0.052, 0, 0], to: coverP });
+  return { g, page, coverP };
+}
+export function pencil() { const g = grp(); cyl(0.0042, 0.0042, 0.16, soft(0x5A6E64, { roughness: 0.6 }), { to: g }, 6); mesh(new THREE.ConeGeometry(0.0042, 0.02, 6), soft(0xD9C29A), { p: [0, 0.09, 0], to: g }); mesh(new THREE.ConeGeometry(0.0016, 0.007, 6), soft(0x2A2A2E), { p: [0, 0.0985, 0], to: g }); cyl(0.0044, 0.0044, 0.014, soft(0xB9BEC6, { metalness: 0.6, roughness: 0.3 }), { p: [0, -0.084, 0], to: g }, 8); cyl(0.0042, 0.0042, 0.012, soft(0xD98A8A), { p: [0, -0.096, 0], to: g }, 8); return g; }
+// a plain brass trumpet (no maker's mark): origin at the mouthpiece, the bell toward +z
+export function trumpet() {
+  const g = grp(), m = soft(0xE0B85A, { roughness: 0.28, metalness: 0.65, emissive: 0x3A2808, emissiveIntensity: 0.4, side: THREE.DoubleSide });
+  cyl(0.006, 0.006, 0.36, m, { p: [0, 0, 0.18], r: [Math.PI / 2, 0, 0], to: g }, 10); cyl(0.006, 0.006, 0.26, m, { p: [0, -0.05, 0.16], r: [Math.PI / 2, 0, 0], to: g }, 10);
+  lathe([[0.007, 0], [0.012, 0.06], [0.024, 0.1], [0.05, 0.125], [0.062, 0.13]], m, { p: [0, 0, 0.34], r: [Math.PI / 2, 0, 0], to: g }, 24);
+  for (const z of [0.12, 0.15, 0.18]) { cyl(0.009, 0.009, 0.07, m, { p: [0, -0.025, z], to: g }, 12); cyl(0.007, 0.007, 0.012, m, { p: [0, 0.016, z], to: g }, 12); }
+  cyl(0.009, 0.004, 0.025, m, { p: [0, 0, -0.01], r: [Math.PI / 2, 0, 0], to: g }, 12); return g;
+}
+// the story 4 cast: Mr. Hush (an invented adult, tall and thin, long grey coat; never a real person), the neighbour with the trumpet, the
+// teacher and a classmate, and for the memory: the grandmother (grey bun, cardigan) and little Mom (about seven, Mom's colours, one braid).
+Object.assign(CAST, {
+  hush: { h: 1.98, hr: 0.132, skin: 0xD9B8A2, hair: 0x8E8E94, brow: 0x5A5A62, style: 'short', top: 0x6E727A, bottom: 0x2E2F38, feet: 0x1C1C22, skirt: 0.62, skirtColor: 0x6E727A, tights: 0x2E2F38, collar: 0x50535C, buttons: 0x2A2C32, cuff: true, sw: 0.19, depth: 0.62, legK: 0.46, mouth: 0x6A3A3A, eyeR: 0.12 },
+  neighbor: { h: 1.74, hr: 0.142, skin: 0xC99A78, hair: 0xB9B4AC, style: 'short', top: 0x6E9A7A, bottom: 0x6E9A7A, feet: 0x5A4A3A, collar: 0xDCE8DC, buttons: 0xF2F2EE, cuff: true, sw: 0.27 },
+  teacher: { h: 1.70, hr: 0.14, skin: 0xC88E6A, hair: 0x3A2A22, style: 'bun', top: 0x7A5A8A, bottom: 0x3A3A48, feet: 0x3A2E26, open: 0xE8DFD0, skirt: 0.3, skirtColor: 0x3A3A48, tights: 0x5A5260, glasses: 0x6A5A4A, cuff: true },
+  classmate: { h: 1.38, hr: 0.138, skin: 0xB98060, hair: 0x2A1C14, style: 'short', top: 0x2E7A7A, bottom: 0x3A4258, feet: 0xE6DCCB, hem: true, collar: true, cuff: true },
+  grandma: { h: 1.58, hr: 0.136, skin: 0xE2B798, hair: 0xBDB8B0, brow: 0x9A948C, style: 'bun', top: 0x7A6A5A, bottom: 0x4A3E36, feet: 0x3A2E26, open: 0xE6DCC8, skirt: 0.36, skirtColor: 0x4A3E36, tights: 0x6B6170, cuff: true, legK: 0.43 },
+  littleMom: { h: 1.12, hr: 0.128, skin: 0xD7A07A, hair: 0x6A3A24, style: 'braid', tie: 0xB9A88C, top: 0xC9BBA0, bottom: 0xC9BBA0, feet: 0xE9DFCF, collar: 0xEFE6D4, buttons: 0xEFE6D4, cuff: true, legK: 0.4, torsoK: 0.34 },
+});

@@ -1,0 +1,74 @@
+{
+ "tempo": 1.18,
+ "inner": 0.14,
+ "gap": 0.15,
+ "tail": 0.3,
+ "set": {
+  "stability": 0.3,
+  "style": 0.55,
+  "similarity": 0.8
+ },
+ "line": {
+  "2": {
+   "gain": 0.92
+  },
+  "8": {
+   "gain": 0.92
+  },
+  "11": {
+   "gain": 0.92
+  },
+  "13": {
+   "gain": 0.92
+  },
+  "15": {
+   "gain": 0.92
+  },
+  "16": {
+   "gain": 0.95
+  },
+  "17": {
+   "gain": 0.9
+  },
+  "18": {
+   "gain": 0.85
+  },
+  "19": {
+   "gain": 0.85
+  }
+ },
+ "take": {},
+ "pause": {
+  "23": 1.12
+ },
+ "say": {
+  "1": "[dry, amused] In our town, every note played after midnight costs a dollar.",
+  "2": "[hushed, quick] Then our house gave back a music box. Nobody wound it. Every midnight, it played anyway.",
+  "3": "[storytelling, hushed] That house kept one thing from everyone who ever lived there. After midnight, those things went looking for their owners.",
+  "4": "[dry, amused] Mom put the box in the freezer. It played slower. And colder.",
+  "5": "[dry, amused] Dad wrapped it in every sock he owned. It played through all of them.",
+  "6": "[dry, amused] My brother slept in his bike helmet and his headphones. My little sister danced. Mabel howled the high notes. That cost extra.",
+  "7": "[dry, amused] Mom always said she couldn't sing. When she tried, Mabel left the room.",
+  "8": "[hushed, quick] Every night, Mr. Hush stood under our window with a listening horn and a pencil.",
+  "9": "[dry, amused] Mr. Hush keeps our town quiet. He also collects houses. Ours was the last one on his street.",
+  "10": "[dry, amused, clearly] Owe the town too much, and your house goes to the town. And Mr. Hush is the town.",
+  "11": "[hushed, quick, tense] By Friday, we owed so much, one finished song would cost us the house.",
+  "12": "[dry, amused] At school they called me Mouse. I talked so quietly, teachers just gave me an A.",
+  "13": "[hushed, quick] But a mouse hears things. The song never finished. Every night, it stopped before the last few notes, like it was waiting for someone.",
+  "14": "[hushed] And somehow, I knew how it ended.",
+  "15": "[hushed, quick, tense] Friday at midnight, we all sat around that box. Mr. Hush pressed his horn to the glass and licked his pencil.",
+  "16": "[hushed, quick, tense] The lid opened. Dad held a biscuit for Mabel. My sister held her breath. My brother held his helmet.",
+  "17": "[hushed, tense] Then the song stopped, right where it always did.",
+  "18": "[whispering] I leaned down and sang the end. So quietly, even Mabel didn't hear.",
+  "19": "[whispering] The lid closed by itself.",
+  "20": "[quietly amused] Mr. Hush shook his horn. He tapped it. His pencil never reached the last line. You can't fine what you can't hear.",
+  "21": "[softly, moved] Behind me, Mom was crying. [younger, softer] That's my song, [softly] she whispered.",
+  "22": "[softly, warm] Her mother wound that box every night. And little Mom sang the end back.",
+  "23": "[softly, warm] Mom grew up in this house. She knew the box the first night. It hurt to hear. That's why it went in the freezer.",
+  "24": "[softly, warm, clearly] She can't sing. But she sang me that ending every night when I was a baby, until I forgot where I'd heard it.",
+  "25": "[softly, warm, a little amused] And Dad still says he chose this house.",
+  "26": "[softly, warm] Some songs wait a whole lifetime for someone to sing back.",
+  "27": "[warm, clearly] Now Mom winds the box at one minute to midnight. I still sing the end.",
+  "28": "[with a small smile] Mr. Hush still listens under our window. All he ever hears is a mouse."
+ }
+}

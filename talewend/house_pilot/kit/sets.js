@@ -270,3 +270,25 @@ export function keepShelf() {
   const stir = (t, k) => { gold.intensity = 3.2 * k; things.forEach((o, i) => { const kk = clamp(k * 1.6 - i * 0.05), ph = t * (2.2 + (i % 3) * 0.5) + i * 1.7; o.position.y = o.userData.base.y + kk * (0.012 + 0.012 * Math.sin(ph)); o.rotation.z = o.userData.rot.z + kk * 0.16 * Math.sin(ph * 1.3); o.rotation.y = o.userData.rot.y + kk * 0.5 * Math.sin(ph * 0.7); o.userData.gl.material.opacity = 0.5 * kk; }); };
   return { scene: s, things, stir, dust, gold, Y };
 }
+
+// ------------------------------------------------------------------ story 4: the town's rule on a sign, and the street lamp it hangs under. Appended only.
+// townSign(): a painted board on a post, QUIET AFTER MIDNIGHT / $1 A NOTE (the story's rule; no town name, no number but the rule's). Origin at the foot
+// of the post, the board faces +z. streetLamp(): an iron post with a lantern; on(k) lights it (0 off .. 1 the warm night glow). Origin at its foot.
+export function townSign(o = {}) {
+  const g = grp(), iron = soft(0x23262E, { roughness: 0.6, metalness: 0.3 });
+  const tex = canvasTex(640, 400, (c, w, h) => { c.fillStyle = '#E9E0C8'; c.fillRect(0, 0, w, h); const r = rnd(44); for (let i = 0; i < 900; i++) { c.fillStyle = `rgba(90,70,40,${r() * 0.08})`; c.fillRect(r() * w, r() * h, 3, 3); }
+    c.strokeStyle = '#2A3A5A'; c.lineWidth = 14; c.strokeRect(14, 14, w - 28, h - 28); c.fillStyle = '#1E2A44'; c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.font = '800 74px "Inter"'; c.fillText('QUIET AFTER', w / 2, 112); c.fillText('MIDNIGHT', w / 2, 196); c.fillStyle = '#A8322E'; c.fillRect(w / 2 - 170, 246, 340, 6); c.font = '800 92px "Inter"'; c.fillText('$1 A NOTE', w / 2, 316); });
+  cyl(0.04, 0.045, 2.3, iron, { p: [0, 1.15, -0.03], to: g }, 12);
+  const board = rbox(1.0, 0.64, 0.04, soft(0x2A3A5A), { p: [0, 1.85, 0], to: g, rad: 0.02 }); mesh(new THREE.PlaneGeometry(0.96, 0.6), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.85 }), { p: [0, 1.85, 0.021], to: g, cast: false });
+  g.scale.setScalar(o.s ?? 1); return { g, board };
+}
+export function streetLamp(o = {}) {
+  const g = grp(), iron = soft(0x1E2028, { roughness: 0.55, metalness: 0.35 }), hgt = o.h ?? 3.2;
+  cyl(0.06, 0.09, hgt, iron, { p: [0, hgt / 2, 0], to: g }, 12); cyl(0.12, 0.14, 0.25, iron, { p: [0, 0.12, 0], to: g }, 12); rbox(0.5, 0.04, 0.04, iron, { p: [0.22, hgt - 0.05, 0], to: g, rad: 0.01 });
+  const lan = grp({ p: [0.44, hgt - 0.2, 0], to: g }); const glass = new THREE.MeshStandardMaterial({ color: 0xFFE2B0, emissive: 0xFFB45A, emissiveIntensity: 0, roughness: 0.4, transparent: true, opacity: 0.9 });
+  rbox(0.2, 0.28, 0.2, glass, { to: lan, rad: 0.02 }); mesh(new THREE.ConeGeometry(0.17, 0.12, 4), iron, { p: [0, 0.2, 0], r: [0, Math.PI / 4, 0], to: lan }); rbox(0.22, 0.03, 0.22, iron, { p: [0, -0.15, 0], to: lan, rad: 0.008 });
+  const L = new THREE.PointLight(0xFFB45A, 0, o.dist ?? 14, 1.5); L.position.set(0.44, hgt - 0.3, 0); g.add(L); const halo = glow(P.amber, 2.2, { p: [0.44, hgt - 0.2, 0], a: 0, to: g });
+  const S = { g, L, lan, on: (k) => { glass.emissiveIntensity = 1.6 * k; L.intensity = (o.i ?? 40) * k; halo.material.opacity = 0.55 * k; return S; } };
+  return S.on(0);
+}
