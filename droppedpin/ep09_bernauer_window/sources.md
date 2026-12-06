@@ -30,7 +30,7 @@ Built by the 01:00 run of 2026-12-06 for 2026-12-07 01:00. Every claim below was
 | 16 | The house fronts became the Berlin Wall until 1979 | S2: "the houses were torn down in 1965. Only the ground floor facades remained; these were used as part of the border wall until 1979" | 1965, 1979 |
 | 17 | Last line: for a few weeks the Wall was a windowsill | Our claim, built on 3, 5, 6 and 15: from 13 Aug 1961 the upper windows were the border, and they were bricked up from 25 Sep to 7 Nov 1961 | about 6 to 12 weeks |
 
-On screen only (not spoken): "Bernauer Strasse 29" (S1), "24 Sep 1961" (S1, S3), "about 2,000 residents, one morning" (S3), "torn down 1965" and "the Wall until 1979" (S2), "Soviet sector" and "French sector" (S2).
+On screen only (not spoken): "24 Sep 1961" (S1, S3), "after 13 Aug 1961" and "most street doors to the West: nailed shut" (S3), "late August 1961: moved up one floor" (S1), "armed men take the windows first" (S3: "Zunaechst besetzten Bewaffnete die Fenster"), "about 2,000 residents had to leave" (S3), "West Berlin firemen", "West Berlin teenagers", "East Berlin police", "tear gas, thrown at the firemen", "too scared to jump" (all S1), "25 Sep 1961" and "by November 1961: the street front is walled up" (S3: the next day; the last windows of number 13 on 7 Nov; by November a closed stone front), "the houses: torn down in 1965" and "their ground-floor fronts: part of the Wall until 1979" (S2), "Soviet sector" and "French sector" (S2), "six weeks earlier" (13 Aug to 24 Sep 1961, calendar). The house number is not on screen.
 
 ## What verification changed on the card
 
@@ -43,7 +43,7 @@ On screen only (not spoken): "Bernauer Strasse 29" (S1), "24 Sep 1961" (S1, S3),
 
 ## Dramatized (the caption says so)
 
-Unnamed cartoon figures. Faces, clothes, the room and the camera are ours. The hands that hold her follow S1's wording ("pull her back inside", "climbed up the facade"), the exact grips are ours. Daylight follows S3 (the houses were cleared in the course of the morning); no clock time is claimed. Where the cat landed is not recorded: the film shows it dropping toward the net and later sitting on the pavement.
+Unnamed cartoon figures. Faces, clothes, the room and the camera are ours. The hands that hold her follow S1's wording ("pull her back inside", "climbed up the facade"), the exact grips are ours. Daylight follows S3 (the houses were cleared in the course of the morning); no clock time is claimed. Where the cat landed is not recorded: the film shows it dropping onto the net that was spread beneath the window, and never again (gate 2). The cut-away of the house is a schematic drawing, not a survey of number 29. The neighbour who drops into a net in line 5 stands for the people who left through the windows (S2); nets were held ready on the sidewalk (S3).
 
 ## Copy check (yt-dlp, YouTube top 20, six searches, 2026-12-06)
 
@@ -65,3 +65,7 @@ On the case or the street's window escapes:
 General results in the lists, not on the case: neo "Wie die Berliner Mauer funktionierte" (9.4M, how the Wall worked), unrelated music and entertainment.
 
 Count on the case: 0 videos over 500K, 0 Shorts. No film tells the tug of war, the cat or the sector line under the window. Openings judged from titles and lengths (YouTube refuses captions to the workspace). Our angle: one woman, one windowsill, the sector line drawn on the pavement in frame 0, a cartoon tug of war across it. No result uses it. PASS.
+
+## After gate 2 (2026-12-06, both reviewers, one round; details in gate2_answers.md)
+
+Final narration: script.json, 161 words, one spoken number (seventy-seven). Changed lines: 2 (apartment, sidewalk), 6 ("One Sunday morning, police start clearing the border houses."), 10 and 11 (apartment, sidewalk), 14 ("start walling up"), 15 ("When the houses came down, their lower walls stayed, as the Berlin Wall.": S2, the ground-floor facades; the year 1979 is on screen only). Every line stays inside claims 1 to 17 above. Not adopted: a reviewer's wording "workers sealing the remaining street-facing windows" (the source says bricklayers), the spoken year, the request to drop the subscribe line.

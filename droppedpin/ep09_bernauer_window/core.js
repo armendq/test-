@@ -1,4 +1,5 @@
 // Odd Postcards film core: renderer, toy materials, flat inked characters, captions, compositor.
+// Episode 9 adds the kind 'police' (belted uniform, peaked cap with a band), the state armLen (arm length factor) and the export GM for textured toon materials.
 // Episode 8 adds o.fedora (a brimmed hat) and the state bag (a sandbag on the right shoulder).
 // Episode 2 adds character kinds to Toon (soldier, woman, man, child) and a raised-leg state (stepL, stepR).
 import * as THREE from './node_modules/three/build/three.module.js';
@@ -86,7 +87,7 @@ export class Toon {
     });
     // arms behind the coat: angle 0 points down, positive swings outward and up
     const arm = (sx, a) => {
-      const x0 = cx + sx * 86, y0 = 320, L = 108, x1 = x0 + sx * Math.sin(a) * L, y1 = y0 + Math.cos(a) * L;
+      const x0 = cx + sx * 86, y0 = 320, L = 108 * (s.armLen ?? 1), x1 = x0 + sx * Math.sin(a) * L, y1 = y0 + Math.cos(a) * L;
       g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1 + j(), y1 + j()); g.lineWidth = 50; g.strokeStyle = INK; g.stroke();
       g.lineWidth = 32; g.strokeStyle = o.coat; g.stroke(); g.strokeStyle = INK;
       if (sx > 0 && s.hammer) { const hx = x1 + sx * Math.sin(a + 0.9) * 70, hy2 = y1 + Math.cos(a + 0.9) * 70; g.beginPath(); g.moveTo(x1, y1); g.lineTo(hx, hy2); g.lineWidth = 16; g.strokeStyle = INK; g.stroke(); g.lineWidth = 9; g.strokeStyle = '#B98A5A'; g.stroke(); g.strokeStyle = INK; g.save(); g.translate(hx, hy2); g.rotate(-(a + 0.9) * sx); shape('#5A5E66', () => g.roundRect(-30, -16, 60, 32, 6), 7); g.restore(); }
@@ -96,7 +97,7 @@ export class Toon {
     // coat
     shape(o.coat, () => { g.moveTo(cx - 92 + j(), 292); g.quadraticCurveTo(cx, 262, cx + 92 + j(), 292); g.lineTo(cx + 116 + j(), 488); g.quadraticCurveTo(cx, 506, cx - 116 + j(), 488); g.closePath(); });
     if (o.kind === 'astro') { shape('#C7CEDB', () => g.roundRect(cx - 44, 352, 88, 60, 12), 7); g.fillStyle = '#E2504A'; g.fillRect(cx - 30, 368, 18, 12); g.fillStyle = '#3BA7F0'; g.fillRect(cx - 4, 368, 18, 12); }
-    else if (o.kind === 'soldier') { shape(o.belt ?? '#2E332B', () => g.rect(cx - 108, 404, 216, 26), 7); shape('#C9CDBF', () => g.roundRect(cx - 17, 400, 34, 34, 6), 6); g.fillStyle = INK; [[-34, 330], [34, 330], [-34, 372], [34, 372], [-36, 462], [36, 462]].forEach(([dx, y]) => { g.beginPath(); g.arc(cx + dx, y, 7, 0, 7); g.fill(); }); shape(o.coatD, () => { g.moveTo(cx - 60, 276); g.lineTo(cx, 314); g.lineTo(cx + 60, 276); g.lineTo(cx + 40, 268); g.lineTo(cx, 290); g.lineTo(cx - 40, 268); g.closePath(); }, 7); }
+    else if (o.kind === 'soldier' || o.kind === 'police') { shape(o.belt ?? '#2E332B', () => g.rect(cx - 108, 404, 216, 26), 7); shape('#C9CDBF', () => g.roundRect(cx - 17, 400, 34, 34, 6), 6); g.fillStyle = INK; [[-34, 330], [34, 330], [-34, 372], [34, 372], [-36, 462], [36, 462]].forEach(([dx, y]) => { g.beginPath(); g.arc(cx + dx, y, 7, 0, 7); g.fill(); }); shape(o.coatD, () => { g.moveTo(cx - 60, 276); g.lineTo(cx, 314); g.lineTo(cx + 60, 276); g.lineTo(cx + 40, 268); g.lineTo(cx, 290); g.lineTo(cx - 40, 268); g.closePath(); }, 7); }
     else if (o.kind === 'woman') { shape(o.apron ?? '#F7F1E3', () => { g.moveTo(cx - 44, 318); g.lineTo(cx + 44, 318); g.lineTo(cx + 44, 372); g.lineTo(cx + 78, 380); g.lineTo(cx + 84, 492); g.quadraticCurveTo(cx, 504, cx - 84, 492); g.lineTo(cx - 78, 380); g.lineTo(cx - 44, 372); g.closePath(); }, 7); g.beginPath(); g.moveTo(cx - 78, 380); g.lineTo(cx + 78, 380); g.lineWidth = 6; g.stroke(); }
     else if (o.kind === 'man' || o.kind === 'child') { g.beginPath(); g.moveTo(cx, 300); g.lineTo(cx, 492); g.lineWidth = 6; g.stroke(); if (o.scarf) shape(o.scarf, () => g.roundRect(cx - 74, 276, 148, 34, 14), 7); else { g.fillStyle = INK; [356, 420].forEach(y => { g.beginPath(); g.arc(cx + 20, y, 7, 0, 7); g.fill(); }); } }
     else { g.beginPath(); g.moveTo(cx, 300); g.lineTo(cx, 492); g.lineWidth = 6; g.stroke(); g.fillStyle = INK; [350, 410, 462].forEach(y => { g.beginPath(); g.arc(cx + 20, y, 7, 0, 7); g.fill(); }); }
@@ -104,7 +105,7 @@ export class Toon {
     if (o.kind === 'astro') { shape('#F4F6FA', () => g.arc(cx, hy, 134, 0, 7)); shape('#9ED8FF', () => g.ellipse(cx, hy + 6, 104, 96, 0, 0, 7), 8); }
     else if (o.kind === 'traveler') shape(o.coat, () => { g.arc(cx, hy, 130, 0, 7); });
     else if (o.kind === 'woman') { shape(o.hair ?? '#6B4226', () => g.arc(cx, hy - 122, 40, 0, 7), 9); shape(o.hair ?? '#6B4226', () => g.arc(cx, hy + 4, 116, 0, 7), 9); }
-    else if (o.kind === 'man' || o.kind === 'child') shape(o.hair ?? '#3B2A20', () => g.arc(cx, hy + 2, 110, 0, 7), 9);
+    else if (o.kind === 'man' || o.kind === 'child' || o.kind === 'police') shape(o.hair ?? '#3B2A20', () => g.arc(cx, hy + 2, 110, 0, 7), 9);
     const fr = o.kind === 'astro' ? 86 : 100;
     shape(o.face, () => g.arc(cx + j() * 0.5, hy + 10, fr, 0, 7), 9);
     if (o.kind === 'traveler') { g.beginPath(); g.arc(cx, hy - 150, 20, 0.2, Math.PI - 0.2); g.lineWidth = 9; g.stroke(); shape(o.coatD, () => g.arc(cx, hy - 128, 17, 0, 7), 8); }   // hood knob
@@ -126,7 +127,7 @@ export class Toon {
     if (o.kind === 'astro') { g.beginPath(); g.ellipse(cx - 52, hy - 46, 26, 12, -0.6, 0, 7); g.fillStyle = 'rgba(255,255,255,0.75)'; g.fill(); }
     if (o.kind === 'soldier') { shape(o.hat ?? '#56624F', () => { g.moveTo(cx - 116, 168); g.bezierCurveTo(cx - 128, 30, cx + 128, 30, cx + 116, 168); g.lineTo(cx + 136, 176); g.quadraticCurveTo(cx, 150, cx - 136, 176); g.closePath(); }, 9); g.beginPath(); g.moveTo(cx - 98, 176); g.quadraticCurveTo(cx - 108, 250, cx - 60, 296); g.moveTo(cx + 98, 176); g.quadraticCurveTo(cx + 108, 250, cx + 60, 296); g.lineWidth = 6; g.stroke(); }
     if (o.kind === 'woman') shape(o.hair ?? '#6B4226', () => { g.moveTo(cx - 102, hy + 4); g.bezierCurveTo(cx - 112, hy - 128, cx + 112, hy - 128, cx + 102, hy + 4); g.quadraticCurveTo(cx + 30, hy - 96, cx - 8, hy - 62); g.quadraticCurveTo(cx - 60, hy - 60, cx - 102, hy + 4); }, 8);
-    if ((o.kind === 'man' || o.kind === 'child') && o.cap) { shape(o.cap, () => { g.moveTo(cx - 108, 150); g.bezierCurveTo(cx - 116, 62, cx + 116, 62, cx + 108, 150); g.closePath(); }, 9); shape(o.cap, () => g.ellipse(cx + 34, 152, 104, 17, 0.04, 0, 7), 8); }
+    if ((o.kind === 'man' || o.kind === 'child' || o.kind === 'police') && o.cap) { shape(o.cap, () => { g.moveTo(cx - 108, 150); g.bezierCurveTo(cx - 116, 62, cx + 116, 62, cx + 108, 150); g.closePath(); }, 9); shape(o.cap, () => g.ellipse(cx + 34, 152, 104, 17, 0.04, 0, 7), 8); if (o.kind === 'police') shape(o.band ?? '#2E332B', () => g.rect(cx - 106, 126, 212, 20), 6); }
     else if (o.kind === 'man' || o.kind === 'child') shape(o.hair ?? '#3B2A20', () => { g.moveTo(cx - 100, hy - 2); g.bezierCurveTo(cx - 108, hy - 124, cx + 108, hy - 124, cx + 100, hy - 2); g.quadraticCurveTo(cx, hy - 86, cx - 100, hy - 2); }, 8);
     if (o.tophat) { shape(o.tophat, () => g.roundRect(cx - 66, hy - 198, 132, 110, 8), 9); shape(o.tophat, () => g.ellipse(cx, hy - 90, 124, 19, 0, 0, 7), 8); g.fillStyle = '#7A5A38'; g.fillRect(cx - 62, hy - 118, 124, 16); }
     if (o.fedora) { shape(o.fedora, () => g.ellipse(cx, hy - 96, 150, 24, 0, 0, 7), 8); shape(o.fedora, () => { g.moveTo(cx - 84, hy - 98); g.bezierCurveTo(cx - 92, hy - 200, cx - 30, hy - 214, cx, hy - 186); g.bezierCurveTo(cx + 30, hy - 214, cx + 92, hy - 200, cx + 84, hy - 98); g.closePath(); }, 9); g.fillStyle = '#2A2A2A'; g.fillRect(cx - 82, hy - 124, 164, 18); }
