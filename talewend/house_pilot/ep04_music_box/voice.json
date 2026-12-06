@@ -39,7 +39,8 @@
  },
  "take": {},
  "pause": {
-  "23": 1.12
+  "23": 1.12,
+  "27": 0.06
  },
  "say": {
   "1": "[dry, amused] In our town, every note played after midnight costs a dollar.",

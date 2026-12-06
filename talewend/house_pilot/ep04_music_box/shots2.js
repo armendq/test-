@@ -55,8 +55,8 @@ function L13c(t) { kitchenBox(t); fov(30); shot(K(t, 'L13c'), V(0.05, 1.08, 0.28
 function L13d(t) { kitchenBox(t); fov(26); shot(K(t, 'L13d'), V(0.12, 0.98, 0.2), V(0.11, 0.97, 0.18), V(-0.01, 0.88, -0.02)); paint(KT.scene, cam); }
 function L13e(t) { kitchenBox(t, { glint: 0.3 + 0.3 * Math.sin(t * 3), gold: 0.7 + 0.3 * Math.sin(t * 2.4) }); fov(36); shot(K(t, 'L13e'), V(0.4, 0.92, 1.1), V(0.35, 0.9, 0.95), V(0, 0.88, 0)); paint(KT.scene, cam); }
 // ===================================================================================== line 14: and somehow, I knew how it ended
-function L14a(t) { kidInBed(t, { wide: 0, lid: 0.15, brow: 0.2, browIn: 0.7, smile: -0.1, look: [0.5, 0.6], head: [0.1, 0] }); fov(28); const h = face(kidN), d = faceDir(kidN); aim(cam, h.clone().addScaledVector(d, 0.85).add(V(0.15, 0, 0)), h.clone().add(V(0, -0.02, 0))); paint(KB.scene, cam); }
-function L14b(t) { const u = U(t, 'L14b'); kidInBed(t, { wide: 0, lid: 0.25, brow: 0.3, browIn: 0.5, smile: 0.1, open: 0.08 + 0.08 * Math.max(0, Math.sin(u * 9)), look: [0.4, 0.7], head: [0.1, 0] }); fov(26); const h = face(kidN), d = faceDir(kidN); aim(cam, h.clone().addScaledVector(d, 0.78).add(V(0.1, 0, 0)), h.clone().add(V(0, -0.02, 0))); paint(KB.scene, cam); }
+function L14a(t) { kidInBed(t, { wide: 0, lid: 0.15, brow: 0.2, browIn: 0.7, smile: -0.1, look: [0.5, 0.6], head: [0.1, 0] }); fov(28); const h = face(kidN), d = faceDir(kidN), k = K(t, 'L14a'); aim(cam, h.clone().addScaledVector(d, 0.9 - 0.12 * k).add(V(0.15 + 0.08 * k, 0.03 * k, 0)), h.clone().add(V(0, -0.02, 0))); paint(KB.scene, cam); }
+function L14b(t) { const u = U(t, 'L14b'); kidInBed(t, { wide: 0, lid: 0.25, brow: 0.3, browIn: 0.5, smile: 0.1, open: 0.08 + 0.08 * Math.max(0, Math.sin(u * 9)), look: [0.4, 0.7], head: [0.1, 0] }); fov(26); const h = face(kidN), d = faceDir(kidN), k = K(t, 'L14b'); aim(cam, h.clone().addScaledVector(d, 0.82 - 0.1 * k).add(V(0.1 - 0.06 * k, 0.02 * k, 0)), h.clone().add(V(0, -0.02, 0))); paint(KB.scene, cam); }
 // ===================================================================================== line 15: Friday at midnight round the box; their faces; the horn at the glass; he licks his pencil
 export function friday(t, o = {}) {
   kt('lamp', { lamp: o.lamp ?? 14, moon: 80, hemi: 1.2 }); into(KT, dadN, momN, kidN, sis, bro, mabel, fill); wearHelmet(true);
@@ -81,10 +81,10 @@ function L15d(t) {           // he licks his pencil (left hand), seen in profile
 function L16a(t) { const k = ease(seg(t, EV.lidOpen, EV.lidOpen + 0.7)); friday(t, { open: 0.75 * k }); fov(30); shot(K(t, 'L16a'), V(0.12, 1.02, 0.55), V(0.1, 1.0, 0.48), V(0.0, 0.86, 0.0)); paint(KT.scene, cam); }
 function L16b(t) { const u = U(t, 'L16b'); friday(t, { open: 0.75, dad: { smile: 0.1, brow: 0.8, head: [0.3, -0.3], look: [0.4, -0.8], armR: { f: 0.6, o: 0.2 } }, mabel: { sit: 1, head: [-0.3, 0.5], wide: 0.6, earUp: 1, tongue: 0.5, lid: 0 } });
   dadN.root.updateMatrixWorld(true); mabel.root.updateMatrixWorld(true); const mh = mabel.head.getWorldPosition(V(0, 0, 0)), bp = mh.clone().add(V(0.12, 0.2, 0.05)); into(KT, biscuit); biscuit.position.copy(bp); biscuit.rotation.set(0.2, 0.4, 0.1 * Math.sin(u * 5));
-  dadN.reach('L', bp.clone().add(V(-0.03, 0.02, 0)), 0.2); fov(40); aim(cam, V(-0.15, 1.15, 2.05), V(-1.0, 1.0, 0.35)); paint(KT.scene, cam); }
+  dadN.reach('L', bp.clone().add(V(-0.03, 0.02, 0)), 0.2); fov(40); shot(K(t, 'L16b'), V(-0.15, 1.15, 2.05), V(-0.3, 1.1, 1.8), V(-1.0, 1.0, 0.35), V(-1.02, 0.95, 0.38)); paint(KT.scene, cam); }
 function L16c(t) { friday(t, { open: 0.75, sis: { wide: 0.85, brow: 1.8, smile: 0.62, lid: 0, look: [0.3, -0.4], head: [0.15, -0.1] } }); fov(28); orbit(sis, 0.75, 0.1, 0.03); paint(KT.scene, cam); }
 function L16d(t) { friday(t, { open: 0.75, bro: { wide: 0.7, brow: 1.6, smile: -0.3, head: [0, -0.15], look: [0, -0.4] } }); bro.root.updateMatrixWorld(true); const hp = bro.headPos(), side = V(Math.cos(bro.root.rotation.y), 0, -Math.sin(bro.root.rotation.y));
-  bro.reach('L', hp.clone().addScaledVector(side, 0.19).add(V(0, 0.03, 0)), 0.5); bro.reach('R', hp.clone().addScaledVector(side, -0.19).add(V(0, 0.03, 0)), 0.5); fov(30); orbit(bro, 1.0, 0.15, 0.05); paint(KT.scene, cam); }
+  bro.reach('L', hp.clone().addScaledVector(side, 0.19).add(V(0, 0.03, 0)), 0.5); bro.reach('R', hp.clone().addScaledVector(side, -0.19).add(V(0, 0.03, 0)), 0.5); fov(30); orbit(bro, 1.05, 0.15 - 0.12 * K(t, 'L16d'), 0.05, { k: K(t, 'L16d') }); paint(KT.scene, cam); }
 // ===================================================================================== line 17: the song stops right where it always did; his tally stops one line short of HOUSE
 function L17a(t) { friday(t, { open: 0.75 }); fov(26); shot(K(t, 'L17a'), V(0.1, 0.99, 0.22), V(0.09, 0.98, 0.2), V(-0.01, 0.88, -0.02)); paint(KT.scene, cam); }
 export function noteInsert(t, k = 0) { exNight({ win: 0, lit: 1, lampAt: [-4.6, 0, -0.6], hemi: 1.4 }); into(EX, nb, pen, fill); setPage(pageNear); const np = V(-1.85, 1.15, -1.2);
@@ -95,10 +95,10 @@ function L17b(t) { noteInsert(t, K(t, 'L17b')); }
 function lean(t, k, o = {}) { friday(t, Object.assign({ open: 0.75 }, o)); if (o.noBro) hide1(bro); const sing = t > C.L18b ? Math.max(0, Math.sin(t * 11)) : 0;
   kidN.at(-0.03, 0, -0.66, 0); kidN.pose({ lean: 0.62 * k, lid: 0.95 * k, smile: 0.2, open: 0.05 + 0.07 * sing, head: [0, 0.2 * k], brow: 0.3, browIn: 0.2, armL: { f: 0.7, o: 0.25, e: 0.9 }, armR: { f: 0.7, o: 0.25, e: 0.9 } }); }
 function L18a(t) { lean(t, ease(lin(t, 'L18a')), { noBro: true }); const h = face(kidN); fov(38); shot(K(t, 'L18a'), V(0.55, 1.05, 0.75), V(0.5, 1.03, 0.68), V(-0.02, 0.95, -0.2)); paint(KT.scene, cam); }
-function L18b(t) { lean(t, 1, { noBro: true }); fov(26); const h = face(kidN); shot(K(t, 'L18b'), h.clone().add(V(0.32, -0.06, 0.58)), h.clone().add(V(0.29, -0.06, 0.52)), h.clone().add(V(0, -0.06, 0.0))); paint(KT.scene, cam); }
+function L18b(t) { lean(t, 1, { noBro: true }); fov(26); const h = face(kidN); shot(K(t, 'L18b'), V(0.4, 1.08, 0.42), V(0.36, 1.07, 0.36), V(-0.02, 1.02, -0.2)); paint(KT.scene, cam); }
 function L18c(t) { lean(t, 1); fov(42); shot(K(t, 'L18c'), V(0.3, 1.95, 2.1), V(0.28, 1.92, 2.0), V(0.0, 0.95, -0.25)); paint(KT.scene, cam); }
 function L18d(t) { lean(t, 1, { mabel: { sit: 1, head: [0.15, 0.2], lid: 0.3, earUp: 0, ear: 0, tail: 0, jaw: 0.1 } }); mabel.at(-1.0, 0, 0.8, 0.0); mabel.root.updateMatrixWorld(true); const mh = mabel.head.getWorldPosition(V(0, 0, 0)); into(KT, biscuit); biscuit.position.copy(mabel.head.localToWorld(V(0, -0.06, 0.2))); biscuit.rotation.set(0, mabel.root.rotation.y + PI / 2, 0);
-  fov(32); aim(cam, mh.clone().add(V(0.25, 0.06, 0.9)), mh.clone().add(V(0, -0.04, 0))); paint(KT.scene, cam); }
+  const k = K(t, 'L18d'); fov(32); aim(cam, mh.clone().add(V(0.25 - 0.12 * k, 0.06, 0.92 - 0.12 * k)), mh.clone().add(V(0, -0.04, 0))); paint(KT.scene, cam); }
 // ===================================================================================== line 19: the lid closes by itself; the rim fades
 function L19a(t) { const k = ease(seg(t, EV.lidClose, EV.lidClose + 1.0)); friday(t, { open: 0.75 * (1 - k) }); mb.rim(1 - 0.8 * k); mbGold.intensity = 0.9 * (1 - 0.8 * k);
   fov(30); shot(K(t, 'L19a'), V(0.18, 1.05, 0.62), V(0.15, 1.02, 0.55), V(0.0, 0.86, 0.0)); paint(KT.scene, cam); }

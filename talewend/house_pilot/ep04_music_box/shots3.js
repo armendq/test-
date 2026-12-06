@@ -15,7 +15,7 @@ function L20b(t) { const tap = pulse(t, EV.hornTap[0], 0.18) + pulse(t, EV.hornT
   const bell = horn.g.localToWorld(V(0, 0.33, 0)); hush.reach('L', bell.clone().add(V(0.05, 0.04 + 0.03 * tap, -0.06)), 0.3);
   fov(30); aim(cam, V(0.05, 1.45, -1.45), V(0.25, 1.5, -3.05)); paint(KT.scene, cam); }
 function L20c(t) { noteInsert(t, K(t, 'L20c')); }
-function L20d(t) { friday(t, { open: 0, hush: { ry: 0.3, press: 0.6, smile: -0.6, browIn: -0.4, brow: -0.3, lid: 0.55, nod: -0.05, head: 0.2 } }); mb.rim(0.25); fov(28); aim(cam, V(0.1, 1.48, -1.65), V(0.38, 1.52, -3.15)); paint(KT.scene, cam); }
+function L20d(t) { friday(t, { open: 0, hush: { ry: 0.3, press: 0.6, smile: -0.6, browIn: -0.4, brow: -0.3, lid: 0.55, nod: -0.05, head: 0.2 } }); mb.rim(0.25); fov(28); shot(K(t, 'L20d'), V(0.1, 1.48, -1.6), V(0.18, 1.5, -1.95), V(0.38, 1.52, -3.15)); paint(KT.scene, cam); }
 // ===================================================================================== line 21: behind me, Mom was crying: that's my song
 function inDoor(t, p = {}, o = {}) { kt('lamp', { lamp: 12, moon: 70, hemi: 1.2 }); into(KT, momN, fill); fill.position.set(1.3, 1.8, 1.1); fill.intensity = 2.4;
   momN.at(2.18, 0, 0.9, -PI / 2 + 0.25).pose(Object.assign({ lid: 0.1, brow: 0.9, browIn: 0.9, smile: -0.05, tear: 0.7, tearSide: 1, head: [0, 0.05, -0.08], look: [0.2, 0] }, p));
@@ -35,7 +35,7 @@ const sepia = (t) => () => { ctx.save(); ctx.filter = SEPIA; ctx.drawImage(ctx.c
 function paintSepia(S, t) { paint(S, cam, 1, SEPIA); }
 function L22a(t) { memoryRoom(t, { wind: t * 3 }); fov(44); shot(K(t, 'L22a'), V(-1.1, 1.55, 1.1), V(-1.0, 1.53, 1.0), V(1.0, 0.9, -1.1)); paintSepia(KB.scene, t); return () => memoryFrame(t); }
 function L22b(t) { const lap = memoryRoom(t, { wind: t * 3, gm: { smile: 0.6, lid: 0.35 } }); fov(30); orbit(grandma, 1.3, -0.35, -0.12, { k: K(t, 'L22b'), off: V(0, -0.2, 0) }); paintSepia(KB.scene, t); return () => memoryFrame(t); }
-function L22c(t) { const u = U(t, 'L22c'); memoryRoom(t, { lm: { lid: 0.55, smile: 0.5, open: 0.08 + 0.08 * Math.max(0, Math.sin(u * 7)), look: [-0.5, 0.1] } }); const h = face(littleMom), d = faceDir(littleMom); fov(28); aim(cam, h.clone().addScaledVector(d, 0.8).add(V(-0.12, 0, 0)), h.clone().add(V(0, -0.02, 0))); paintSepia(KB.scene, t); return () => memoryFrame(t); }
+function L22c(t) { const u = U(t, 'L22c'); memoryRoom(t, { lm: { lid: 0.55, smile: 0.5, open: 0.08 + 0.08 * Math.max(0, Math.sin(u * 7)), look: [-0.5, 0.1] } }); const h = face(littleMom), d = faceDir(littleMom), k = K(t, 'L22c'); fov(28); aim(cam, h.clone().addScaledVector(d, 0.86 - 0.14 * k).add(V(-0.12 + 0.08 * k, 0.02 * k, 0)), h.clone().add(V(0, -0.02, 0))); paintSepia(KB.scene, t); return () => memoryFrame(t); }
 // ===================================================================================== line 23: Mom grew up in this house (the doorway; the window then and now); she knew the box; it hurt; the freezer; THE HOLD
 function L23a(t) { inDoor(t, { lid: 0.0, wide: 0.15, tear: 1, brow: 1.0, smile: 0.0 }); fov(30); orbit(momN, 1.25, -0.15, 0.02, { k: K(t, 'L23a') }); paint(KT.scene, cam); }
 const WINCAM = [V(0.6, 1.45, 0.75), V(2.2, 1.45, -0.45)];
@@ -48,22 +48,22 @@ function L23d(t) {          // the first night: Mom hears the box downstairs and
 function L23e(t) {          // (warm memory) that's why it went in the freezer: line 4 again
   kt('night', { fridge: 1, cold: 0.35, t, moon: 110 }); into(KT, momN, fill); const k = ease(seg(t, C.L23e + 0.1, C.L23e + 0.8));
   momN.at(-1.42, 0, -0.5, -PI / 2 + 0.2).pose({ lid: 0.3, browIn: 0.9, brow: 0.6, smile: -0.3, tear: 0.5, head: [0.15, 0.2], look: [0.2, 0.3], lean: 0.08 });
-  const bp = vlerp(V(-1.6, 1.42, -0.62), FR.SLOT.clone().add(V(0.12, 0, 0.12)), k); boxAt(KT, bp.x, bp.y - 0.04, bp.z, -PI / 2 + 0.3, { rim: 1, gold: 0.6 }); momN.reach('R', bp.clone().add(V(0.06, 0.07, 0.04)));
+  const bp = vlerp(V(-1.72, 1.18, -0.42), FR.SLOT.clone().add(V(0.12, 0, 0.12)), k); boxAt(KT, bp.x, bp.y - 0.04, bp.z, -PI / 2 + 0.3, { rim: 1, gold: 0.6 }); momN.reach('R', bp.clone().add(V(0.06, 0.07, 0.04)));
   fill.position.set(-1.0, 1.9, 0.8); fill.intensity = 1.6; fov(40); shot(K(t, 'L23e'), V(-1.95, 1.62, 0.5), V(-1.93, 1.6, 0.4), V(-1.6, 1.38, -0.6)); paint(KT.scene, cam, 1, 'sepia(0.45) saturate(0.9) brightness(1.05)'); return () => memoryFrame(t); }
 function L23f(t) { const u = U(t, 'L23f'); inDoor(t, { lid: 0.05, wide: 0.1, tear: 1, brow: 0.9, browIn: 0.8, smile: 0.1 + 0.2 * ease(clamp(u / 1.1)) }); fov(24); orbit(momN, 0.95, -0.12, 0.02, { k: ease(clamp(u / 1.2)) }); paint(KT.scene, cam); }
 // ===================================================================================== line 24: she can't sing (a smile, a shrug); she sang me that ending (sepia: the crib, the baby's hand); I understand
-function L24a(t) { const s = after(t, C.L24a + 0.35, 0.3); inDoor(t, { tear: 1, smile: 0.55, brow: 0.9, browIn: 0.6, lid: 0.15, shrug: s * 0.8, head: [0, 0.05, 0.12] }, { chest: false }); fov(28); orbit(momN, 1.05, -0.1, 0.0); paint(KT.scene, cam); }
+function L24a(t) { const s = after(t, C.L24a + 0.35, 0.3); inDoor(t, { tear: 1, smile: 0.55, brow: 0.9, browIn: 0.6, lid: 0.15, shrug: s * 0.8, head: [0, 0.05, 0.12] }, { chest: false }); fov(28); orbit(momN, 1.1, -0.1 + 0.1 * K(t, 'L24a'), 0.0, { k: K(t, 'L24a') }); paint(KT.scene, cam); }
 function crib(t, o = {}) { into(AP, youngMom, fill); fill.position.set(0.5, 1.7, 0.2); fill.intensity = 2.2; const u = t;
   youngMom.at(0.05, 0, -1.68, 0.05).pose(Object.assign({ lean: 0.5, lid: 0.55, smile: 0.5, brow: 0.4, open: 0.06 + 0.05 * Math.max(0, Math.sin(u * 6)), head: [0, -0.3], look: [0, -0.6] }, o.pose ?? {}));
   youngMom.root.updateMatrixWorld(true); baby.g.updateMatrixWorld(true); const hp = baby.hand.getWorldPosition(V(0, 0, 0)); youngMom.reach('R', hp.clone().add(V(-0.03, 0.035, -0.02)), 0.1); youngMom.reach('L', V(-0.3, 0.95, -1.5), 0.2); return hp; }
 function L24b(t) { crib(t); fov(38); shot(K(t, 'L24b'), V(0.45, 1.35, 0.55), V(0.4, 1.32, 0.45), V(0.0, 0.95, -1.4)); paintSepia(AP.scene, t); return () => memoryFrame(t); }
 function L24c(t) { const hp = crib(t); fill.intensity = 1.4; fov(30); orbit(youngMom, 1.0, 0.25, -0.12, { k: K(t, 'L24c'), off: V(0, -0.22, 0) }); paintSepia(AP.scene, t); return () => memoryFrame(t); }
 function L24d(t) { friday(t, { open: 0, kid: { head: [0.9, 0.05], look: [0.8, 0.1], wide: 0.25, brow: 1.0, browIn: 0.5, smile: 0.25 + 0.2 * ease(lin(t, 'L24d')), lid: 0.05 } }); mb.rim(0.25);
-  fov(28); const h = face(kidN); aim(cam, V(h.x + 0.7, h.y + 0.04, h.z + 0.55), h.clone().add(V(0, -0.02, 0))); paint(KT.scene, cam); }
+  fov(28); const h = face(kidN), k = K(t, 'L24d'); aim(cam, V(h.x + 0.72 - 0.12 * k, h.y + 0.04, h.z + 0.58 - 0.1 * k), h.clone().add(V(0, -0.02, 0))); paint(KT.scene, cam); }
 // ===================================================================================== line 25: and Dad still says he chose this house (daylight at the gate; Mom behind him smiling)
 function gate(t) { exDay(); into(EX, dad, mom, fill); fill.intensity = 0; const u = U(t, 'L25a');
   dad.at(0.55, 0, 7.9, 0.15).pose({ smile: 0.8, joy: 0, brow: 0.9, lid: 0.1, head: [-0.2, 0.15], look: [-0.3, 0.2], armL: { f: 0.3, o: 0.2 }, armR: { f: 2.2, o: 0.5, e: 0.15, t: 0 } });
-  dad.root.updateMatrixWorld(true); dad.reach('R', dad.headPos().add(V(-0.25, 0.25, -0.55)), 0);
+  dad.root.updateMatrixWorld(true); dad.reach('R', dad.headPos().add(V(-0.62, 0.1, -0.12)), 0);
   mom.at(-0.75, 0, 7.0, 0.35).pose({ smile: 0.55, lid: 0.3, brow: 0.5, head: [0.3, 0.05, 0.12], look: [0.7, 0], armL: { f: 0.2, o: 0.15 }, armR: { f: 0.2, o: 0.15 } }); }
 function L25a(t) { gate(t); fov(40); shot(K(t, 'L25a'), V(1.6, 1.6, 11.6), V(1.4, 1.6, 11.2), V(-0.2, 1.9, 4.0)); paint(EX.scene, cam); }
 function L25b(t) { gate(t); fov(32); shot(K(t, 'L25b'), V(1.0, 1.55, 10.4), V(0.9, 1.55, 10.1), V(-0.45, 1.5, 7.1)); paint(EX.scene, cam); }
@@ -80,10 +80,10 @@ function windTable(t, o = {}) { kt('lamp', { lamp: 12, moon: 70, hemi: 1.2 }); i
   momN.at(0.42, 0, -0.62, -0.35).pose(Object.assign({ smile: 0.5, lid: 0.3, brow: 0.4, head: [0, -0.3], look: [-0.2, -0.6], tear: 0 }, o.mom ?? {})); momN.reach('R', key.clone().add(V(0.02, 0.01 * Math.sin(w * 2), 0.0)), 0.2);
   kidN.at(-0.32, 0, -0.68, 0.3).pose(Object.assign({ smile: 0.45, lid: 0.15, brow: 0.5, head: [0.2, -0.25], look: [0.3, -0.5] }, o.kid ?? {}));
   if (o.hands) { const hp = V(0.05, 0.86, -0.45); momN.reach('L', hp.clone().add(V(0.02, 0, 0))); kidN.reach('R', hp.clone().add(V(-0.02, 0, 0))); } }
-function L27a(t) { windTable(t); fov(36); shot(K(t, 'L27a'), V(0.75, 1.45, 1.75), V(0.7, 1.43, 1.6), V(0.05, 1.02, -0.35)); paint(KT.scene, cam); }
+function L27a(t) { windTable(t); fov(40); shot(K(t, 'L27a'), V(0.12, 1.42, 1.8), V(0.1, 1.4, 1.65), V(0.05, 1.1, -0.5)); paint(KT.scene, cam); }
 function L27b(t) { const k = after(t, EV.lampOn, 0.25); ST.lampS.on(0.12 + 0.88 * k); fov(34); shot(K(t, 'L27b'), V(0.4, 1.95, 8.2), V(0.25, 2.0, 7.8), V(-1.45, 2.4, 5.2)); paint(ST.scene, cam); ST.lampS.on(1); }
 function L27c(t) { const u = U(t, 'L27c'), hum = Math.max(0, Math.sin(u * 7)); windTable(t, { open: 0.6 * ease(clamp(u / 0.5)), hands: true, mom: { smile: 0.4, open: 0.05 + 0.06 * hum, lid: 0.45, head: [-0.2, -0.15], look: [-0.5, -0.3] }, kid: { smile: 0.3, open: 0.06 + 0.06 * hum, lid: 0.7, head: [0.25, -0.1] } });
-  fov(32); shot(K(t, 'L27c'), V(0.35, 1.45, 1.55), V(0.32, 1.43, 1.45), V(0.05, 1.15, -0.6)); paint(KT.scene, cam); }
+  fov(36); shot(K(t, 'L27c'), V(0.06, 1.45, 1.7), V(0.05, 1.44, 1.58), V(0.05, 1.18, -0.55)); paint(KT.scene, cam); }
 // ===================================================================================== line 28: Mr. Hush still listens under our window; he hears nothing; THE LAST PICTURE = frame 0 (the loop)
 function L28a(t) { hushUnderWindow(t, { ry: -0.15 }); hush.pose({ lid: 0.5, squint: 0.5, browIn: -0.6, smile: -0.35, head: [-0.25, 0.15, -0.15], look: [-0.5, 0.5] }); hornUp({ tip: V(-2.2, 1.45, -2.32) });
   fov(42); shot(K(t, 'L28a'), V(1.4, 1.2, 4.0), V(1.2, 1.25, 3.6), V(-1.5, 1.8, -2.2)); paint(EX.scene, cam); }

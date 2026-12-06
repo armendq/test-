@@ -1,0 +1,95 @@
+# beats.txt: every picture of story 4 with its start, its length and what it shows. Fear and laugh beats marked. LOOP (LEAD PLAN 11 b): the last picture (L28c) is frame 0 again; the box starts its phrase as the replay begins with it.
+   0.00  1.74  L01a  FRAME 0 (fear): the kitchen table at midnight, the music box with its lid rising by itself, gold rim; Mr. Hush outside the dark window, his brass horn pressed to the glass; headline EVERY NOTE COSTS A DOLLAR, chip FICTION; the melody starts at 0.0 s
+   1.74  0.94  L01b  the rule: the town sign QUIET AFTER MIDNIGHT / $1 A NOTE under the street lamp
+   2.68  0.98  L01c  laugh: a sleepy neighbour in pyjamas blows one note on his porch trumpet; a coin flips into Mr. Hush's tin
+   3.66  1.04  L02a  fear: the box on the hall floor at midnight, its rim waking
+   4.70  1.00  L02b  closer: the box and its gold rim
+   5.70  0.94  L02c  the winding key on its side: it does not move ("Nobody wound it")
+   6.64  0.94  L02d  fear: the lid opens by itself, the cylinder turns
+   7.58  0.89  L02e  the pinned cylinder and the comb, playing
+   8.47  1.35  L03a  our house at midnight, one window lit
+   9.82  1.86  L03b  the keeping shelves, still
+  11.68  1.06  L03c  the kept things stir, gold rims
+  12.74  1.78  L03d  the long hall: the box glows at its end, going looking
+  14.52  1.42  L04a  laugh: Mom (robe) drops the box into the freezer beside the cookie tin
+  15.94  1.18  L04b  the box in the freezer, frost on its lid, still playing, slower
+  17.12  0.84  L04c  closer, more frost: "colder" (comic pluck)
+  17.96  0.88  L05a  laugh: Dad (pyjamas) wraps the box in a sock, his tongue out
+  18.84  1.24  L05b  sock after sock: the sock ball grows round his hands
+  20.08  1.56  L05c  the ball of socks on the table still playing, bouncing; Dad deadpan (comic pluck)
+  21.64  1.50  L06a  laugh: the brother asleep in his bike helmet and headphones
+  23.14  1.04  L06b  closer, eyes squeezed shut
+  24.18  1.36  L06c  the sister twirls in red pyjamas
+  25.54  0.76  L06d  Mabel howls in profile while the sister twirls behind
+  26.30  0.70  L06e  Mabel's howl, close, muzzle up
+  27.00  1.02  L06f  Mr. Hush under our window writes a second line in his notebook (comic pluck on "extra")
+  28.02  0.98  L07a  laugh: Mom at the sink opens her mouth to sing
+  29.00  1.70  L07b  her face mid-song, eyes shut, mouth wide
+  30.70  1.05  L07c  big laugh: Mabel gets up and walks out of the kitchen (comic pluck)
+  31.75  1.13  L08a  fear: Mr. Hush under our lit window, horn up to the glass, notebook ready, a street lamp behind
+  32.88  1.20  L08b  his narrow eyes, pursed mouth
+  34.08  1.66  L08c  horn up, pencil ready over the notebook
+  35.74  1.78  L09a  Mr. Hush walks his street of identical tidy houses
+  37.52  1.32  L09b  a HUSH plaque on a gatepost
+  38.84  1.72  L09c  our house at the end of the street, its gatepost bare; he arrives and looks
+  40.56  1.18  L10a  he stamps FINE on a page at our gate, a thin smile
+  41.74  1.52  L10b  the list of fines unrolls across the kitchen table; the family stares
+  43.26  1.80  L10c  Mr. Hush under the town sign, chin up: he is the town
+  45.06  1.86  L11a  fear: under the table, the list reaches the floor
+  46.92  0.92  L11b  the last line of the list: HOUSE, circled in red
+  47.84  1.24  L11c  Dad's face, eyes wide, mouth open
+  49.08  1.68  L12a  Mouse at her school desk, her mouth small as she speaks
+  50.76  1.38  L12b  a classmate leans in to hear
+  52.14  1.32  L12c  the teacher leans closer and writes an A
+  53.46  1.32  L13a  the narrator in bed in the dark, eyes open, listening
+  54.78  1.20  L13b  fear: downstairs, the box plays alone on the kitchen table
+  55.98  0.88  L13c  the cylinder turning
+  56.86  1.16  L13d  the cylinder halts mid-turn (after note five)
+  58.02  1.38  L13e  the open box waits, its rim pulsing
+  59.40  0.98  L14a  her face, a small frown, remembering
+  60.38  1.32  L14b  closer, her lips move faintly
+  61.70  1.10  L15a  fear: chip FRIDAY; the family round the box in a circle of lamplight; Mr. Hush at the window behind
+  62.80  1.32  L15b  their tense faces
+  64.12  1.50  L15c  the horn pressed to the glass, his face
+  65.62  0.98  L15d  he licks his pencil, tongue out
+  66.60  0.88  L16a  fear: the lid opens; the slow notes begin
+  67.48  1.26  L16b  Dad holds a biscuit for Mabel; her eyes on it
+  68.74  1.08  L16c  laugh: the sister holds her breath, cheeks puffed, eyes wide
+  69.82  1.24  L16d  the brother holds his helmet with both hands
+  71.06  1.18  L17a  fear: the cylinder stops where it always does (the sixth note never comes); silence
+  72.24  1.26  L17b  his notebook: rows of tally marks, the pencil hovering one line short of HOUSE circled in red
+  73.50  0.98  L18a  she leans down to the box, eyes closed
+  74.48  0.92  L18b  close: her face at the lid, eyes closed; the hummed last three notes
+  75.40  0.94  L18c  the room silent round her and the box
+  76.34  1.26  L18d  Mabel, ears still: she did not hear
+  77.60  1.80  L19a  the lid closes by itself, the gold rim fades
+  79.40  1.48  L20a  laugh: Mr. Hush shakes his horn
+  80.88  0.74  L20b  he taps it, sour
+  81.62  1.76  L20c  the notebook: the pencil never reaches the last line
+  83.38  1.56  L20d  his sour face: you can't fine what you can't hear
+  84.94  1.40  L21a  warm: Mom in the kitchen doorway, tears, a hand on her chest
+  86.34  1.20  L21b  closer: her lips move with the last notes, tear
+  87.54  0.92  L21c  the narrator turns to her, surprised
+  88.46  1.16  L22a  sepia: the grandmother winds the box beside little Mom's bed in the same bedroom
+  89.62  1.00  L22b  sepia: the grandmother smiling as she winds
+  90.62  1.80  L22c  sepia: little Mom sings the end back, sleepy smile
+  92.42  1.42  L23a  TWIST: Mom in the doorway, open eyes
+  93.84  0.82  L23b  the same bedroom window then (sepia)
+  94.66  0.72  L23c  the same window now, matched
+  95.38  1.08  L23d  the first night: Mom hears the box and knows it, hand on chest, tear
+  96.46  1.09  L23e  warm reprise: she puts the box in the freezer (line 4 rewritten)
+  97.55  1.17  L23f  THE HOLD (1.17 s): Mom's face, tear, open eyes; the warm theme starts
+  98.72  1.02  L24a  Mom smiles through tears, a small shrug: she can't sing
+  99.74  1.14  L24b  sepia: young Mom hums over a crib in a small apartment
+ 100.88  1.60  L24c  sepia: her face close, eyes closed, humming
+ 102.48  1.52  L24d  the narrator understands
+ 104.00  1.22  L25a  laugh: Dad at the gate in daylight, arm up proudly toward the house
+ 105.22  1.18  L25b  Mom behind him, smiling: she chose it
+ 106.40  1.42  L26a  the box on the narrator's shelf in warm light
+ 107.82  1.90  L26b  SHARE MOMENT: Mom and the narrator side by side, hand in hand, humming
+ 109.72  1.34  L27a  Mom winds the box at the table, the narrator beside her
+ 111.06  1.20  L27b  the street lamp outside switches on to its night glow under the sign
+ 112.26  1.08  L27c  the narrator sings the end, Mom mouths along, hand in hand
+ 113.34  1.90  L28a  Mr. Hush still listening under our lit window
+ 115.24  1.20  L28b  his puzzled face, hearing nothing
+ 116.44  1.76  L28c  LOOP: frame 0's camera, table, box (lid rising again) and window with the horn; the lower third from "mouse"; the box starts its phrase again

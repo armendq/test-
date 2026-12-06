@@ -10,8 +10,8 @@ I=$(ffmpeg -hide_banner -i mix.wav -af loudnorm=I=-15:TP=-2.0:LRA=11:print_forma
 GAIN=$(python3 -c "print(round(-15.0 - ($I) + ${TRIM:-0.25}, 2))")
 AF="volume=${GAIN}dB,alimiter=level_in=1:level_out=1:limit=0.68:attack=2:release=40:asc=1:level=0"
 if [ "$2" = "audio" ]; then    # only the sound again, the encoded picture stays as it is
-  ffmpeg -v error -y -i final.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -af "$AF" -c:a aac -b:a 192k -ar 44100 -t 95.5 -movflags +faststart final_a.mp4 && mv final_a.mp4 final.mp4
+  ffmpeg -v error -y -i final.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -af "$AF" -c:a aac -b:a 192k -ar 44100 -t 118.2 -movflags +faststart final_a.mp4 && mv final_a.mp4 final.mp4
 else
-  ffmpeg -v error -y -i video.mp4 -i mix.wav -map 0:v -map 1:a -vf hqdn3d=1.2:1.2:5:5 -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p -r 30 -af "$AF" -c:a aac -b:a 192k -ar 44100 -t 95.5 -movflags +faststart final.mp4
+  ffmpeg -v error -y -i video.mp4 -i mix.wav -map 0:v -map 1:a -vf hqdn3d=1.2:1.2:5:5 -c:v libx264 -preset slow -crf $CRF -pix_fmt yuv420p -r 30 -af "$AF" -c:a aac -b:a 192k -ar 44100 -t 118.2 -movflags +faststart final.mp4
 fi
 echo "gain $GAIN dB"; ls -l final.mp4
