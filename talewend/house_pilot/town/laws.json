@@ -1,0 +1,7 @@
+{
+ "series": "YOU RUN THIS TOWN",
+ "note": "The law book (CONCEPT.md Y9). One entry per law. source is \"dog\" (Mabel, the mayor, picked: no eligible comment) or \"comment\" with platform and handle (a real comment, recorded in the private build doc). credit is the line on the sign. Every film reads this file: the law pole shows one sign per law in force.",
+ "laws": [
+  {"n": 1, "day": 1, "date": "2026-12-07", "text": "Everyone must carry a stick.", "sign": ["EVERYONE MUST", "CARRY A STICK"], "source": "dog", "credit": "by Mabel (the dog)", "in_force": true}
+ ]
+}

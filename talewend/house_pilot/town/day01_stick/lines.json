@@ -1,0 +1,72 @@
+[
+ {
+  "i": 1,
+  "text": "Day 1. Everyone must carry a stick.",
+  "who": "narrator",
+  "t0": 0.0,
+  "t1": 2.071
+ },
+ {
+  "i": 2,
+  "text": "This town lets the comments write its laws. No comments yet, so the dog went first.",
+  "who": "narrator",
+  "t0": 2.211,
+  "t1": 6.23
+ },
+ {
+  "i": 3,
+  "text": "The dog has spoken.",
+  "who": "chorus",
+  "t0": 6.65,
+  "t1": 8.435
+ },
+ {
+  "i": 4,
+  "text": "By breakfast, Dad could not fit through his own front door. He is still out there. Mom waved at Old Gus. Their sticks locked. They have been shaking hands, very politely, for three hours.",
+  "who": "narrator",
+  "t0": 8.635,
+  "t1": 17.071
+ },
+ {
+  "i": 5,
+  "text": "Mrs. Pell, the baker, claimed a baguette is a stick. Mr. Dill, the town clerk, filed it under bread.",
+  "who": "narrator",
+  "t0": 17.211,
+  "t1": 22.658
+ },
+ {
+  "i": 6,
+  "text": "Then the mayor did what dogs do. By noon, Mabel had fetched every stick in town. So Mr. Dill fined everyone. Pay by sunset. The fine is one stick.",
+  "who": "narrator",
+  "t0": 22.798,
+  "t1": 30.591
+ },
+ {
+  "i": 7,
+  "text": "Only the little sister stayed calm. She had one coin, and she had actually read the law.",
+  "who": "narrator",
+  "t0": 30.731,
+  "t1": 34.955
+ },
+ {
+  "i": 8,
+  "text": "A lollipop has a stick.",
+  "who": "narrator",
+  "t0": 35.175,
+  "t1": 36.642
+ },
+ {
+  "i": 9,
+  "text": "Mr. Dill checked the form. Then the lollipop. Then the form again. Approved. By sunset the whole town was legal. And very sticky.",
+  "who": "narrator",
+  "t0": 37.392,
+  "t1": 43.507
+ },
+ {
+  "i": 10,
+  "text": "Laws in force: one. Law 2 is yours.",
+  "who": "narrator",
+  "t0": 43.707,
+  "t1": 46.301
+ }
+]

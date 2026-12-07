@@ -1,0 +1,5 @@
+{"model": "eleven_v4", "narrator": "el:nPczCjzI2devNBz1zQrb", "narrator_name": "Brian (stock)", "direction": "[dry, serious news anchor, brisk]",
+ "set": {"stability": 0.5, "style": 0.15, "similarity": 0.8}, "tempo": 1.18, "inner": 0.13, "gap": 0.14,
+ "pause": {"2": 0.42, "3": 0.2, "7": 0.22, "8": 0.75, "9": 0.2}, "lead": 0.0, "tail": 0.3,
+ "chorus": {"voices": ["el:IKne3meq5aSn9XLyUdCD", "el:Xb7hH8MSUJpSbSDYk0k2", "el:pqHfZKP75CvOlQylNhV4", "el:pFZP5JQG7iQjIQuC4Bku"], "direction": "[flat, deadpan]", "set": {"stability": 0.9, "style": 0.0}, "gain": 1.05},
+ "audition": {"daniel": "el:onwK4e9ZLuTAKqWW03F9", "brian": "el:nPczCjzI2devNBz1zQrb", "george": "el:JBFqnCBsd6RMkjVDRZzb"}, "audition_tempo": [1.0, 1.12]}
