@@ -61,3 +61,13 @@ Unverified: a 13:28 English video "Hijacking to Escape Communism" (Qxir, 1.27M) 
 Other results over 500K in the lists are off the case (Berlin Wall explainers, North Korea, games).
 Openings and angles of the leading films, from titles only (captions refused): the Czech films tell it chronologically as "the most daring escape" from the planners' side. None is a Short, none opens on the handbrake, none turns on the passengers' choice.
 Our angle: open on the fight for the handbrake at the border line, make the brakes the mechanism, end on the choice the kidnapped passengers got. Verdict: build. Angle not taken by three or more results.
+
+## After gate 2 (2026-12-07)
+
+- Date: ChatGPT read the FRUS note as dating both the crossing and the return 13 September. The two records are not reconciled. The film follows the Czech record (11 September on the chip; teletypes of the night of 11 to 12 September) and the caption states both dates.
+- Cars: three in S1, four in S3. The film draws three; the caption says so. No archive photograph was read.
+- Frame 0: the sources give no gestures. The passenger's open palm stops short of the policeman; nobody touches anybody, no weapon is aimed. The doctor's signal is a drawn arc, no gesture (S1 says only that he gave a sign).
+- New chip for the shots on German soil: "near Selb, Bavaria · 11 Sep 1951" (claim 10: the stop about one kilometre past the border, the train then went on to Selb).
+- Line 8 gained "Nobody had asked the passengers." (claim 2). Lines 7, 10 and 11 were shortened; "along the tracks" (claim 11) stays in the picture and the caption.
+- The stationmaster at Aš is a figure of ours: no source describes anyone on the platform.
+- Final script: 146 words, numbers spoken: seventy-seven, thirty.

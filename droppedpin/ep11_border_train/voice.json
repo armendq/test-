@@ -1,0 +1,24 @@
+{
+ "tempo": 1.05,
+ "tempo_dialogue": 1.0,
+ "tail": 1.5,
+ "voices": {
+  "narrator": "el:N2lVS1w4EtoT3dr4eOWO",
+  "dialogue_m": "el:TX3LPaxmHKxFdv7VOQHJ",
+  "dialogue": "el:TX3LPaxmHKxFdv7VOQHJ"
+ },
+ "pause": {
+  "1": 0.3,
+  "2": 0.35,
+  "3": 0.35,
+  "4": 0.35,
+  "5": 0.25,
+  "6": 0.4,
+  "7": 0.4,
+  "8": 0.4,
+  "9": 0.45,
+  "10": 0.4,
+  "11": 0.4,
+  "12": 0.2
+ }
+}
