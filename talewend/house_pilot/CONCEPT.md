@@ -98,7 +98,7 @@ Y14. NEVER. Nothing from any other channel: no story, rule, name, line, chant, c
 Y15. TITLES. YouTube: the law's effect first, the day last, 60 characters or fewer ("Chairs Are Now Illegal in Our Town | Day 6"). Day 1: "This Town Lets the Comments Write Its Laws | Day 1". TikTok: the same, shorter. Caption: the law, the credit as on the sign, the Fiction line, "Law N+1: the top comment decides." Tags: the series tag thecommentshavespoken, animation, comedy.
 Y16. MEASURED (the daily review). Per Day at the first read and at 32 hours: comments per 1,000 views, law proposals among them, shares per 1,000 views, stayed, percentage viewed. Verdict after Day 3 (LEAD PLAN 19d).
 
-## TOWN STORIES (WITHDRAWN on 2026-12-07 at 11:50, before any film was built. Owner at 11:31: "you need to create a new wave ... you cannot copy others". The benchmark notes below stay as a record of craft. No build run writes a town story.)
+## TOWN STORIES (WITHDRAWN on 2026-12-07 at 11:38, before any film was built. Owner at 11:31: "you need to create a new wave ... you cannot copy others". The benchmark notes below stay as a record of craft. No build run writes a town story.)
 These rules replace F1 to F13 and F15 for every story from story 5 on. The hard rules stay (campfire level, fiction label, nothing from another channel) and so does F14 (the block cast). A build run that reads this section writes a town story, not a house story.
 
 What the benchmark shows (28 public posts from 2026-11-11 to 2026-12-05, ten films read in full on 2026-12-07; craft only, nothing of theirs is used):
