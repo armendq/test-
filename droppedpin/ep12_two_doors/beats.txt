@@ -1,0 +1,26 @@
+Odd Postcards episode 12: the courthouse with two doors (Leszno Street 53/55, Warsaw, 1940 to 1942). FINAL beats, keyed to the voice (58.01 s). Version 1 went to gate 2 (gate2_request.txt).
+
+HERO IMAGE (designed before the script): THE PASSAGE. Frame: a cut-away of the huge courthouse, people tiny under the stone. Light: pale daylight, shafts from tall windows across a long corridor. Scale: a man and a boy as small as the door handles against a corridor that runs out of sight. Camera: ONE continuous move, from the ghetto door along the whole corridor beside the two, out of the far door into an open street with no wall, then up over the roof, back to the walled district, and on to the view of both doors and the wall (35.15 to 51.81 s, no cut).
+
+GEOGRAPHY, the same in every shot: the ghetto on the RIGHT, the courthouse in the middle, the rest of the city on the LEFT. The building, the wall and the streets are a schematic miniature.
+
+0.00  L1  FRAME 0, daylight, in motion, no strip. The ghetto-side doorway from the side. Right of the door posts the Polish policeman (navy uniform), palm raised, no contact; behind him the brick wall with wire and one far figure. Left, inside, a young woman with a white armband, stopped. About 37 and 39 percent of the frame height. A dashed line on the threshold. Labels: COURTHOUSE on her side, WARSAW GHETTO on his. Chip: Leszno Street, Warsaw, 1940 to 1942. Tag: dramatized. 1.4 a ring on the threshold line. 2.5 a plate on the wall: sealed 16 Nov 1940.
+3.89  L2  The same two, closer. His line, speech ticks.
+6.55  L3  Closer on her, the policeman at the frame edge, her hand goes to the armband. Her line. Label: her own words, from her memoir (translated).
+9.33  L4  A minute earlier, the foot of a staircase inside: she fastens the armband. Label: the armband: ordered for all Jews since 1939. Her catkins lie in the corner, ringed. Label: she left her flowers in a corner: they would give her away (her memoir).
+12.45 L4  At "Through a courthouse" the camera draws back out to the monumental front. Label: the Courts, Leszno Street 53/55.
+14.03 L5  STAKES. The walled district from above: grey blocks, the brick wall, crowds in the street. Counter: about 400,000 people.
+19.14 L5  At "Leaving": a paper notice on the brick wall, ringed. Label: decree of 15 Oct 1941: death penalty for leaving the ghetto.
+21.87 L6  OBSTACLE. The door from the street: a queue with papers, armbands on, the two policemen. Labels: a Jewish policeman / a Polish policeman / entry only with a summons or a payment order (Gazeta Żydowska, 1941).
+25.44 L6  At "Both": two hands, a folded note passes. Label: "both of them were expecting a bribe" (a lawyer's account, Ringelblum Archive).
+28.38 L7  TURN. The corridor: tall windows, people from both sides meet, two embrace.
+31.02 L7  Close on a sleeve: the armband goes on. Label: (a historian's account).
+33.24 L7  A man slips his armband off, a hat goes on, he walks to a group.
+35.15 L8  HERO starts at the ghetto door: a man in a hat and a boy in a cap walk in past the two policemen. Chip: the Courts on Leszno Street, June 1941. The building opens as a cut-away, the camera travels the corridor with them through the light shafts. Label: a boy of 12, led by his father's friend.
+41.34 L9  TIME JUMP, same move: out of the far door into an open street with trees. Label: he survived the war, on forged papers. At "His father stays" the camera rises and looks back over the roof to the walled district. Label: his father stayed. Killed in August 1942. No figure stands for the father.
+46.16 L10 MECHANISM, same move: the building on the border from above, the wall as a red line, both doors lit. Labels: Leszno Street: the ghetto / a side street: outside the wall. NEVER-SEEN SHOT (ChatGPT's): two drawn routes through the same building, teal "she went in" from "border", yellow "he went out" from "door". Strip: "There is one entrance for Jews, another for Christians." (note in the Ringelblum Archive).
+51.81 L11 The frame-0 camera at the same door, TODAY: the wall is gone, trees and a street lamp, the traveler in the yellow raincoat stands where the woman stood. Chip: Warsaw, today. Label: today: the Regional Court in Warsaw. The postcard stamps in at 54.34 over "A court of law was the hole in it": Postcard from WARSAW / Courthouse: a door on each side / Leszno Street, 1941 / ODD POSTCARDS @oddpostcards, postmark WARSAW 1941. After the last word (56.56): NEXT POSTCARD TOMORROW · SUBSCRIBE. The film ends at 58.01.
+
+LOOP: the last picture is the frame-0 camera at the same door in today's light with nobody but the traveler; frame 0 puts the policeman and the woman back in that door.
+SHARE: the friend who is a lawyer. The picture to send: a courthouse corridor where an armband slides off and a hat goes on.
+TONE: the traveler appears in the present-day shot only. No emblem, no weapon, no violence on screen. Deaths in words only. The postcard says "Postcard from", not "Greetings from".

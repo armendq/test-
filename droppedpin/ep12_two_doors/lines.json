@@ -1,0 +1,79 @@
+[
+ {
+  "i": 1,
+  "text": "A policeman stops a young woman at the door into the Warsaw ghetto.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 3.713
+ },
+ {
+  "i": 2,
+  "text": "Are you by any chance Polish?",
+  "who": "dialogue_m",
+  "t0": 4.013,
+  "t1": 6.366
+ },
+ {
+  "i": 3,
+  "text": "Sometimes yes, sometimes no.",
+  "who": "dialogue_f",
+  "t0": 6.666,
+  "t1": 8.997
+ },
+ {
+  "i": 4,
+  "text": "She is Jewish, and she is slipping in. Through a courthouse.",
+  "who": "narrator",
+  "t0": 9.447,
+  "t1": 13.752
+ },
+ {
+  "i": 5,
+  "text": "German occupiers have sealed about four hundred thousand Jewish people behind that wall. Leaving soon becomes punishable by death.",
+  "who": "narrator",
+  "t0": 14.152,
+  "t1": 21.587
+ },
+ {
+  "i": 6,
+  "text": "At the door stand a Jewish policeman and a Polish one. Both, an eyewitness wrote, wanted bribes.",
+  "who": "narrator",
+  "t0": 21.987,
+  "t1": 28.096
+ },
+ {
+  "i": 7,
+  "text": "Inside, both sides meet in the corridors. Coming in, the armband goes on. Going out, it comes off.",
+  "who": "narrator",
+  "t0": 28.496,
+  "t1": 34.818
+ },
+ {
+  "i": 8,
+  "text": "One June, a man walks his friend's twelve-year-old son in through one door, and out through the other.",
+  "who": "narrator",
+  "t0": 35.268,
+  "t1": 40.937
+ },
+ {
+  "i": 9,
+  "text": "The boy survives the war. His father stays, and is killed the next summer.",
+  "who": "narrator",
+  "t0": 41.337,
+  "t1": 45.775
+ },
+ {
+  "i": 10,
+  "text": "The courthouse stood on the border and served the whole city. So it kept a door on each side.",
+  "who": "narrator",
+  "t0": 46.275,
+  "t1": 51.484
+ },
+ {
+  "i": 11,
+  "text": "The occupiers' law built that wall. A court of law was the hole in it.",
+  "who": "narrator",
+  "t0": 51.934,
+  "t1": 56.559
+ }
+]
