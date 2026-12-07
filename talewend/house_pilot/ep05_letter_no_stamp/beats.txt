@@ -1,0 +1,108 @@
+# beats.txt: every picture of story 5 with its start, its length and what it shows. Fear and laugh beats marked. LOOP: the last picture (L32e) ends in frame 0's framing and poses; the letter starts its slide as the replay begins.
+   0.00  1.30  L01a  FRAME 0 (stake): the bright kitchen by day, the narrator and her little sister behind the table, faces to the camera, mouths open; the letter with a gold rim slides by itself across the table toward them; headline NO STAMP? READ OUT LOUD., chip FICTION; the series phrase
+   1.30  1.61  L01b  closer on the same two faces, the letter still sliding to their hands
+   2.91  1.55  L02a  the narrator lifts the letter between the two faces: the flap side, a red seal
+   4.46  1.64  L02b  she turns it: To the girl in the upstairs window, an empty dashed stamp corner
+   6.10  0.76  L02c  fear: the narrator at the upstairs window, seen from outside (old pencil height marks on the frame)
+   6.86  1.04  L03a  the post office steps on Saturday: Mrs. Pry on the landing with a letter in her tongs, the town on folding chairs, the TOWN RULE sign on the wall
+   7.90  0.94  L03b  Mrs. Pry close, smug, a letter in the tongs
+   8.84  1.28  L03c  the sign: TOWN RULE / LETTERS WITH NO STAMP WILL BE READ ALOUD
+  10.12  1.06  L03d  laugh: townspeople arrive carrying folding chairs
+  11.18  1.26  L04a  Mrs. Pry reads with relish
+  12.44  1.35  L04b  laugh: the mayor (chain of office) shrinks in his chair, the town laughs around him
+  13.79  1.39  L05a  laugh: Dad, tongue out, presses stamps on an envelope at the table
+  15.18  1.00  L05b  close: three red stamps in a row
+  16.18  1.44  L05c  laugh: the brother, flat face, holds up his lunchbox: the note in the lid carries three stamps
+  17.62  1.10  L06a  the little sister grins, a purple crayon in her fist
+  18.72  0.72  L06b  close: her laugh, the crayon raised
+  19.44  1.38  L06c  she walks along the wall, her face to us, a purple line trailing behind her
+  20.82  0.74  L06d  laugh: the wall: a crayon dog, a heart, a sun, a flower
+  21.56  0.80  L06e  laugh: the fridge: a crayon dog and a heart
+  22.36  0.96  L06f  laugh: Dad asleep with crayon glasses drawn on his face
+  23.32  1.04  L07a  the house at night, one window lit
+  24.36  1.56  L07b  the keeping shelves: a key, marbles, a boat, a top, spectacles
+  25.92  1.02  L07c  fear: after midnight the kept things stir, gold rims
+  26.94  1.40  L07d  fear: the letter slides along the dark hall floor by itself, glowing
+  28.34  1.00  L08a  fear: the narrator sits up in bed, the letter glowing at the foot of her bed
+  29.34  0.98  L08b  it climbs onto her pillow, her wide eyes
+  30.32  1.34  L08c  the plant: Mom at that upstairs window, seen from outside, her hand on the frame with the old pencil marks
+  31.66  1.02  L08d  the narrator pulls at the flap: it will not open
+  32.68  1.04  L08e  laugh: the brother with scissors, the letter untouched
+  33.72  1.13  L08f  laugh: Dad bites the letter
+  34.85  1.05  L09a  the brother holds the letter out to the narrator, smirking
+  35.90  0.62  L09b  laugh: the narrator's horrified face
+  36.52  1.41  L09c  laugh: the brother holds it away like something catching
+  37.93  1.25  L10a  seen from inside the freezer: Mom puts the letter in
+  39.18  0.92  L10b  laugh: the letter slides back out under the freezer door and drops to the floor
+  40.10  0.94  L10c  laugh: the stiff, frosted letter stands on the floor, Mabel sniffs it
+  41.04  0.98  L11a  Mabel carries the letter in her mouth
+  42.02  0.60  L11b  she brings it to Dad in his chair
+  42.62  1.04  L11c  laugh: Dad's face, eyes shut tight, pretending
+  43.66  0.69  L11d  Mabel with the letter at his knee, Dad snores
+  44.35  1.63  L12a  fear: our front door from the hall, the mail slot lifts
+  45.98  0.88  L12b  fear: two eyes with glasses in the slot
+  46.86  1.13  L12c  fear: the narrator with the letter and her sister in the hall, the eyes in the slot behind them
+  47.99  0.97  L13a  fear: Mrs. Pry close, a hand raised: the threat
+  48.96  1.12  L13b  the family huddled in the hall around the letter
+  50.08  1.06  L13c  laugh: the brother on the stairs hides his report card (a D)
+  51.14  1.62  L14a  Mrs. Pry at the STAMPS counter with a sheet of stamps
+  52.76  0.78  L14b  Dad and the narrator at the counter, seen from inside: hopeful, then worried
+  53.54  0.79  L14c  laugh: the SOLD OUT sign flips down over the counter, her small smile
+  54.33  0.87  L15a  fear: the post office steps, the town on chairs, the family waiting, Mrs. Pry at the door
+  55.20  1.00  L15b  townspeople grinning in their chairs
+  56.20  0.90  L15c  the narrator climbs the steps toward us, the letter at her chest, the town behind her
+  57.10  0.85  L15d  her set face, the letter in both hands
+  57.95  1.09  L16a  fear: Mrs. Pry takes the letter in her tongs, the narrator beside her
+  59.04  0.84  L16b  she raises it high
+  59.88  1.42  L16c  fear: Mrs. Pry sings No stamp, eyes shut with glee, the letter up in the tongs
+  61.30  0.83  L16d  she stops: her eyes open wide at the address side
+  62.13  1.69  L17a  THE WIN: the letter's corner, a small purple stamp, push in
+  63.82  0.98  L17b  close: a wobbly purple crayon stamp with a dog's face
+  64.80  0.98  L17c  laugh: Mabel's face, the same face
+  65.78  1.50  L18a  night, the bedroom: the little sister draws the stamp on the letter by lamplight
+  67.28  1.15  L18b  her face over the letter, the crayon in her hand
+  68.43  1.17  L19a  Mrs. Pry points the tongs at the stamp, the narrator beside her
+  69.60  0.84  L19b  Mrs. Pry's stern face
+  70.44  1.40  L19c  the little sister on the landing, arms folded, in front of Mrs. Pry
+  71.84  1.22  L19d  laugh: the sister close, arms folded, a small tongue: I licked it
+  73.06  1.60  L20a  Mrs. Pry turns from her lectern to the TOWN RULE sign
+  74.66  1.06  L20b  the sign close: NO STAMP
+  75.72  0.66  L20c  laugh: Mrs. Pry's face falls
+  76.38  0.82  L20d  the town cheers from the chairs, arms up
+  77.20  1.22  L21a  the family on the landing, Mrs. Pry holds the letter out in the tongs
+  78.42  0.84  L21b  the letter glows in her tongs
+  79.26  1.36  L21c  it flies out of the tongs, over the brother, the narrator and the sister
+  80.62  0.78  L21d  the narrator reaches up, it passes over her
+  81.40  0.95  L21e  it lands in Mom's hands, Dad behind her
+  82.35  1.27  L22a  TWIST opens: in Mom's hands the flap opens by itself, a folded note rises
+  83.61  1.45  L23a  Mom's face, a tear, the letter at her chest
+  85.06  1.35  L23b  memory (sepia): a small girl at the same upstairs window, waving
+  86.41  1.67  L24a  the family around Mom, she unfolds the note
+  88.08  1.18  L24b  the note in a boy's handwriting: Will you sit with me at lunch? YES and NO boxes
+  89.26  1.04  L24c  closer on the two empty boxes
+  90.30  1.22  L25a  behind the family, Dad goes red
+  91.52  0.80  L25b  Dad bright red, close
+  92.32  1.31  L25c  Dad to Mom: You never answered; her tearful eye at the edge
+  93.63  1.07  L25d  THE HOLD: Mom and Dad look at each other, the note in her hands; the warm theme starts
+  94.70  0.70  L26a  memory (sepia): a boy of ten at a garden gate, the letter in his hands
+  95.40  1.30  L26b  his worried face, the letter with its empty stamp corner
+  96.70  1.42  L26c  our mail slot long ago: the letter comes through
+  98.12  0.94  L26d  it lies on the hall floor at the foot of the stairs, a gold glow: the house keeps it
+  99.06  1.74  L27a  rewrite of line 8: Dad biting the letter again
+ 100.80  1.48  L27b  closer: his guilty eyes over the letter
+ 102.28  0.93  L27c  Mabel sits with the letter in her mouth
+ 103.21  1.27  L28a  Mom takes the purple crayon from the little sister
+ 104.48  1.00  L28b  the note: a purple tick in the YES box
+ 105.48  1.86  L29a  Mom holds the ticked note out to Dad, he takes it, tears
+ 107.34  1.39  L29b  memory (sepia): the boy at the gate waves up at the window
+ 108.73  0.77  L30a  SHARE MOMENT: Mom's hand slips into Dad's
+ 109.50  0.96  L30b  Mom and Dad side by side, tears and smiles
+ 110.46  0.90  L30c  the whole family laughing on the steps, Mabel in front
+ 111.36  1.42  L31a  townspeople line up at a desk where the little sister draws crayon stamps
+ 112.78  1.12  L31b  letters on the desk, each with a crayon stamp
+ 113.90  1.54  L31c  laugh: Mrs. Pry sits with her tongs idle on her lap, sour
+ 115.44  1.10  L32a  Dad at the kitchen table writes with his tongue out
+ 116.54  1.26  L32b  the little sister stamps his envelope with her crayon
+ 117.80  0.84  L32c  Mom at the upstairs window, waving down
+ 118.64  0.70  L32d  close: three crayon Mabel stamps
+ 119.34  1.76  L32e  LOOP: the two sisters at the table as in frame 0, the letter sliding toward them; lower third THE HOUSE THAT KEEPS THINGS / a Talewend story / NEXT: THE UMBRELLA THAT RAINS INSIDE / FOLLOW / FICTION; the series phrase
