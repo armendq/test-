@@ -1,6 +1,6 @@
 # You Run This Town, Day 1: LAW 1, "Everyone must carry a stick." by Mabel (the dog)
 
-Series YOU RUN THIS TOWN on the channel Crowdstoon (root STATE.md LEAD PLAN 19 and 21, CONCEPT.md Y1 to Y16). Fiction: an invented town with no name. Built on 2026-12-07 from 13:38 to 15:00 Prague by the task "You Run This Town: daily", for 2026-12-07 18:00 Europe/Budapest. No cut went to the owner (order of 2026-12-05).
+Series YOU RUN THIS TOWN on the channel Crowdstoon (root STATE.md LEAD PLAN 19 and 21, CONCEPT.md Y1 to Y16). Fiction: an invented town with no name. Built, hosted and scheduled on 2026-12-07 from 13:38 to 15:05 Prague by the task "You Run This Town: daily", for 2026-12-07 18:00 Europe/Budapest. No cut went to the owner (order of 2026-12-05).
 
 Hosted file: `media/yrtt_day01_stick.mp4` on the media branch (commit 374b097). 47.60 s, 1080x1920, 30 fps, 1,428 frames, H.264 + AAC stereo 44.1 kHz, 26,726,991 bytes.
 sha256 `e5ffe5d4483c5829a31fea041627a6195ee1d7c039bbacd5990e5bbfb39aa732`
@@ -96,7 +96,7 @@ Campfire level. Nobody is hit or hurt: two sticks tangle, a branch bumps a door 
 - YouTube title (49 characters): This Town Lets the Comments Write Its Laws | Day 1. Short, public, not made for kids, category ENTERTAINMENT. Tags: you run this town, top comment decides, animation, comedy, animated story.
 - TikTok title (39 characters): Comments Write This Town's Laws | Day 1
 - Caption: "Law 1: Everyone must carry a stick. / By Mabel (the dog). Nobody had commented yet, so the dog went first. / Fiction: an invented town. / Law 2: the top comment decides. / #yourunthistown #animation #comedy"
-- Scheduling state at the end of this run (15:05 Prague): HOSTED, NOT SCHEDULED. The brand slot the task names was no longer there; this run posts nowhere else, so the chat session schedules. Details and identifiers: the private build doc of the Posting project, never here.
+- Scheduling state at the end of this run (15:05 Prague): SCHEDULED for 2026-12-07 18:00 Europe/Budapest on the Crowdstoon brand (root STATE.md read-first line CROWDSTOON and the HOME line of CONCEPT.md), on Instagram (Reel), TikTok and YouTube (Short), the three networks that carry the new accounts. Facebook and Threads are connected in that brand and got no post: they are not on the route. Metricool's copy of the media downloaded with the same sha256. One post in the 17:30 to 18:30 window. Not published at the time of writing. Identifiers: the private build doc of the Posting project, never here.
 
 ## What this run could not judge
 - How it sounds. Voice, chorus, knocks and bed were measured, never heard.
