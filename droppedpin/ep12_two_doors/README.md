@@ -2,7 +2,7 @@
 
 Leszno Street 53/55, Warsaw, 1940 to 1942. Scenario OP-E4. Built by the 20:47 run of 2026-12-07 for the 03:30 slot of 2026-12-08 (the default film of lab night 2; the 01:00 film carries the lab narrator). File: media/odd_postcards_ep12_two_doors.mp4 on the media branch. Title: The Courthouse With a Door Into the Ghetto.
 
-LAST LESSON AND WHAT THIS FILM DOES (LEAD PLAN 8): the last film with a retention read lost most viewers at its first cut away from the people, a few seconds in. Here the same two people stay in the frame, closer, through two cuts to 9.3 s, the fourth shot is still the woman, and the first wide view comes at 12.45 s.
+LAST LESSON AND WHAT THIS FILM DOES (LEAD PLAN 8): the last film with a retention read (St Kilda) lost most of its viewers at its first cut, a few seconds in, where the picture turned from the act to set-up (a track along a row of men with labels and a count). Here the same two people stay in the frame, closer, through two cuts to 9.3 s, a documented exchange carries seconds 4 to 9, the fourth shot is still the woman, and the first wide view comes at 12.45 s.
 
 ## What is in the film
 - 58.03 s, 1080x1920, 30 fps, 1,741 frames, H.264 yuv420p and AAC 48 kHz stereo, encoded once at crf 19 preset slow.
