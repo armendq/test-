@@ -438,7 +438,7 @@ export function frame(t) {
   let i = 0; while (i + 1 < SHOTS.length && t >= SHOTS[i + 1][0]) i++;
   SHOTS[i][1](t);
   let fl = 0; for (const [c] of SHOTS) if (c > 0 && t >= c && t < c + 0.08) fl = Math.max(fl, (1 - (t - c) / 0.08) * 0.14);
-  finish(t, { flash: fl, caps: t < END, overlay: () => { if (t < L0(2)) headline(t); masthead(t); endCard(t); } });
+  finish(t, { flash: fl, caps: t < END, overlay: () => { masthead(t); endCard(t); }   /* LEAD PLAN 16 and 17 (2026-12-07): no headline card on frame 0 */ });
   window.missing = [...MISSING];
 }
 window.frame = frame; window.DUR = DUR; window.ready = true;

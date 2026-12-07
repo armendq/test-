@@ -43,3 +43,5 @@ Do not commit node_modules, part1 to part3.mp4, video.mp4, bed.wav, mix.wav, voi
 - Toggling `material.transparent` at run time needs `needsUpdate = true`.
 - A far ground plane with fog fills the lower third of a sky shot and gives the height.
 - Check the length of every sub-shot against its stamp: the first render cut away 0.13 s after CHECKED landed.
+
+Update 2026-12-07 02:28 (chat session, root STATE.md LEAD PLAN 16 and 17i): v2 opening without the frame-0 hook card. film.js no longer calls headline(t) in the overlay (the in-picture labels NO PARACHUTE and HOOK: READY TO CATCH IT stay). Only 0 to 4.4 s (frames 0 to 131) were re-rendered, then spliced onto the hosted film from frame 132, crf 21, the original audio copied (-15.2 LUFS, 60.47 s, 1814 frames, 20.3 MB). Hosted as media/faultframe_ep07_genesis_2004_v2.mp4 and swapped into the same Metricool post (2026-12-08 02:30).

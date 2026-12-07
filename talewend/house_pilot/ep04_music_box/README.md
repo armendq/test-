@@ -98,3 +98,5 @@ Campfire level. No child harmed or in danger on screen. Mr. Hush never touches a
 3. Stills: `python3 render.py sheet <name> t1 t2 ...`; positions: `python3 render.py probe t1 ...`; box share: `python3 render.py span 0`.
 4. Full render in ten foreground parts of 12 s, two at a time (about 4 to 6 minutes a pair): `python3 render.py full 0 12 part01.mp4` ... `108 118.2 part10.mp4`, then `ffmpeg -f concat -safe 0 -i parts.txt -c copy video.mp4` (3,546 frames).
 5. `python3 audio.py`, `TRIM=0.2 sh mux.sh 26`, `python3 checks.py final.mp4`, `python3 sheets.py final.mp4 cs 2`.
+
+Update 2026-12-07 02:25 (chat session, root STATE.md LEAD PLAN 16 and 17i, CONCEPT.md F15): v2 opening without the headline EVERY NOTE / COSTS A DOLLAR. film.js line 30 keeps the FICTION chip with its fade. Only 0 to 1.77 s (frames 0 to 52, shot L01a) were re-rendered, then spliced onto the hosted film from frame 53 (the cut to L01b), hqdn3d and crf 25, the original audio copied (-14.9 LUFS, 118.2 s, 3546 frames, 46.5 MB). Hosted as media/talewend_house_ep04_music_box_v2.mp4 and swapped into the same Metricool post (2026-12-08 03:30).
