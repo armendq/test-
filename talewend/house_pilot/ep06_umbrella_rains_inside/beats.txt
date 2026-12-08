@@ -1,0 +1,92 @@
+# beats.txt: every picture of story 6 with its start, its length and what it shows. Fear, laugh, plant and twist beats marked. LOOP: the last picture (L35d) ends in frame 0's framing and pose; the rain keeps falling as the replay begins.
+   0.00  1.36  L01a  FRAME 0 (stake): the narrator close in the sunny kitchen, both hands on a big red-and-cream umbrella, rain falling INSIDE it onto her face, drops down her cheeks like tears, eyes wide, mouth open; card NO CRYING / IN PUBLIC., chip FICTION; the series phrase
+   1.36  1.47  L01b  closer on the same face: water running down her cheeks, a blink
+   2.83  1.67  L02a  wide kitchen after second 2: the rain only under the umbrella, a puddle, Mabel looking up
+   4.50  1.16  L02b  up into the canopy: the rain falls at us, her face below
+   5.66  1.46  L03a  the house at night, one window lit
+   7.12  1.50  L03b  the keeping shelves
+   8.62  0.94  L03c  the kept things stir
+   9.56  1.43  L03d  fear: the closed umbrella hops along the upstairs hall, gold rim
+  10.99  1.85  L04a  Mr. Gleam in the square, grin, waving, the crowd smiling hard
+  12.84  1.02  L04b  his smile ruler at a neighbour's face
+  13.86  1.26  L04c  laugh: the ruler against her forced grin
+  15.12  1.02  L05a  the Frown Board: TOWN RULE NO CRYING IN PUBLIC, names and marks
+  16.14  1.08  L05b  he chalks a mark
+  17.22  1.71  L05c  a family with suitcases walks out past GOODBYE, Mr. Gleam waves
+  18.93  1.03  L06a  the narrator among moving boxes by the stairs
+  19.96  1.59  L06b  her set face
+  21.55  1.39  L07a  the brother, the name Drip
+  22.94  1.30  L07b  he sobs
+  24.24  0.68  L07c  laugh: crying over a puppy in his arms
+  24.92  0.66  L07d  laugh: crying at a sunset
+  25.58  0.51  L07e  laugh: crying into his soup
+  26.09  1.61  L08a  the board: DRIP and two marks, the ruler taps it
+  27.69  1.73  L09a  the carved D on the handle
+  29.42  0.80  L09b  the brother takes the umbrella
+  30.22  1.28  L09c  laugh: he points at himself, D for Drip
+  31.50  1.88  L10a  fear: midnight, the closed umbrella hops down the stairs
+  33.38  1.62  L10b  it opens over Dad asleep in his armchair, rain on his face
+  35.00  0.88  L11a  laugh: Dad "sneezes"
+  35.88  1.06  L11b  laugh: Dad drops into the other armchair, the umbrella follows
+  36.94  1.47  L11c  Dad with a tissue, wet eyes: allergies
+  38.41  1.88  L12a  Mom puts the folded umbrella in the freezer (seen from inside)
+  40.28  0.68  L12b  laugh: inside the freezer the little open umbrella snows on the cookie tin
+  40.96  1.76  L13a  laugh: the sister in a pink swimming cap and goggles swims under the rain
+  42.72  1.19  L13b  laugh: Mabel with her tongue out under the drops
+  43.91  1.69  L14a  the brother on his bed with a tablet under the raining umbrella
+  45.60  1.00  L14b  his wet face, smiling and crying
+  46.60  1.76  L14c  plant: Dad gets up and leaves, tears in his eyes
+  48.36  1.80  L15a  fear: three knocks, the door opens on Mr. Gleam
+  50.16  0.92  L15b  he cups his ear: dripping
+  51.08  1.00  L16a  the ruler in the puddle
+  52.08  1.18  L16b  the ruler at the brother's cheek
+  53.26  1.50  L16c  laugh: Mr. Gleam, "Damp. Very damp."
+  54.76  1.12  L17a  SMILE DAY: the square, the banner, the town
+  55.88  1.10  L17b  the town grinning hard (pan)
+  56.98  0.94  L17c  the ruler at the baker's grin
+  57.91  1.05  L18a  laugh: the family practising grins at the table
+  58.96  1.04  L18b  laugh: Dad's strained grin
+  60.00  1.24  L18c  laugh: Mabel's huge grin
+  61.24  1.38  L19a  the narrator packs the umbrella in her backpack
+  62.62  1.01  L19b  her sly look, the D handle sticking out
+  63.63  1.05  L20a  Saturday: the family arrives in the square
+  64.68  1.18  L20b  the puppy parade with bows, the brother watching
+  65.86  1.68  L21a  fear: the brother's chin wobbles
+  67.54  1.36  L21b  fear: Mr. Gleam raises his ruler and comes
+  68.90  0.90  L22a  laugh: Mom's joke
+  69.80  1.60  L22b  laugh: the sister's silliest face
+  71.40  1.00  L22c  laugh: Mabel licks his ear
+  72.41  1.30  L23a  the narrator throws the umbrella open over him
+  73.70  0.94  L23b  it pours on the brother and Dad behind him
+  74.64  1.17  L23c  the tear rolls in the rain
+  75.81  1.76  L24a  the brother soaked, forcing a smile: "Rain. Just rain."
+  77.56  1.46  L25a  fear: Mr. Gleam leans in beside him
+  79.02  1.73  L25b  fear: "Rain doesn't sniff."
+  80.75  1.45  L26a  the brother's eyes turn
+  82.20  1.75  L26b  twist: Dad right behind him, soaked, the D handle above
+  83.95  1.51  L27a  "Allergies," Dad smiles
+  85.46  0.68  L27b  he shakes his head
+  86.14  1.15  L27c  "No. I'm crying."
+  87.29  1.21  L27d  THE HOLD: the brother and Dad together under the rain, Dad smiling through his tears
+  88.50  1.26  L28a  twist: Dad's hand closes on the D
+  89.76  1.39  L28b  moving day: the umbrella slides away under the stairs
+  91.16  0.91  L29a  sepia: a boy under the same umbrella, crying in the rain inside it
+  92.06  1.27  L29b  sepia: the old board, DRIP and one mark
+  93.33  0.99  L30a  sepia: the boy walks under the open umbrella on a sunny day
+  94.32  1.14  L30b  sepia: he smiles at a passer-by through the rain
+  95.46  1.60  L30c  Dad at the window at sunset with a tissue
+  97.06  0.96  L30d  Dad over his soup, wet eyes
+  98.02  1.14  L31a  Mr. Gleam chalks DAD on the board
+  99.16  1.20  L31b  the board: DRIP, DAD
+ 100.36  1.36  L32a  the baker writes her own name
+ 101.72  0.68  L32b  the board: BAKER under DAD
+ 102.40  0.74  L32c  the mayor writes his, crying and smiling
+ 103.14  1.68  L32d  the full board at sunset
+ 104.82  1.82  L33a  Mr. Gleam's chin wobbles
+ 106.64  1.38  L33b  he writes MR. GLEAM last
+ 108.02  1.26  L33c  laugh: he wipes out NO CRYING IN PUBLIC, the town cheers
+ 109.28  1.69  L34a  share moment: the family and Mr. Gleam under one umbrella at sunset, laughing and crying
+ 110.97  1.13  L35a  Sunday: Dad and the brother under the raining umbrella with soup and a sad movie
+ 112.10  0.86  L35b  closer: both crying and laughing
+ 112.96  1.60  L35c  the soup, the tablet, both laughing
+ 114.56  1.74  L35d  THE LAST PICTURE: the narrator under the umbrella in front of the table; the camera settles into frame 0's place (loop); lower third NEXT: A NEW TALE
