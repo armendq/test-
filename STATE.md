@@ -2,7 +2,7 @@
 
 Updated by every run. Newest facts win.
 
-MODEL OF SCHEDULED TASKS (owner order of 2026-12-06 13:07, "now you can change the model to fable 5.2"; it replaces the order of 2026-12-05 03:20 for Opus 5.5): every scheduled task runs on claude-fable-5-2. Changed at 13:08 by the chat session: the daily review, the Talewend house story daily task, both Odd Postcards tasks, the sprint task and the one-off block-figure kit build. Every NEW one-off build task gets claude-fable-5-2 (check the model in the create_trigger result, set it with update_trigger if it differs). Wake-ups bound to the chat session keep the session's own model. Report a task on any other model, change a model only on the owner's word.
+MODEL OF SCHEDULED TASKS (owner order of 2026-12-08 10:51, "change the model to ops in all tasks"; it replaces the order of 2026-12-06 13:07 for Fable 5.2): every scheduled task runs on claude-opus-5-5. Changed at 10:53 by the chat session: You Run This Town daily, Talewend house story daily, both Odd Postcards tasks, the sprint task and the daily review (its prompt also names Crowdstoon in place of Fault Frame). Every NEW one-off or recurring task gets model claude-opus-5-5. A model change needs an explicit owner order.
 
 EVERY BUILD RUN, READ FIRST (daily review, LEAD PLAN 17b, updated 2026-12-08): the TODAY line under LEAD PLAN point 17 below says what each fire of the day builds (12:38 and 16:38 sprint for CutSignal HQ, 13:13 and 20:47 Odd Postcards, 13:37 You Run This Town on Crowdstoon, 15:07 Talewend) and wins over the task prompt. Fault Frame is off (point 20): the 16:38 sprint fire builds only what the TODAY line orders for it.
 
