@@ -1,4 +1,6 @@
 # Odd Postcards: cards OP-F1 to OP-F8 (8 Dec 2026, round 6, 26e shape)
+
+GATE 1 RESULT (20:47 run of 2026-12-08): reviewed by both, merged order F3, F2, F5, F1 (both "Agreed"); F4 and F6 fix needed; F8 killed; F7 withheld, not reviewed. Scores and agreed changes in droppedpin/STATE.md, Scenario bank, Round 6. OP-F3 used in episode 14.
 Shape 26e: one real person's one surprising act, a kind, just or witty turn, frame 0 in daylight with the person in the act, one turn, 40 to 50 s (100 to 130 words), at most 3 numbers spoken. Line-with-two-sides cards first. Copy check = yt-dlp "ytsearch20:<phrase>", counted on the case only (videos over 500K / results of 60 s or less). Every URL below was read in this run unless marked "not read". Nobody is named or shown in likeness on screen.
 
 Era mix: 629 (F1), 1830s to 1850s (F5), 1871 (F4), 1938 (F2), 1940 (F7, the only 1939 to 1945 card), 1971 (F6), 1989 (F3, the only Cold War card), 1808 to 1817 (F8). Continents: Asia (F1, F8), Europe (F2, F3, F4, F7), North America (F5, F6). Settings: desert frontier, river border, Alpine-Jura snow, a field gate, a river town, a beach, a harbour island.
