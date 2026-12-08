@@ -1,0 +1,17 @@
+1. length 39.20 s (38 to 45, TODAY line of 2026-12-08) PASS | 1080x1920 | 30/1 fps | 1176 frames | audio present | 21.9 MB (under 60) | sha256 3968deefbe3523fd90fff3ceaef880ab6a838dcfbc8f775e5e749ebb40b027bd
+2. loudness -15.05 LUFS integrated (-15) | true peak -3.14 dBTP (under -1.5)
+3. words 131 (the TODAY line sets the length, the pace sets the words) | 3.34 words a second (3.3 to 3.7) PASS
+4. first sound of the voice at 0.007 s (inside 0.15) PASS | speech gaps over 0.6 s (start, length): [(np.float64(24.44), np.float64(0.72))] | allowed: the one beat after the line of the day
+5. pictures: 22 shots | mean 1.78 s (1.7 to 2.8) PASS | longest ('S10', 2.78) | shortest ('S04', 1.07)
+5. cuts seen by scene detection: 21 | list cuts the detector did not see: []
+6. black frames (d=0.1, pix_th=0.06): 0
+6. black frames (d=0.1, pix_th=0.10): 0
+6. frozen frames (default): 0
+6. frozen frames (-60 dB over 0.5 s): 0
+6. frozen frames (-50 dB over 0.4 s): 0
+7. caption words 131 against script 131: all equal | one word per caption | shown as the one large line instead of captions: A dead bulb still counts (5 words, 6 or fewer)
+8. Whisper small.en on the final file: heard 131 words, script 131 | differences: 0
+8. first word 'day' starts at 0.00 s | the bulletin line ('... their pocket') ends at 2.20 s (by 3.0) PASS | chorus heard: the comments have spoken at 6.06 s
+9. the two knocks: 5.70 s -13.7 dB and 6.00 s -13.0 dB | just before them -35.2 dB | between them -37.3 dB
+10. loop: the last frame against frame 0: mean difference 6.35 of 255 | pixels differing by more than 40: 4.72 %
+11. law book: LAW 2 'Everyone keeps a lightbulb in their pocket.' source comment credit 'by @Dragonithic' | bulletin line carries the law: True | POST.md carries the sign: True | chorus says the comments: True | 'dog has spoken' in the script: False | source 'comment' youtube @Dragonithic | 'comments have spoken' in the script: True | laws in force: 2
