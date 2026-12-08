@@ -1,0 +1,11 @@
+{
+  "name": "crowdstoon-league-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THE LEAGUE race kit: deterministic physics run, recorder, renderer, sound and mux (crowdstoon/league/CONCEPT.md).",
+  "dependencies": {
+    "@dimforge/rapier3d-deterministic-compat": "0.21.0",
+    "three": "0.170.0"
+  }
+}

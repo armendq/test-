@@ -1,0 +1,14 @@
+{
+  "series": "THE LEAGUE (Crowdstoon)",
+  "race": 0,
+  "note": "Race 0 is the kit test. Never posted, never in the live standings.",
+  "street": { "length": 55, "lanes": 6, "laneWidth": 1.05 },
+  "obstacles": [
+    { "slot": 1, "type": "wet", "since": 0, "source": { "kind": "dog" } },
+    { "slot": 2, "type": "crates", "since": 0, "source": { "kind": "dog" } },
+    { "slot": 3, "type": "sheep", "since": 0, "source": { "kind": "dog" } },
+    { "slot": 4, "type": "hedges", "since": 0, "source": { "kind": "dog" }, "params": { "gap": 2.4, "at": 0 } },
+    { "slot": 5, "type": "bump", "since": 0, "source": { "kind": "dog" } }
+  ],
+  "rules": []
+}

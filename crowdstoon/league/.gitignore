@@ -1,0 +1,11 @@
+# never committed: media, recordings, film data, renders, node modules (the recording sha256 sits in each race's result.json)
+node_modules/
+*.mp4
+*.wav
+*.jpg
+*.png
+*.log
+rec.json
+film_data.json
+parts.txt
+races/_preview/

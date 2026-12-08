@@ -1,0 +1,12 @@
+{
+  "series": "THE LEAGUE (Crowdstoon)",
+  "race": 1,
+  "note": "Race 1 course, prepared by the kit build of 2026-12-08 under CONCEPT.md L5 (no race has comments yet, so Mabel the dog picks the first set). The race 1 build run checks it (dry, balance), fixes the date, commits, and runs ONCE.",
+  "street": { "length": 55, "lanes": 6, "laneWidth": 1.05 },
+  "obstacles": [
+    { "slot": 1, "type": "wet", "since": 1, "source": { "kind": "dog" } },
+    { "slot": 2, "type": "crates", "since": 1, "source": { "kind": "dog" } },
+    { "slot": 3, "type": "sheep", "since": 1, "source": { "kind": "dog" } }
+  ],
+  "rules": []
+}

@@ -1,0 +1,11 @@
+1. length 18.13 s (15 to 25) PASS | 1080x1920 PASS | 30/1 fps PASS | 544 frames | audio present 44100 Hz 2 ch | 23.24 MB (under 60) | sha256 81de609988e3384b11408991cc2dc442dce8a5151eb091de5945b5d88e0108a5
+2. loudness -15.15 LUFS integrated (-15 +/- 1) PASS | true peak -2.50 dBTP (under -1.5) PASS
+3. black frames (d=0.1, pix_th=0.06): 0 PASS
+3. black frames (d=0.1, pix_th=0.10): 0 PASS
+4. frozen frames (default -60 dB over 2 s): 0 PASS
+4. frozen frames (-60 dB over 0.5 s): 0 PASS
+4. frozen frames (-50 dB over 0.4 s): 0 PASS
+5. loop: last frame against frame 0: mean difference 1.83 of 255 | pixels differing by more than 40: 0.01 % PASS
+6. frames for the cold read written: cold_0.00.png cold_0.50.png cold_1.00.png card.png board.png (read by eye)
+7. the run: seed 710a640d from "league-2026-12-08-race-0" | film data seed 710a640d PASS | recording sha256 66c9aefeed443bc818ba5115328ac77d2b89299802b103f43aad308791b8004e | engine @dimforge/rapier3d-deterministic-compat 0.21.0 | league-kit 1.0.0 | winner 2 in 10.736 s | order 2 4 3 5 6 1
+8. timeline: GO 1.8 s | finish 12.54 s | winner card 13.24 s | standings 15.44 s | loop 17.34 s | end 18.13 s
