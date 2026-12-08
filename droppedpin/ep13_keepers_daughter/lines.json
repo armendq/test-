@@ -1,0 +1,72 @@
+[
+ {
+  "i": 1,
+  "text": "A lighthouse keeper's daughter rows into a gale in her stockings.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 3.997
+ },
+ {
+  "i": 2,
+  "text": "Two soldiers cling to a swamped boat, almost spent.",
+  "who": "narrator",
+  "t0": 4.347,
+  "t1": 8.039
+ },
+ {
+  "i": 3,
+  "text": "Her mother spots them. Sick with a cold, the daughter calls her brother, and goes.",
+  "who": "narrator",
+  "t0": 8.339,
+  "t1": 13.22
+ },
+ {
+  "i": 4,
+  "text": "Together they drag both men aboard and row to the lighthouse.",
+  "who": "narrator",
+  "t0": 13.62,
+  "t1": 17.087
+ },
+ {
+  "i": 5,
+  "text": "One is so far gone it takes hard work to revive him.",
+  "who": "narrator",
+  "t0": 17.387,
+  "t1": 21.603
+ },
+ {
+  "i": 6,
+  "text": "The soldiers give her a gold watch. The town gives her a boat.",
+  "who": "narrator",
+  "t0": 22.053,
+  "t1": 25.887
+ },
+ {
+  "i": 7,
+  "text": "But the keeper's job is not hers.",
+  "who": "narrator",
+  "t0": 26.487,
+  "t1": 28.94
+ },
+ {
+  "i": 8,
+  "text": "She and her mother keep the light. The title stays with her father, then her mother.",
+  "who": "narrator",
+  "t0": 29.44,
+  "t1": 34.363
+ },
+ {
+  "i": 9,
+  "text": "Ten years after the gale, the government finally names her the keeper.",
+  "who": "narrator",
+  "t0": 34.813,
+  "t1": 39.139
+ },
+ {
+  "i": 10,
+  "text": "She did the job for twenty years before they gave it to her.",
+  "who": "narrator",
+  "t0": 39.589,
+  "t1": 42.882
+ }
+]
