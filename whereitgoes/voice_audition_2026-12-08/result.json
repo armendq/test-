@@ -1,0 +1,98 @@
+[
+ {
+  "voice": "Matilda (current, Default, ends 2026-12-31)",
+  "id": "XrExE9yKIg1WjnnlVkGX",
+  "line": "l1",
+  "sec": 3.06,
+  "wps_raw": 2.29,
+  "wps_115": 2.63,
+  "pitch_move_st": 10.2,
+  "f0_hz": 214,
+  "heard": "This road roars at you, on purpose.",
+  "exact": true
+ },
+ {
+  "voice": "Matilda (current, Default, ends 2026-12-31)",
+  "id": "XrExE9yKIg1WjnnlVkGX",
+  "line": "l9",
+  "sec": 6.09,
+  "wps_raw": 2.46,
+  "wps_115": 2.83,
+  "pitch_move_st": 10.9,
+  "f0_hz": 218,
+  "heard": "That's the design, a warning you hear and feel for a tired or distracted driver.",
+  "exact": true
+ },
+ {
+  "voice": "Maisie - Friendly Casual Neighbor (official replacement)",
+  "id": "QtY3JBOUKEB5xzrRfOKc",
+  "line": "l1",
+  "sec": 3.06,
+  "wps_raw": 2.29,
+  "wps_115": 2.63,
+  "pitch_move_st": 8.3,
+  "f0_hz": 198,
+  "heard": "This road roars at you, on purpose.",
+  "exact": true
+ },
+ {
+  "voice": "Maisie - Friendly Casual Neighbor (official replacement)",
+  "id": "QtY3JBOUKEB5xzrRfOKc",
+  "line": "l9",
+  "sec": 5.99,
+  "wps_raw": 2.51,
+  "wps_115": 2.88,
+  "pitch_move_st": 9.1,
+  "f0_hz": 186,
+  "heard": "That's the design, a warning you hear and feel for a tired or distracted driver.",
+  "exact": true
+ },
+ {
+  "voice": "Elara - Crisp Pro Narrator",
+  "id": "WQP7cQUF5aAS6Axh5yaa",
+  "line": "l1",
+  "sec": 3.1,
+  "wps_raw": 2.26,
+  "wps_115": 2.59,
+  "pitch_move_st": 8.4,
+  "f0_hz": 231,
+  "heard": "This road roars at you, on purpose.",
+  "exact": true
+ },
+ {
+  "voice": "Elara - Crisp Pro Narrator",
+  "id": "WQP7cQUF5aAS6Axh5yaa",
+  "line": "l9",
+  "sec": 5.84,
+  "wps_raw": 2.57,
+  "wps_115": 2.96,
+  "pitch_move_st": 9.6,
+  "f0_hz": 219,
+  "heard": "That's the design, a warning you hear and feel  for a tired or distracted driver.",
+  "exact": true
+ },
+ {
+  "voice": "Talia - Warm Soft Guide",
+  "id": "OZ0L6eISlOejga3XjDFt",
+  "line": "l1",
+  "sec": 2.84,
+  "wps_raw": 2.46,
+  "wps_115": 2.83,
+  "pitch_move_st": 11.3,
+  "f0_hz": 198,
+  "heard": "This road roars at you, on purpose.",
+  "exact": true
+ },
+ {
+  "voice": "Talia - Warm Soft Guide",
+  "id": "OZ0L6eISlOejga3XjDFt",
+  "line": "l9",
+  "sec": 5.72,
+  "wps_raw": 2.62,
+  "wps_115": 3.02,
+  "pitch_move_st": 9.9,
+  "f0_hz": 178,
+  "heard": "That's the design, a warning you hear and feel  for a tired or distracted driver.",
+  "exact": true
+ }
+]
