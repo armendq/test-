@@ -1,0 +1,17 @@
+Episode 16, the rusted gate (Friendship Park, 28 Apr 2013). FINAL beats, keyed to the word times of the recorded voice (timing.json).
+WORLD: the fence runs along z at x = 0 down the beach into the sea at -z. MEXICO is -x, USA is +x. The frame-0 camera stands on the US side and looks at the wall (-x): a tall dark steel wall with one small door.
+0.00  FRAME 0 (L1): daylight, the open door in the wall, the girl (yellow dress) in the doorway coming toward us, her father kneeling on the US side with his arms out, not touching; the dashed line on the sand across the threshold; labels MEXICO (over the door) and USA (our side); chip Friendship Park, San Diego-Tijuana, 28 Apr 2013; tag dramatized. In motion: the camera pushes in, she walks.
+3.25  cut 1 (L2): the same two, closer; plate "the gate: open for minutes".
+7.23  cut 2 (L3): closer on both faces; tags "5, born in Tijuana", "lives in San Diego", "can't travel to Mexico".
+13.17 (L4) EARLIER THAT DAY: her face through the dense mesh; her fingers come through and his hand holds them (16.2 s); plate (PRI The World, 2013).
+18.33 (L5) FIRST WIDE: the fence from above, from the bluff into the Pacific, flags, people on both sides; the gate ringed; "a maintenance gate"; plate "built for maintenance, never opened, rusted shut (KPBS, 29 Apr 2013)".
+23.51 to 34.06 HERO, ONE CONTINUOUS MOVE (THE TORCH AND THE GAP): macro on the upper rusted hinge; the tiny can sprays (24.0); the blowtorch flame lights the rust with sparks (26.9); the hinge gives and the leaf swings into the USA (28.8); the camera pulls back and down until the wall towers over everyone, the girl waiting in the doorway, agents at the gate; the father is called forward, hesitates (31.8); she walks through (32.9); the move settles on the frame-0 camera.
+34.06 (L8) ChatGPT's never-seen shot: from the Mexico side his face broken up by the dense mesh; the mesh slides away as we track into the open gateway; his whole face as he lifts her; "I feel her little heart, you know?"; a heart; plate "his words, as reported (PRI The World, 6 May 2013)".
+37.01 (L9a) two agents swing the leaf shut and lock it (38.7); "about 2 minutes later"; plate with both sources' wording.
+39.74 (L9b) edge-on: the girl on the Mexico side, the father kneeling on the US side, the gate's edge between their faces; plate "he stayed long after it closed (San Diego Reader, 29 Apr 2013)".
+43.53 (L10) TIME JUMP: the gate from above opens and closes for other families meeting in the doorway; "later openings, a few minutes each"; plate "six openings from 2013 to 2017 (AFP, Jan 2018; VOA, May 2016)".
+46.36 (L11) the shut gate close; the stamp MAINTENANCE PURPOSES ONLY on a paper slip (48.4); plate "the Border Patrol, January 2018 (AFP)".
+50.50 (L12) LOOP: the frame-0 place, the gate shut, the father kneeling at the mesh, the girl on the other side, the traveler in the yellow raincoat at the left edge; "the same gate, that day"; the postcard over the last words (52.3): Greetings from FRIENDSHIP PARK, "Gate: built for maintenance"; NEXT POSTCARD TOMORROW · SUBSCRIBE after the last word (54.57); end 56.03.
+HERO IMAGE: THE TORCH AND THE GAP, 23.51 to 34.06.
+SHARE MOMENT: the walk-through and the lift, about 32.9 to 37 s, for the parent who lives far from their child.
+LOOP: the last shot is the frame-0 place with the gate shut; replay opens it.

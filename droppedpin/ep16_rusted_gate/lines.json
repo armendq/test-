@@ -1,0 +1,86 @@
+[
+ {
+  "i": 1,
+  "text": "A girl walks through a border gate to hug her father.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 2.973
+ },
+ {
+  "i": 2,
+  "text": "It is their first hug, and the gate will close in minutes.",
+  "who": "narrator",
+  "t0": 3.373,
+  "t1": 6.896
+ },
+ {
+  "i": 3,
+  "text": "She is five, born in Tijuana. He lives in San Diego and cannot travel to Mexico.",
+  "who": "narrator",
+  "t0": 7.346,
+  "t1": 12.889
+ },
+ {
+  "i": 4,
+  "text": "Earlier that day they met for the first time, her fingers through the steel mesh.",
+  "who": "narrator",
+  "t0": 13.289,
+  "t1": 17.95
+ },
+ {
+  "i": 5,
+  "text": "A small gate in the fence was built for maintenance, never opened, and rusted shut.",
+  "who": "narrator",
+  "t0": 18.45,
+  "t1": 23.229
+ },
+ {
+  "i": 6,
+  "text": "An architect sprays the hinges from a tiny can. Then agents free it with a blowtorch.",
+  "who": "narrator",
+  "t0": 23.629,
+  "t1": 29.216
+ },
+ {
+  "i": 7,
+  "text": "People call the father forward. He hesitates. She walks through.",
+  "who": "narrator",
+  "t0": 29.666,
+  "t1": 33.859
+ },
+ {
+  "i": 8,
+  "text": "I feel her little heart, you know?",
+  "who": "dialogue_m",
+  "t0": 34.359,
+  "t1": 36.628
+ },
+ {
+  "i": 9,
+  "text": "About two minutes later, it is locked again. He stays crouched at the mesh, his face against hers.",
+  "who": "narrator",
+  "t0": 37.128,
+  "t1": 43.146
+ },
+ {
+  "i": 10,
+  "text": "Later, other families get a few minutes there.",
+  "who": "narrator",
+  "t0": 43.646,
+  "t1": 46.079
+ },
+ {
+  "i": 11,
+  "text": "Then the Border Patrol says the gate is for maintenance purposes only.",
+  "who": "narrator",
+  "t0": 46.479,
+  "t1": 50.12
+ },
+ {
+  "i": 12,
+  "text": "It was built for maintenance. What needed repairing was a family.",
+  "who": "narrator",
+  "t0": 50.62,
+  "t1": 54.566
+ }
+]
