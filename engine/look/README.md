@@ -112,6 +112,6 @@ The before and after test on the newest film of each series (sheets on the media
 ## Known limits
 - RoomEnvironment is a white room: on coloured materials with roughness under about 0.7 its reflection reads as a white sheen (the story 6 umbrella turned from deep red to orange-red). Fix before adoption.
 - Transparent materials (glass, rain, glows) now blend in linear light before tone mapping; the old pipeline blended them in display space. Additive glows are compensated (`glow`); translucent surfaces come out a little lighter.
-- Inked cards (Odd Postcards, Where It Goes) are flat pictures: the image-based light, the rim and the occlusion do not reach them. Those series get the grade, the anti-aliasing and the contact shadows; their sets get the occlusion. See the verdicts in root STATE.md.
+- Inked cards (Odd Postcards, Where It Goes) are flat pictures: the image-based light, the rim and the occlusion do not reach them. Those series get the grade, the anti-aliasing and the contact shadows; their sets get the occlusion. See the status section above.
 - A scene painted with a transparent background on a renderer whose clear alpha is below 1 renders the old way (the look needs a background to grade).
 - Squash and settle need sequential frames (above).
