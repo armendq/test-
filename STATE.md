@@ -674,6 +674,46 @@ True trials of animals, one case per Short. Created 2026-12-01 on the owner's in
 
 ## Where It Goes (CutSignal HQ, blogId 6535620)
 
+CURRENT RULES (one page, daily review of 2026-12-09, LEAD PLAN 27c). Build runs read this page, the root TODAY line and the bank. Older rule lines in this section and in Strategy v3 are history where they differ.
+
+1. The read-first lines and the LEAD PLAN at the top of this file bind Where It Goes. The TODAY line under LEAD PLAN 17 gives each fire its order and wins over the task prompt, and the read-first line NICHE SPRINT wins over the TODAY line of 2026-12-09.
+2. Owner order of 2026-12-09 09:38: "the thing is the are 100 of trends and thrmse that user will love, we are stuck in family in all channels, you need to experimemt and find the niche the isers wat. you promossed that and you are not doing. if something does not work wr need deep change on that channel. everyone os laughing at you for inability to act and find what you are supposed to. shame". Family is Talewend's niche only, so Where It Goes carries no forced family heart (LEAD PLAN 28 now binds Talewend alone, over 28 and 29c).
+3. DEEP CHANGE (LEAD PLAN 30b): from the build of 2026-12-09 12:38, WHAT HAPPENS IF replaces Where It Goes in the CutSignal slot for a 4-film test. It follows WHI1 to WHI8 with the round clay cast of talewend/house_pilot/kit and the Where It Goes narrator (voice series whereitgoes), and its bank sits in this section.
+4. If the WHAT HAPPENS IF film is not hosted and checked by 23:30, the 16:38 fire builds WIG-E3 by the TODAY line without the family requirement. Every Where It Goes film follows the lines below.
+5. Verdict after 4 WHAT HAPPENS IF films at their first reads: the niche stays when its median beats Where It Goes' last four (stayed and likes per 1,000 engaged views) by 5 points or 1.5 times, else the next niche comes (LEAD PLAN 30b). This replaces the verdict of LEAD PLAN 29c (after 5 films of 26d, by the first read of 2026-12-13, then the story 5 recipe), since NICHE SPRINT wins over point 29.
+6. Brand and route: CutSignal HQ, Metricool blogId 6535620, Instagram and YouTube only (LEAD PLAN 15). TikTok stays off until Armend reconnects it or opens a new account, and then the daily review turns it back on.
+7. No Threads post until the owner's word puts Threads into the sprint task prompt. A run's permission check refused a Threads post on 2026-12-07, and the TODAY lines since order none.
+8. One film a day at 01:30 Europe/Budapest (owner order of 2026-12-02 14:53: "we need to post in all channels the new content between 1:30 and 3 am, and are we in track with everything, can we do anything with translations so it will cover other languages, spanish, mandarine, and other. as well we need a none boring way to "ask" users to subscribe, put a functionin button in the video or do anything else possible, but not lose viewers"). The 12:38 fire of the sprint task builds it for the next night.
+9. The 16:38 fire builds only what the TODAY line orders. With no order it fills tonight's slot if still open, refills the bank when it holds fewer than 4 open reviewed cards and ends, with no Fault Frame work (LEAD PLAN 20).
+10. Read the queue before and after scheduling. Exactly one CutSignal post stands in the slot, with no duplicate, and the Metricool copy matches the hosted checksum.
+11. FORMAT 26d: an adult in an everyday physical situation (escalator, airplane seat, elevator, car, kitchen, street) fills frame 0, close and lit, the thing happening, in motion at 0.0 s.
+12. Never the road alone, never an aerial, never a diagram in the first 5 s (TODAY line of 2026-12-08). No child in danger on screen (LEAD PLAN 6 and 26d).
+13. Sentence one is the viewer's own question or the odd fact, flat, 9 words or fewer, from 0.0 s and done inside 2.3 s.
+14. The same person stays in frame, closer, through the first cut (lesson L8: a first cut to an aerial or wide view loses viewers).
+15. One turn. The film SHOWS the surprising physical answer on the person and the thing, not in words alone.
+16. 35 to 55 s, the story sets the length, no padding. A calm narrator, no shouted line.
+17. Title of a 26b kind ("The Man Who...", "Why...", "What Happens If...", "... Mistakes You Should Know", "How ... Works"), concrete noun first, no episode number in front.
+18. Topics are things a viewer touches or does. Situation and outcome vary film to film, no script skeleton repeats and no film baits with tragedy, injury or outrage (LEAD PLAN 26c).
+19. The script names its share moment: the second, the picture and the person a viewer sends it to (LEAD PLAN 27b). The film builds toward it and never asks for a share.
+20. The loop stands in beats.txt (LEAD PLAN 11b). After the last word the WHERE IT GOES stamp stands alone about 1.5 s, then a card with TOMORROW · SUBSCRIBE, and the film ends under 3 s after the last word, with no spoken ask and no arrow.
+21. The NEXT card names a film of the 26d class or stays off.
+22. Look: bright daylight, white and grey sets, one red accent, black words on yellow tape captions at 0.66 of the height with red key words, the dotted red route line and the WHERE IT GOES stamp. Never another channel's cast, palette, caption style or end card.
+23. Truth rule: every claim comes from a primary source in sources.md, with date and unit. The caption says Dramatized and names the invented person and place, and the description splits "What's real" and "What's made up".
+24. At most one figure, with its source (the card's Verify column).
+25. Gate 1 (owner rule of 2026-11-30 16:39: "please discuss with grok and chatgpt all scenarios before you create anything, ask them to review, evaluate, rank, suggest changes, think about the goal to reach similar as ricks videos"): build only from a card marked reviewed in the bank.
+26. Copy check (owner rule of 2026-12-02 18:45 in REVIEW.md: "they need to be so interesting, distinctive, not copied form others, so usrs should have never seen anything like that, you all three AIs are going to use the behind brain to generate these videos"): before gate 2 the run lists the YouTube top 12 for the case and keeps our opening and visual angle different. Three or more results told our way change the angle or drop the card.
+27. Gate 2: the script with its timed beats goes to ChatGPT and Grok before the voice, for one revision round, and each reviewer pitches one never-seen shot. The episode row logs the card ID and the result.
+28. Cold-viewer test of the final file (LEAD PLAN 7): the run reads frames 0, 1, 2 and 3.5 s with the script closed. Frame 0 with the sound off shows who is in the situation and why to stay, or the run fixes the shot.
+29. Phone-size line (LEAD PLAN 27e): the run watches the film once at phone size and writes one line in its record: would a stranger stop on frame 0, and would they send it to someone.
+30. Voice: the current narrator (Matilda, voice series whereitgoes) speaks through episode 23. From episode 24 the narrator is Talia - Warm Soft Guide OZ0L6eISlOejga3XjDFt (LEAD PLAN 22f), with the tempo set so the film lands in its length (start near 1.08).
+31. At the switch dialogue_f moves to Maisie (or Elara), never Talia, and dialogue_m Brian moves to Sawyer. Talia and Maisie are reserved for Where It Goes.
+32. Bank: the WIG-E cards of the round of 2026-12-08 (Strategy v3, "Scenario bank"). The TODAY line names the card, and a card of the last winner's class moves up the same day (LEAD PLAN 17h).
+33. Same-day Studio upkeep (LEAD PLAN 11d): video language English (United States) with the channel-default box unticked, the Related video and the series playlist. Auto dubbing stays on.
+34. No run deletes a video, and a Short without Shorts-feed views gets reported (LEAD PLAN 1).
+35. Long-forms: at most one every 14 days, the next CutSignal long-form no earlier than 2026-12-19, and only past the demand gate (LEAD PLAN 10, owner order of 2026-12-05 08:31).
+36. ElevenLabs: no plan change and no credit purchase (LEAD PLAN 14), and no run records a whole film twice.
+37. Owner orders sit in the read-first lines and the LEAD PLAN at the top of this file, in Strategy v3 (review gates, posting window, the owner's benchmark of 2026-11-30 09:52) and in REVIEW.md. They stay where they are.
+
 | Ep | Topic | Posted | File | Notes |
 |---|---|---|---|---|
 | 1 | Coin in the Trevi Fountain | 2026-11-25 13:36 | not in repo | Sources: Reuters, Caritas Roma. |
