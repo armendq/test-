@@ -1,0 +1,247 @@
+[
+ {
+  "i": 1,
+  "text": "In our house, nobody was allowed to cry. Landlord's rule.",
+  "who": "narrator",
+  "t0": 0.03,
+  "t1": 2.855
+ },
+ {
+  "i": 2,
+  "text": "Then our house gave back an umbrella. It rained on the inside.",
+  "who": "narrator",
+  "t0": 2.935,
+  "t1": 5.692
+ },
+ {
+  "i": 3,
+  "text": "That house kept one thing from everyone who ever lived there. After midnight, those things went looking for their owners.",
+  "who": "narrator",
+  "t0": 5.772,
+  "t1": 11.018
+ },
+ {
+  "i": 4,
+  "text": "Mr. Gleam owned our whole street. He checked every face with a smile ruler.",
+  "who": "narrator",
+  "t0": 11.098,
+  "t1": 15.074
+ },
+ {
+  "i": 5,
+  "text": "One tear put your name on the Frown Board. Three, and your family moved out.",
+  "who": "narrator",
+  "t0": 15.154,
+  "t1": 18.879
+ },
+ {
+  "i": 6,
+  "text": "We had just moved in. We were not leaving over a tear.",
+  "who": "narrator",
+  "t0": 18.959,
+  "t1": 21.501
+ },
+ {
+  "i": 7,
+  "text": "They called my brother Drip. He cried at everything. Puppies. Sunsets. Soup.",
+  "who": "narrator",
+  "t0": 21.581,
+  "t1": 26.039
+ },
+ {
+  "i": 8,
+  "text": "His name was up there twice.",
+  "who": "narrator",
+  "t0": 26.119,
+  "t1": 27.644
+ },
+ {
+  "i": 9,
+  "text": "Someone had carved a D in the handle. My brother said D was for Drip.",
+  "who": "narrator",
+  "t0": 27.724,
+  "t1": 31.453
+ },
+ {
+  "i": 10,
+  "text": "Every midnight, that umbrella hopped downstairs and opened over Dad's chair.",
+  "who": "narrator",
+  "t0": 31.533,
+  "t1": 34.954
+ },
+ {
+  "i": 11,
+  "text": "Dad sneezed and changed chairs. Dad always had allergies.",
+  "who": "narrator",
+  "t0": 35.034,
+  "t1": 38.356
+ },
+ {
+  "i": 12,
+  "text": "Mom put the umbrella in the freezer. It snowed.",
+  "who": "narrator",
+  "t0": 38.436,
+  "t1": 40.915
+ },
+ {
+  "i": 13,
+  "text": "My sister brought a swimming cap. Mabel brought her tongue.",
+  "who": "narrator",
+  "t0": 40.995,
+  "t1": 43.864
+ },
+ {
+  "i": 14,
+  "text": "And my brother finally had somewhere to watch sad movies. Dad always left before the sad part.",
+  "who": "narrator",
+  "t0": 43.944,
+  "t1": 48.309
+ },
+ {
+  "i": 15,
+  "text": "Then one morning, Mr. Gleam knocked. He'd heard dripping.",
+  "who": "narrator",
+  "t0": 48.389,
+  "t1": 51.029
+ },
+ {
+  "i": 16,
+  "text": "He measured our puddle. Then my brother's cheeks. Damp, he said. Very damp.",
+  "who": "narrator",
+  "t0": 51.109,
+  "t1": 54.709
+ },
+ {
+  "i": 17,
+  "text": "Saturday was Smile Day. The whole street out front. Every face checked.",
+  "who": "narrator",
+  "t0": 54.789,
+  "t1": 57.953
+ },
+ {
+  "i": 18,
+  "text": "We practiced smiling all week. Mabel was the best at it.",
+  "who": "narrator",
+  "t0": 58.033,
+  "t1": 61.283
+ },
+ {
+  "i": 19,
+  "text": "I packed the umbrella in my backpack. Just in case.",
+  "who": "narrator",
+  "t0": 61.363,
+  "t1": 63.669
+ },
+ {
+  "i": 20,
+  "text": "Saturday came. So did the puppy parade.",
+  "who": "narrator",
+  "t0": 63.749,
+  "t1": 65.895
+ },
+ {
+  "i": 21,
+  "text": "My brother's chin started to wobble. Mr. Gleam raised his ruler.",
+  "who": "narrator",
+  "t0": 65.975,
+  "t1": 68.936
+ },
+ {
+  "i": 22,
+  "text": "Mom told a joke. My sister pulled her silliest face. Mabel licked his ear.",
+  "who": "narrator",
+  "t0": 69.016,
+  "t1": 72.444
+ },
+ {
+  "i": 23,
+  "text": "I opened the umbrella over him. It poured. Just as the tear rolled.",
+  "who": "narrator",
+  "t0": 72.524,
+  "t1": 75.846
+ },
+ {
+  "i": 24,
+  "text": "Rain, said my brother. Just rain.",
+  "who": "narrator",
+  "t0": 75.926,
+  "t1": 77.603
+ },
+ {
+  "i": 25,
+  "text": "Mr. Gleam leaned in. Rain doesn't sniff, he said.",
+  "who": "narrator",
+  "t0": 77.683,
+  "t1": 80.787
+ },
+ {
+  "i": 26,
+  "text": "But the sniff wasn't my brother's. Dad stood right behind him, soaked.",
+  "who": "narrator",
+  "t0": 80.867,
+  "t1": 83.99
+ },
+ {
+  "i": 27,
+  "text": "Allergies, said Dad. Then he shook his head. No. I'm crying.",
+  "who": "narrator",
+  "t0": 84.07,
+  "t1": 87.53
+ },
+ {
+  "i": 28,
+  "text": "That umbrella was Dad's. He lost it the day we moved in.",
+  "who": "narrator",
+  "t0": 88.65,
+  "t1": 91.194
+ },
+ {
+  "i": 29,
+  "text": "When Dad was a boy, they called him Drip too.",
+  "who": "narrator",
+  "t0": 91.274,
+  "t1": 93.373
+ },
+ {
+  "i": 30,
+  "text": "He carried it every day, so nobody would see. Every allergy since was a sunset. Or soup.",
+  "who": "narrator",
+  "t0": 93.453,
+  "t1": 98.059
+ },
+ {
+  "i": 31,
+  "text": "Mr. Gleam wrote Dad's name on the Frown Board.",
+  "who": "narrator",
+  "t0": 98.139,
+  "t1": 100.402
+ },
+ {
+  "i": 32,
+  "text": "Then the baker wrote her own name under it. Then the neighbors. By sunset, the board was full.",
+  "who": "narrator",
+  "t0": 100.482,
+  "t1": 104.936
+ },
+ {
+  "i": 33,
+  "text": "Mr. Gleam's chin wobbled. He wrote his own name last. Then he erased the rule.",
+  "who": "narrator",
+  "t0": 105.016,
+  "t1": 109.395
+ },
+ {
+  "i": 34,
+  "text": "Everybody needs somewhere to rain.",
+  "who": "narrator",
+  "t0": 109.475,
+  "t1": 111.086
+ },
+ {
+  "i": 35,
+  "text": "Now every Sunday, Dad and Drip watch sad movies under the same umbrella. With soup.",
+  "who": "narrator",
+  "t0": 111.166,
+  "t1": 115.463
+ }
+]

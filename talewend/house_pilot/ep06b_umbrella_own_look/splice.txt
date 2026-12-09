@@ -1,0 +1,18 @@
+Repairs spliced frame-exactly into video.mp4 by splice.py (ep06b), after reading the 2 fps contact sheet and the checks of the first cut.
+Each range was rendered again from the same scene code (render.py full a z fix_NNNN.mp4, NNNN = the first frame). 3,495 frames before and after each splice.
+
+Round 1 (661 frames):
+fix_0516  L05c        Mr. Gleam's waving arm crossed the face of the man moving out: he now waves from further down the street, behind the family
+fix_0688  L07b        same framing as L07a (the cut was not seen) and a still picture at -50 dB: closer, from his other side, with a slow push
+fix_0945  L10a        the back of Dad's armchair hid the stairs: the camera rises above the chair back, the hopping umbrella reads
+fix_1229  L13a        the swimming cap covered the sister's face: the cap now sits over the top and back of the round head, goggles pushed up on the forehead
+fix_1317  L14a-L14c   the tablet's glow washed out the brother's face: the tablet sits lower and glows softly; L14b one step wider
+fix_1881  L19b        the backpack hid the narrator's face: seen from the front right, her face beside the pack and the crook sticking out
+fix_2097  L22b        the sister's face read as sleepy: eyes wide, a big open grin, tongue out
+fix_2330  L25a-L25b   both faces above the caption band; L25b was a still picture at -50 dB: a slow push and a turn
+fix_2468  L26b-L27c   raindrops close to the lens crossed Dad's face and L27b/L27c looked alike (the cut was not seen): a longer lens from outside the rain, a new angle or size at every cut
+
+Round 2 (45 frames):
+fix_2521  L27a        L26b and L27a looked alike (the cut was not seen): a tighter shot from Dad's other side
+
+The sound was mixed again after round 1: the ruler's tap moved after the word "puddle" and the bed steps back 4 dB under "our puddle" (Whisper heard "bottle" in the first mix).

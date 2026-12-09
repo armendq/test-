@@ -1,0 +1,6 @@
+COPY CHECK, story 6 (2026-12-08, before gate 2). yt-dlp "ytsearch20:<phrase>" --flat-playlist, titles and views read.
+- "umbrella that rains inside story": one tiny kids' video titled "The Umbrella That Rained Inside" (Boom & Bip Fix It, 42 views: a broken umbrella gets fixed). No film with a town that bans crying or an umbrella that hides tears. Bedtime and rain-sound videos.
+- "in our town crying is illegal": nothing with this premise (songs, dramas, unrelated).
+- "town where crying is banned story animation": nothing with this premise.
+- "umbrella hides tears crying dad story": nothing with this premise.
+Verdict: premise kept (a town rule against crying in public, an umbrella that rains on the inside so tears pass for rain, the dad who was the first "Drip"). Worldwide originality not verified.

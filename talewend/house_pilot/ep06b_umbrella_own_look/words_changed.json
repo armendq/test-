@@ -1,0 +1,16 @@
+{
+ "old": {
+  "1": "In our town, nobody was allowed to cry in public.",
+  "4": "Mr. Gleam kept our town cheerful. He checked every face with a smile ruler.",
+  "5": "One tear put your name on the Frown Board. Three, and your family left town.",
+  "17": "Saturday was Smile Day. The whole town in the square. Every face checked.",
+  "32": "Then the baker wrote her own name under it. Then the mayor. By sunset, the board was full."
+ },
+ "new": {
+  "1": "In our house, nobody was allowed to cry. Landlord's rule.",
+  "4": "Mr. Gleam owned our whole street. He checked every face with a smile ruler.",
+  "5": "One tear put your name on the Frown Board. Three, and your family moved out.",
+  "17": "Saturday was Smile Day. The whole street out front. Every face checked.",
+  "32": "Then the baker wrote her own name under it. Then the neighbors. By sunset, the board was full."
+ }
+}

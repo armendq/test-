@@ -1,0 +1,15 @@
+a. length 116.50 s (95 to 125) | 1080x1920 | 30/1 fps | 3495 frames | audio present | 53.8 MB (under 60)
+a. loudness -15.01 LUFS integrated | true peak -3.28 dBTP (under -1.5)
+b. density: 411 words / 116.5 s = 3.53 words a second (3.5 to 3.8)
+b. silences in the voice over 0.4 s (start, length): [(np.float64(87.46), np.float64(1.2))] | allowed: the one hold after line 27
+b. pictures: 91 shots, no end card | mean 1.28 s | longest ('L12a', 1.89) | over 1.9 s: [] | hold shot after line 27: 1.2 s | last picture 1.78 s, ends 1.18 s after the last word
+b. cuts found in the picture by scene detection: 93 | list cuts the detector did not see: [] | longest stretch without a detected cut 1.87 s
+c. black frames (d=0.1, pix_th=0.06): 0
+c. black frames (d=0.1, pix_th=0.10): 0
+c. frozen frames (default): 0
+c. frozen frames (-60 dB over 0.5 s): 0
+c. frozen frames (-50 dB over 0.4 s): 0
+f. caption words 411 against script 411: all equal
+f. Whisper small.en on the final file: heard 411 words, script 411 | differences: [('replace', ["landlord's"], ['landlords']), ('replace', ['gleam'], ['gleem']), ('replace', ['gleam'], ['gleem']), ('replace', ['gleam'], ['gleem']), ('replace', ['gleam'], ['gleem']), ('replace', ['gleam'], ['gleem']), ('replace', ["gleam's"], ["gleem's"])] | Mabel heard 3 times (script: 3)
+g. first word 'In' starts at 0.00 s in the voice (rule: inside 0.15 s); first sound in the final file: 0.009 s
+f. mean luma (0 to 255) of the frames at 0, 1, 2 and 2.9 s: [139.3, 138.5, 147.7, 152.9] (bright: each above 110; story 4's night frame 0 measured about 40)
