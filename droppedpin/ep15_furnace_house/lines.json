@@ -1,0 +1,107 @@
+[
+ {
+  "i": 1,
+  "text": "The nurse wakes and cannot move. Two strangers sit on her bed.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 4.462
+ },
+ {
+  "i": 2,
+  "text": "A tap on her shoulder. They fade away.",
+  "who": "narrator",
+  "t0": 4.782,
+  "t1": 7.505
+ },
+ {
+  "i": 3,
+  "text": "She looks after three children.",
+  "who": "narrator",
+  "t0": 7.805,
+  "t1": 9.527
+ },
+ {
+  "i": 4,
+  "text": "She hears an old man's heavy steps upstairs.",
+  "who": "narrator",
+  "t0": 9.747,
+  "t1": 12.785
+ },
+ {
+  "i": 5,
+  "text": "She runs up. Nobody is there.",
+  "who": "narrator",
+  "t0": 13.025,
+  "t1": 15.255
+ },
+ {
+  "i": 6,
+  "text": "The children grow pale, and the plants die.",
+  "who": "narrator",
+  "t0": 15.535,
+  "t1": 18.54
+ },
+ {
+  "i": 7,
+  "text": "One night the little boy runs to her, screaming about a big fat man.",
+  "who": "narrator",
+  "t0": 18.779,
+  "t1": 23.353
+ },
+ {
+  "i": 8,
+  "text": "It has been a most terrible night. This house is haunted.",
+  "who": "dialogue_f",
+  "t0": 23.623,
+  "t1": 28.058
+ },
+ {
+  "i": 9,
+  "text": "Three days later, an expert searches the house.",
+  "who": "narrator",
+  "t0": 28.358,
+  "t1": 31.202
+ },
+ {
+  "i": 10,
+  "text": "In the basement, the old furnace burns badly.",
+  "who": "narrator",
+  "t0": 31.422,
+  "t1": 34.499
+ },
+ {
+  "i": 11,
+  "text": "Instead of the chimney, its fumes pour carbon monoxide into the rooms.",
+  "who": "narrator",
+  "t0": 34.719,
+  "t1": 38.936
+ },
+ {
+  "i": 12,
+  "text": "No color, no smell. It blocks oxygen in the blood.",
+  "who": "narrator",
+  "t0": 39.176,
+  "t1": 42.923
+ },
+ {
+  "i": 13,
+  "text": "Not another night here, he warns, or a child might never wake.",
+  "who": "narrator",
+  "t0": 43.193,
+  "t1": 47.903
+ },
+ {
+  "i": 14,
+  "text": "The tenants before them heard the same footsteps.",
+  "who": "narrator",
+  "t0": 48.203,
+  "t1": 50.992
+ },
+ {
+  "i": 15,
+  "text": "The ghost lived in the basement.",
+  "who": "narrator",
+  "t0": 51.312,
+  "t1": 53.778
+ }
+]

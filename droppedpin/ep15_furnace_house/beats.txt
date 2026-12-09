@@ -1,0 +1,26 @@
+Odd Postcards episode 15 (TRUE SCARY PLACE 1, card TSP-B): the house where the empty hall had footsteps. A rented house, winter 1912 to 1913. FINAL beats, keyed to the voice (film 54.76 s, last word 53.41 s). Version 1 went to gate 2 (gate2_request.txt); the changes are in gate2_answers.md.
+
+TSP rules (root STATE.md LEAD PLAN 30c): a real place with a documented eerie event told through one person in the record (the children's nurse); frame 0 that person at night, close, the eerie thing in the same frame; dread, no gore, nobody harmed on screen; every fact from sources.md, no ghost claimed; 40 to 55 s; title "The [place] Where [eerie fact]".
+
+HERO IMAGE (designed before the script): THE RISING HOUSE. Frame: the house cut open like a doll's house, five levels, night, snow in front. Light: one orange glow at the furnace door at the bottom, each room lit only by its own low gas jet or lamp. Scale: a small furnace under a tall dark house full of sleepers. Camera: ONE continuous move, 34.89 to 41.31 s: from the furnace door back out of the basement, out in front of the whole house in the snow (the traveler small in the snow), then up and in to the nurse's room, while a pale teal ribbon (labelled "carbon monoxide", SCHEMATIC) climbs the hot-air ducts and puffs out of the floor registers into every room.
+
+GEOGRAPHY, the same in every shot: basement (the furnace, the cellar stairs on the right), ground floor (parlour left, dining room right), first floor (parents left, children right, the yellow raincoat on its hook by the children's door), second floor (the nurse's room left, the landing right), the upper hall on top (five open dark doorways). A schematic miniature: the record gives no plan of the house.
+
+0.00  L1  FRAME 0, night, in motion: from behind two seated figures at the foot of the bed (a young woman in a large picture hat, an older bald man, both seen from the back, perfectly still), looking at the nurse in her white cap half-reclined on her pillow, eyes wide on them, her hand moving under the blanket; the gas jet on the wall; slow push-in. Chip "A rented house · winter 1912", tag "dramatized".
+4.70  L2  Cut CLOSER on her face (the figures now behind the camera). 4.88 "tap": her shoulders jolt. Label "her own account". 6.76 "fade": the camera pulls back through the bed foot to the frame-0 rig: the foot of the bed is empty.
+7.75  L3  The children's room: three small beds, a child asleep in each; the nurse at the door with a lamp; the yellow raincoat on the hook.
+9.71  L4  Evening in her room: she and the governess at the lamp table; at "heavy" both look up at the ceiling; four heavy steps, dust falls from the ceiling with each.
+13.01 L5  The upper hall from its far end: five open dark doorways; she rises from the stair head with her lamp; at "Nobody" the camera turns to the empty doorways.
+15.54 L6  The children pale in bed (label "pale and listless"); at "plants" the camera turns to the fern on the sill, which browns and droops.
+18.80 L7  The landing at night: the little boy in his nightshirt runs from the dark toward her lit door; she kneels and catches him.
+23.67 L8  Her line, close, grey morning light by her window, to the unseen mother: "It has been a most terrible night. This house is haunted." (the nurse's printed words, the female dialogue voice)
+28.47 L9  Chip "18 January 1913 · three days later": the expert in a hat comes down the cellar stairs with a lamp.
+31.55 L10 The furnace door, close (label "a very old furnace"); the expert kneels beside it with his lamp.
+34.89 L11 HERO: THE RISING HOUSE (see above), to 41.31. "carbon monoxide" rides the front of the ribbon; at "No color" the label "no color · no smell".
+41.31 L12 NEVER-SEEN SHOT (ChatGPT's): the ribbon has reached her bed; the circle inset of her blood: red cells, the oxygen (blue) pushed off, carbon monoxide (teal) in its place, labelled "red blood cells · schematic"; back to her frightened face.
+43.29 L13 The expert at the children's door, his palm raised; the pale children behind him. Label "his warning: not another night".
+48.36 L14 The same upper hall, sepia light, chip "the tenants before them": a man, a woman and a child at three of the doorways, looking out into the corridor; three heavy steps on the sound.
+51.49 L15 LOOP: from the furnace door the camera pulls out of the basement, rises in front of the open house floor by floor and settles on the frame-0 rig: the nurse in bed, eyes open, the foot of the bed empty. 51.82 the postcard lands ("Greetings from THE RENTED HOUSE", "Haunted: by the furnace", "a rented house, winter 1912 to 1913", "ODD POSTCARDS @oddpostcards", postmark WINTER 1912). 53.43 "NEXT POSTCARD TOMORROW · SUBSCRIBE". The film ends at 54.76, 1.35 s after the last word.
+
+LOOP: the last shot is the frame-0 camera, the same light and bed, the nurse awake with the bed foot empty; frame 0 puts the two figures back at the foot of the bed, so a replay continues as the next night.
+SHARE: the friend who just moved into an old house (or whose house "feels haunted"). The picture worth sending: the rising house, the gas climbing from the furnace into every bedroom (35 to 41 s), and the caption's alarm line.
