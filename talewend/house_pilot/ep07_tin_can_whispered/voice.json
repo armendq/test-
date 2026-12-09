@@ -1,0 +1,85 @@
+{
+ "tempo": 1.22,
+ "inner": 0.07,
+ "gap": 0.06,
+ "tail": 0.3,
+ "lead": 0.03,
+ "set": {
+  "stability": 0.3,
+  "style": 0.55,
+  "similarity": 0.8
+ },
+ "line": {
+  "2": {
+   "gain": 0.92
+  },
+  "12": {
+   "gain": 0.92
+  },
+  "13": {
+   "gain": 0.92
+  },
+  "14": {
+   "gain": 0.92
+  },
+  "18": {
+   "gain": 0.92
+  },
+  "19": {
+   "gain": 0.92
+  },
+  "21": {
+   "gain": 0.92
+  },
+  "24": {
+   "gain": 0.92
+  },
+  "25": {
+   "gain": 0.92
+  },
+  "29": {
+   "gain": 0.92
+  }
+ },
+ "take": {},
+ "pause": {
+  "28": 1.12
+ },
+ "say": {
+  "1": "[dry, amused] In our town, anything lost and unclaimed belonged to Mr. Pocket.",
+  "2": "[hushed, quick, clearly] Then our house gave back a tin can. At midnight, it whispered.",
+  "3": "[storytelling, hushed] That house kept one thing from everyone who ever lived there. After midnight, those things went looking for their owners.",
+  "4": "[dry, amused] Mr. Pocket ran the Lost and Found. Nothing ever left it.",
+  "5": "[dry, amused] His barn held umbrellas, false teeth and one lost mayor.",
+  "6": "[dry, amused] Dad wore his glasses on three strings.",
+  "7": "[dry, amused] Mom labeled everything. Then she labeled the labels.",
+  "8": "[dry, amused] Mabel buried whatever she found. Mr. Pocket was scared of her.",
+  "9": "[dry, amused] They called me Mouse. I was so quiet, the school photographer never saw me.",
+  "10": "[dry, amused] They called my little sister Crayon. She drew on everything, and slept through anything.",
+  "11": "[pleased, dry] Finally, my own room. No Crayon.",
+  "12": "[hushed, quick] Every night, the can climbed onto my pillow. Its string ran under my door, into the dark.",
+  "13": "[hushed] And every night, the string was longer.",
+  "14": "[hushed, tense] At midnight, something whispered through it. Too soft to make out.",
+  "15": "[dry, a little spooky] My brother said a ghost girl lived in the walls.",
+  "16": "[dry, amused] Mom put the can in the freezer. The peas heard everything.",
+  "17": "[dry, amused] Dad tied the string to his toe. He woke up in the hall.",
+  "18": "[hushed, tense] Then one morning, Mr. Pocket stood at our gate with his net.",
+  "19": "[hushed, tense] Lost property, he said. If nobody claims it, it's mine.",
+  "20": "[hushed] Whose is it? he asked. Nobody knew.",
+  "21": "[hushed, quick, tense] Saturday night, he came back to follow the string himself.",
+  "22": "[quick, amused] Dad showed him labels. Mom offered peas. My brother asked about the mayor. Mabel sat on his foot.",
+  "23": "[quietly, determined] Nobody noticed me slip past. Nobody ever does.",
+  "24": "[hushed, quick, tense] I followed the string in the dark. Past Mabel's bed, between our doors. Under Crayon's door.",
+  "25": "[hushed, slow] She was awake. Holding a tin can. Whispering into it. Night night. Over.",
+  "26": "[soft] Then I remembered. Moving day. Crayon made us a phone from two soup cans, and drew all over mine.",
+  "27": "[soft, ashamed] I said I was too old for it. I lost mine that same day.",
+  "28": "[soft, slow] The house kept it. And every night since, she said goodnight into her end. Nobody answered.",
+  "29": "[hushed, tense] Behind me, Mr. Pocket raised his net. Lost property, he whispered.",
+  "30": "[soft, firm] I put the can to my ear. It's mine. She made it for me.",
+  "31": "[soft, warm] Night night, Crayon. Over.",
+  "32": "[warm] Mr. Pocket lowered his net. Nothing here was lost anymore.",
+  "33": "[warm, amused] Crayon never slept through anything. And Mabel knew first.",
+  "34": "[soft, warm] Little sisters never stop saying goodnight. Say it back.",
+  "35": "[warm, a small smile] Now our string is one arm long. And Crayon finally sleeps through anything."
+ }
+}

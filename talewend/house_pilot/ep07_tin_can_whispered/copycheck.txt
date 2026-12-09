@@ -1,0 +1,8 @@
+Copy check, story 7 (The Tin Can That Whispered), 2026-12-09 about 15:20 Prague. yt-dlp "ytsearch20:<phrase>" --flat-playlist, titles and view counts.
+
+1. "tin can phone story sisters": no tin-can phone story between sisters. Results: tin can challenges, twin reunion dramas, a fairy-house kids' episode (3 views).
+2. "finders keepers town rule story animation": two genre Shorts share a rule close to ours, worded "finders keepers is the law": "In My Town, Finders Keepers Is the Law... Yesterday I Found a Lost Grandpa" (0 views) and "Finders Keepers Is The Law In My Town... A Kid Found My Dog" (199 views). Different plots (a lost grandpa, a lost dog). Our rule is worded as a Lost and Found man who keeps what you lose, the phrase "finders keepers" is not used, and the plot (a whispering tin-can phone, a little sister's goodnights) shares nothing with them.
+3. "tin can telephone whisper midnight story": a string-phone science explainer (1.3M), a children's science episode (0 views); no story with this plot.
+4. "little sister says goodnight every night tin can": nothing close.
+
+Decision: premise kept, rule worded our own way. The first opponent name was changed before the gate because it echoed the villain of a known horror film about a phone with voices. Worldwide originality not verified.

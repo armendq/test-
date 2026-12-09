@@ -1,0 +1,166 @@
+beats.txt: story 7, The Tin Can That Whispered. One line per picture: start, length, shot, line. Line notes from cuts.py.
+
+# line 1: In our town, anything lost and unclaimed belonged to Mr. Pocket.
+  (line 1 (the rule): FRAME 0, the narrator in her bed and her brother in his bike helmet beside it, the trembling can between their faces, warm lamp; closer on the two; Mr. Pocket grins in his barn with his net)
+   0.00  1.12  L01a
+   1.12  1.62  L01b
+   2.74  0.82  L01c
+# line 2: Then our house gave back a tin can. At midnight, it whispered.
+  (line 2 (the catch): the can on the pillow, glowing, the two faces behind; midnight: the can trembles, the string runs off the bed into the dark)
+   3.56  1.82  L02a
+   5.38  1.30  L02b
+# line 3: That house kept one thing from everyone who ever lived there. After midnight, those things went looking for their owners.
+  (line 3 (the house's rule): the house at night; the keeping shelves; the things stir; the can rolls along the upstairs hall, its string behind it)
+   6.68  1.44  L03a
+   8.12  1.44  L03b
+   9.56  1.06  L03c
+  10.62  1.47  L03d
+# line 4: Mr. Pocket ran the Lost and Found. Nothing ever left it.
+  (line 4: Mr. Pocket ties a LOST tag on an umbrella in his barn; the barn doors swing shut, the padlock)
+  12.09  1.87  L04a
+  13.96  1.23  L04b
+# line 5: His barn held umbrellas, false teeth and one lost mayor.
+  (line 5: the umbrellas; the jar of false teeth chattering; the mayor on the top shelf with his LOST tag)
+  15.19  1.61  L05a
+  16.80  0.82  L05b
+  17.62  1.25  L05c
+# line 6: Dad wore his glasses on three strings.
+  (line 6: Dad's glasses on three strings; they drop and swing)
+  18.87  1.17  L06a
+  20.04  1.01  L06b
+# line 7: Mom labeled everything. Then she labeled the labels.
+  (line 7: the kitchen labeled everywhere, Mom with her labels; a label on the label)
+  21.05  1.55  L07a
+  22.60  1.51  L07b
+# line 8: Mabel buried whatever she found. Mr. Pocket was scared of her.
+  (line 8: Mabel digs, burying a red shoe; Mr. Pocket at the fence backs away from her)
+  24.11  1.71  L08a
+  25.82  1.46  L08b
+# line 9: They called me Mouse. I was so quiet, the school photographer never saw me.
+  (line 9: the narrator, quiet; the school photo: the photographer, the flash, she is at the very edge)
+  27.28  0.96  L09a
+  28.24  1.26  L09b
+  29.50  1.64  L09c
+# line 10: They called my little sister Crayon. She drew on everything, and slept through anything.
+  (line 10: Crayon drawing on the wall; drawing on Dad asleep; Crayon asleep in a heap of crayons through the vacuum)
+  31.14  1.78  L10a
+  32.92  0.94  L10b
+  33.86  1.60  L10c
+# line 11: Finally, my own room. No Crayon.
+  (line 11: the narrator flops on her own bed; she shuts the door on Crayon's face)
+  35.46  1.88  L11a
+  37.34  0.81  L11b
+# line 12: Every night, the can climbed onto my pillow. Its string ran under my door, into the dark.
+  (line 12: night: the can climbs the blanket onto her pillow; the string runs from it across the floor; under the door, into the dark)
+  38.15  1.61  L12a
+  39.76  1.04  L12b
+  40.80  1.40  L12c
+# line 13: And every night, the string was longer.
+  (line 13: the hall: the string reaches further every night)
+  42.20  0.92  L13a
+  43.12  1.23  L13b
+# line 14: At midnight, something whispered through it. Too soft to make out.
+  (line 14: midnight: the can trembles at her ear; her face straining to hear)
+  44.34  1.84  L14a
+  46.18  1.10  L14b
+# line 15: My brother said a ghost girl lived in the walls.
+  (line 15: the brother in his bike helmet, his ear to the wall)
+  47.28  0.78  L15a
+  48.06  1.57  L15b
+# line 16: Mom put the can in the freezer. The peas heard everything.
+  (line 16: Mom puts the can in the freezer; the bag of peas trembles beside it)
+  49.63  1.65  L16a
+  51.28  1.50  L16b
+# line 17: Dad tied the string to his toe. He woke up in the hall.
+  (line 17: Dad ties the string to his toe in bed; morning: Dad asleep on the hall floor, the string at his toe)
+  52.78  1.78  L17a
+  54.56  1.05  L17b
+# line 18: Then one morning, Mr. Pocket stood at our gate with his net.
+  (line 18: morning, the front gate: Mr. Pocket with his net; closer, his grin and his tags)
+  55.61  1.27  L18a
+  56.88  1.59  L18b
+# line 19: Lost property, he said. If nobody claims it, it's mine.
+  (line 19: Mr. Pocket to the family at the door: "Lost property"; his finger up, close)
+  58.47  1.25  L19a
+  59.72  1.58  L19b
+# line 20: Whose is it? he asked. Nobody knew.
+  (line 20: the family looks at each other; nobody knows (shrugs))
+  61.30  1.30  L20a
+  62.60  0.74  L20b
+# line 21: Saturday night, he came back to follow the string himself.
+  (line 21: Saturday night, Mr. Pocket at the open front door with his flashlight and net; the beam finds the string on the floor)
+  63.34  1.34  L21a
+  64.68  1.28  L21b
+# line 22: Dad showed him labels. Mom offered peas. My brother asked about the mayor. Mabel sat on his foot.
+  (line 22: Dad's labels; Mom's peas; the brother asks; Mabel sits on his foot, he freezes)
+  65.97  1.39  L22a
+  67.36  0.88  L22b
+  68.24  1.40  L22c
+  69.64  0.99  L22d
+# line 23: Nobody noticed me slip past. Nobody ever does.
+  (line 23: behind them all, the narrator slips past up the stairs; on the landing, unseen)
+  70.63  1.55  L23a
+  72.18  0.97  L23b
+# line 24: I followed the string in the dark. Past Mabel's bed, between our doors. Under Crayon's door.
+  (line 24: the dark hall, her hand on the string; Mabel's empty bed between the doors; the string goes under Crayon's door)
+  73.15  1.33  L24a
+  74.48  1.60  L24b
+  76.08  1.02  L24c
+# line 25: She was awake. Holding a tin can. Whispering into it. Night night. Over.
+  (line 25: she opens the door: Crayon awake in bed; Crayon with a tin can; Crayon whispering into it, close)
+  77.10  0.70  L25a
+  77.80  0.96  L25b
+  78.76  1.60  L25c
+# line 26: Then I remembered. Moving day. Crayon made us a phone from two soup cans, and drew all over mine.
+  (line 26: the narrator's face; moving day (sepia): Crayon holds out two soup cans on a string; the drawings on the can)
+  80.36  1.54  L26a
+  81.90  1.78  L26c
+  83.68  1.57  L26d
+# line 27: I said I was too old for it. I lost mine that same day.
+  (line 27 (sepia): the narrator turns away "too old"; the can rolls off a box and under the stairs)
+  85.25  1.83  L27a
+  87.08  1.37  L27b
+# line 28: The house kept it. And every night since, she said goodnight into her end. Nobody answered.
+  (line 28: the can on the keeping shelf; nights: Crayon whispering into her can, waiting; THE HOLD on the two sisters' faces)
+  88.45  1.01  L28a
+  89.46  1.40  L28b
+  90.86  1.16  L28c
+  92.02  0.69  L28d
+  92.71  1.20  L28e
+# line 29: Behind me, Mr. Pocket raised his net. Lost property, he whispered.
+  (line 29: Mr. Pocket fills the doorway behind her; his net comes down over her can)
+  93.91  0.99  L29a
+  94.90  1.00  L29b
+  95.90  1.39  L29c
+# line 30: I put the can to my ear. It's mine. She made it for me.
+  (line 30: she puts the can to her ear; "It's mine": her face)
+  97.29  1.21  L30a
+  98.50  1.40  L30b
+# line 31: Night night, Crayon. Over.
+  (line 31: she whispers into her can, Crayon hears it in hers)
+  99.90  1.41  L31a
+# line 32: Mr. Pocket lowered his net. Nothing here was lost anymore.
+  (line 32: Mr. Pocket lowers his net; the cans' gold rims fade: found)
+ 101.31  1.50  L32a
+ 102.82  1.45  L32b
+# line 33: Crayon never slept through anything. And Mabel knew first.
+  (line 33: Crayon's sleepy smile; Mabel at the door, wagging)
+ 104.27  1.03  L33a
+ 105.30  0.90  L33b
+ 106.20  1.18  L33c
+# line 34: Little sisters never stop saying goodnight. Say it back.
+  (line 34 (the share moment): the two sisters with their cans, the little one lights up; the narrator says it back)
+ 107.38  1.64  L34a
+ 109.02  1.21  L34b
+# line 35: Now our string is one arm long. And Crayon finally sleeps through anything.
+  (line 35: the narrator's bed: the string one arm long; Crayon asleep; THE LAST PICTURE: frame 0's framing (the loop))
+ 110.23  1.71  L35a
+ 111.94  1.42  L35b
+ 113.36  1.64  L35c
+
+FEAR beats (gentle, campfire level): 2.0 the can trembles, 5.4 midnight whisper, 38.2 the can climbs the blanket, 41.0 the string under the door into the dark, 44.3 the whisper at her ear, 47.3 a ghost girl in the walls, 55.6 Mr. Pocket at the gate, 63.5 Saturday night, the flashlight, 73.2 the dark hall, 76.1 under Crayon's door, 93.9 the net behind her, 95.8 the net over her can.
+LAUGH beats: 15.2 the umbrellas, 16.8 the chattering teeth, 17.9 the lost mayor, 18.9 Dad's three strings, 21.1 the labels, 22.6 a label on the label, 24.1 Mabel digs, 25.8 Mr. Pocket afraid of Mabel, 29.5 the photographer never saw her, 32.9 Crayon draws on Dad, 33.8 Crayon sleeps through Mabel's howl, 49.6 the peas heard everything, 52.8 Dad's toe, 54.6 Dad asleep in the hall, 66.0 the stall (labels, peas, the mayor, Mabel on his foot).
+TWIST: 77.1 she is awake, 79.1 whispering into her can; 80.4 to 88.4 moving day (sepia), the can lost the same day; 88.4 the house kept it; 89.4 to 92.6 every night since, nobody answered; 92.6 THE HOLD (1.2 s) on the two sisters' faces.
+WIN: 97.3 she puts the can to her ear, 98.5 "It's mine. She made it for me." (an owner's claim: not unclaimed, so not his), 99.9 "Night night, Crayon. Over.", 101.3 he lowers his net.
+SHARE MOMENT: 107.4 "Little sisters never stop saying goodnight. Say it back." over the two sisters with their cans, the little one lighting up; a viewer sends it to the sister or brother they once shared a room with.
+LOOP: the last picture (113.36 to 115.00) is frame 0's camera, bed, lamp and pose: the narrator with the can at her face, her brother in his helmet beside her (Crayon asleep at the edge); the can starts to tremble on the last frames; the series phrase plays at 113.46, as at 0.0, so the replay starts without a seam.

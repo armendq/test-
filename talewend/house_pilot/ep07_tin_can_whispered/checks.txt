@@ -1,0 +1,15 @@
+a. length 115.00 s (95 to 125) | 1080x1920 | 30/1 fps | 3450 frames | audio present | 43.7 MB (under 60)
+a. loudness -15.13 LUFS integrated | true peak -3.08 dBTP (under -1.5)
+b. density: 406 words / 115.0 s = 3.53 words a second (3.5 to 3.8)
+b. silences in the voice over 0.4 s (start, length): [(np.float64(92.78), np.float64(1.2))] | allowed: the one hold after line 28
+b. pictures: 87 shots, no end card | mean 1.32 s | longest ('L11a', 1.88) | over 1.9 s: [] | hold shot after line 28: 1.2 s | last picture 1.64 s, ends 1.22 s after the last word
+b. cuts found in the picture by scene detection: 89 | list cuts the detector did not see: [] | longest stretch without a detected cut 1.90 s
+c. black frames (d=0.1, pix_th=0.06): 0
+c. black frames (d=0.1, pix_th=0.10): 0
+c. frozen frames (default): 0
+c. frozen frames (-60 dB over 0.5 s): 0
+c. frozen frames (-50 dB over 0.4 s): 0
+f. caption words 406 against script 406: all equal
+f. Whisper small.en on the final file: heard 406 words, script 406 | differences: [('replace', ['mayor'], ['mare']), ('replace', ['whose'], ["who's"]), ('replace', ['mayor'], ['mare'])] | Mabel heard 3 times (script: 3)
+g. first word 'In' starts at 0.00 s in the voice (rule: inside 0.15 s); first sound in the final file: 0.006 s
+f. mean luma (0 to 255) of the frames at 0, 1, 2 and 2.9 s: [182.8, 177.6, 179.1, 119.6] (bright: each above 110; story 4's night frame 0 measured about 40)
