@@ -1,0 +1,97 @@
+[
+ {
+  "text": "Day 3. Everyone must own a small monitor.",
+  "who": "narrator",
+  "lines": [
+   1
+  ]
+ },
+ {
+  "text": "In this town, the top comment under each film writes the next law.",
+  "who": "narrator",
+  "lines": [
+   2
+  ]
+ },
+ {
+  "text": "The comments have spoken.",
+  "who": "chorus",
+  "lines": [
+   3
+  ]
+ },
+ {
+  "text": "Mr. Dill measured every monitor. Old Gus brought his biggest one.",
+  "who": "narrator",
+  "lines": [
+   4
+  ],
+  "tts": "Mr. Dill, the town clerk, measured every monitor. Old Gus brought his biggest one."
+ },
+ {
+  "text": "Too big, said Mr. Dill, so Gus turned it sideways. Approved.",
+  "who": "narrator",
+  "lines": [
+   5
+  ]
+ },
+ {
+  "text": "Dad bought the smallest monitor in town. Reading it was another matter.",
+  "who": "narrator",
+  "lines": [
+   6
+  ]
+ },
+ {
+  "text": "His magnifying glass was enormous.",
+  "who": "narrator",
+  "lines": [
+   7
+  ]
+ },
+ {
+  "text": "The brother wanted a pet, Mom refused, so he read the law again.",
+  "who": "narrator",
+  "lines": [
+   8
+  ]
+ },
+ {
+  "text": "The law never said which monitor.",
+  "who": "narrator",
+  "lines": [
+   9
+  ],
+  "big": true
+ },
+ {
+  "text": "He got a monitor lizard, a small one.",
+  "who": "narrator",
+  "lines": [
+   10
+  ]
+ },
+ {
+  "text": "Mr. Dill checked. Legal.",
+  "who": "narrator",
+  "lines": [
+   11
+  ],
+  "tts": "Mr. Dill checked: monitor, yes, small, yes, legal."
+ },
+ {
+  "text": "Mom read the law twice, and the lizard stays.",
+  "who": "narrator",
+  "lines": [
+   12
+  ],
+  "tts": "Mom read the law twice, then once more, and the lizard stays."
+ },
+ {
+  "text": "Law 4 is yours.",
+  "who": "narrator",
+  "lines": [
+   13
+  ]
+ }
+]

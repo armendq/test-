@@ -1,0 +1,93 @@
+[
+ {
+  "i": 1,
+  "text": "Day 3. Everyone must own a small monitor.",
+  "who": "narrator",
+  "t0": 0.0,
+  "t1": 3.739
+ },
+ {
+  "i": 2,
+  "text": "In this town, the top comment under each film writes the next law.",
+  "who": "narrator",
+  "t0": 4.059,
+  "t1": 8.382
+ },
+ {
+  "i": 3,
+  "text": "The comments have spoken.",
+  "who": "chorus",
+  "t0": 8.702,
+  "t1": 10.388
+ },
+ {
+  "i": 4,
+  "text": "Mr. Dill measured every monitor. Old Gus brought his biggest one.",
+  "who": "narrator",
+  "t0": 10.748,
+  "t1": 15.37
+ },
+ {
+  "i": 5,
+  "text": "Too big, said Mr. Dill, so Gus turned it sideways. Approved.",
+  "who": "narrator",
+  "t0": 15.69,
+  "t1": 20.383
+ },
+ {
+  "i": 6,
+  "text": "Dad bought the smallest monitor in town. Reading it was another matter.",
+  "who": "narrator",
+  "t0": 20.703,
+  "t1": 25.357
+ },
+ {
+  "i": 7,
+  "text": "His magnifying glass was enormous.",
+  "who": "narrator",
+  "t0": 25.677,
+  "t1": 28.441
+ },
+ {
+  "i": 8,
+  "text": "The brother wanted a pet, Mom refused, so he read the law again.",
+  "who": "narrator",
+  "t0": 28.761,
+  "t1": 33.137
+ },
+ {
+  "i": 9,
+  "text": "The law never said which monitor.",
+  "who": "narrator",
+  "t0": 33.457,
+  "t1": 35.828
+ },
+ {
+  "i": 10,
+  "text": "He got a monitor lizard, a small one.",
+  "who": "narrator",
+  "t0": 37.377,
+  "t1": 39.717
+ },
+ {
+  "i": 11,
+  "text": "Mr. Dill checked. Legal.",
+  "who": "narrator",
+  "t0": 40.037,
+  "t1": 42.115
+ },
+ {
+  "i": 12,
+  "text": "Mom read the law twice, and the lizard stays.",
+  "who": "narrator",
+  "t0": 42.435,
+  "t1": 45.474
+ },
+ {
+  "i": 13,
+  "text": "Law 4 is yours.",
+  "who": "narrator",
+  "t0": 45.794,
+  "t1": 47.667
+ }
+]
