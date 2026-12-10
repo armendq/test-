@@ -1,0 +1,72 @@
+[
+ {
+  "i": 1,
+  "text": "What happens if you sleep with the light on?",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 2.106
+ },
+ {
+  "i": 2,
+  "text": "Hugo fell asleep under the big light.",
+  "who": "narrator",
+  "t0": 2.266,
+  "t1": 4.656
+ },
+ {
+  "i": 3,
+  "text": "His eyes are shut, but some light still gets through his eyelids.",
+  "who": "narrator",
+  "t0": 4.896,
+  "t1": 8.497
+ },
+ {
+  "i": 4,
+  "text": "His heart beats faster while he sleeps.",
+  "who": "narrator",
+  "t0": 8.777,
+  "t1": 11.089
+ },
+ {
+  "i": 5,
+  "text": "His brain gets more light sleep, and less deep sleep and REM sleep.",
+  "who": "narrator",
+  "t0": 11.309,
+  "t1": 15.21
+ },
+ {
+  "i": 6,
+  "text": "He never notices.",
+  "who": "narrator",
+  "t0": 15.51,
+  "t1": 16.87
+ },
+ {
+  "i": 7,
+  "text": "By morning, his body responds less to insulin.",
+  "who": "narrator",
+  "t0": 17.21,
+  "t1": 20.203
+ },
+ {
+  "i": 8,
+  "text": "In a lab study, one night of room light raised insulin resistance about fifteen percent.",
+  "who": "narrator",
+  "t0": 20.443,
+  "t1": 25.81
+ },
+ {
+  "i": 9,
+  "text": "In the dim room, it fell.",
+  "who": "narrator",
+  "t0": 26.11,
+  "t1": 27.988
+ },
+ {
+  "i": 10,
+  "text": "You slept through it. Your body didn't.",
+  "who": "narrator",
+  "t0": 28.388,
+  "t1": 30.692
+ }
+]
