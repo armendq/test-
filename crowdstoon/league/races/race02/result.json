@@ -1,0 +1,67 @@
+{
+  "series": "THE LEAGUE (Crowdstoon)",
+  "race": 2,
+  "date": "2026-12-10",
+  "seed_text": "league-2026-12-10-race-2",
+  "seed": "c595524f",
+  "engine": {
+    "kit": "league-kit 1.0.0",
+    "physics": "@dimforge/rapier3d-deterministic-compat 0.21.0",
+    "timestep": "1/120 s",
+    "record": "30 frames a second",
+    "node": "v22.23.5"
+  },
+  "course_file": "crowdstoon/league/races/race02/course.json",
+  "course_sha256": "12371aecce9ada73a5c6e6c8e6ec431c5ec82e0bc4751fd8c9046a2e957fed1a",
+  "recording_sha256": "15d0dc3cf7a8d641f2e58027641e0b8883ff7b9f6d53acc75ef52781b386b872",
+  "recording_frames": 554,
+  "winner_time": 10.943544176706826,
+  "order": [
+    {
+      "bib": 5,
+      "lane": 1,
+      "finish": 10.943544176706826,
+      "zAtCut": 59.912967681884766,
+      "place": 1
+    },
+    {
+      "bib": 1,
+      "lane": 3,
+      "finish": 11.228425501189262,
+      "zAtCut": 59.884281158447266,
+      "place": 2
+    },
+    {
+      "bib": 3,
+      "lane": 5,
+      "finish": 12.012411275465972,
+      "zAtCut": 59.81412887573242,
+      "place": 3
+    },
+    {
+      "bib": 2,
+      "lane": 4,
+      "finish": 12.381585551858015,
+      "zAtCut": 59.7598762512207,
+      "place": 4
+    },
+    {
+      "bib": 4,
+      "lane": 6,
+      "finish": 12.626178753180662,
+      "zAtCut": 59.74027633666992,
+      "place": 5
+    },
+    {
+      "bib": 6,
+      "lane": 2,
+      "finish": null,
+      "zAtCut": 30.743404388427734,
+      "place": 6
+    }
+  ],
+  "slips": 4,
+  "bumps": 2,
+  "sim_ms": 612,
+  "ran_at": "2026-12-10T14:57:00.737Z"
+}

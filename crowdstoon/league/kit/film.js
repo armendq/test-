@@ -184,15 +184,38 @@ function placeRacers(s, t) {
 // ---------------------------------------------------------------- the camera, precomputed over the whole recording (smooth, no whip pans: Y17 lesson)
 const cam = camera(55), VFH = Math.tan((55 / 2) * PI / 180), HFH = VFH * (W / H);
 const CAM0 = { p: V(0, 5.0, 10.9), l: V(0, 1.05, 1.4) }, CAM0b = { p: V(0, 4.85, 10.45), l: V(0, 1.05, 1.5) };
-const TRACK = (() => { const out = []; let p = CAM0b.p.clone(), l = CAM0b.l.clone(); const lead0 = DATA.result.order[0].finish;
+// FROM RACE 2 (FIT): the camera follows the leader by offsets smoothed RELATIVE to the leader (no lag behind a running pack), and its distance
+// is the smallest that keeps every racer of the shot, body width and feet to head, inside the frame (race 1 left its leader half out at the edge).
+// Races 0 and 1 keep the first camera (their frames do not change). Picture only: the recording is never touched.
+const FIT = DATA.race >= 2, PC = camera(55);
+function fitOz(list, lead, o, oz0, m = 0.8) { let oz = oz0;
+  for (let it = 0; it < 80; it++) { aim(PC, V(o.ox, o.oy, lead + oz), V(o.lx, o.ly, lead + o.lz)); let ok = true;
+    for (const v of list) { for (const dx of [-0.4, 0.4]) for (const yy of [0.05, 1.9]) { const q = V(v[0] + dx, yy, v[2]).project(PC); if (Math.abs(q.x) > m || q.y < -0.96 || q.z > 1) ok = false; } if (!ok) break; }
+    if (ok) return oz; oz += 0.2; } return oz; }
+function fitPath(i0, pick, look, cap) { const out = []; let c = null;
+  for (let i = i0; i < NF; i++) { const s = i / 30, rr = FR[i].r, lead = Math.max(...rr.map((v) => v[2])), list = pick(rr, lead), t = look(rr, lead, list);
+    t.oz = fitOz(list, lead, t, t.min);
+    if (!c) c = i0 === 0 ? { ox: CAM0b.p.x, oy: CAM0b.p.y, oz: CAM0b.p.z - lead, lx: CAM0b.l.x, ly: CAM0b.l.y, lz: CAM0b.l.z - lead } : Object.assign({}, t);
+    const k = i0 === 0 && s < 0.6 ? 0.03 : 0.07; for (const key of ['ox', 'oy', 'lx', 'ly', 'lz']) c[key] += (t[key] - c[key]) * k;
+    c.oz += (t.oz - c.oz) * (t.oz > c.oz ? Math.max(k, 0.3) : k * 0.6);            // pull back at once when the pack spreads, come in slowly
+    c.oz = Math.max(c.oz, fitOz(list, lead, c, c.oz));                               // and never leave a racer of the shot outside the frame
+    out[i] = { p: V(c.ox, c.oy, Math.min(lead + c.oz, cap)), l: V(c.lx, c.ly, lead + c.lz) }; }
+  return out; }
+const TRACK_FIT = FIT ? fitPath(0, (rr, lead) => rr.filter((v) => v[2] > lead - 14), (rr, lead, keep) => { const xs = keep.map((v) => v[0]), cx = (Math.max(...xs) + Math.min(...xs)) / 2, tail = Math.min(...keep.map((v) => v[2]));
+  return { ox: cx * 0.3, oy: Math.min(7.0, 4.4 + 0.2 * (lead - tail)), lx: cx * 0.5, ly: 0.9, lz: (tail - lead) / 2 + 0.6, min: 4.0 }; }, F + 12) : null;
+const CLOSE_FIT = FIT ? fitPath(Math.max(0, Math.round((TL.close - TL.GO) * 30)), (rr) => { const ord = rr.map((v, j) => [v[2], j]).sort((a, b) => b[0] - a[0]); return [rr[ord[0][1]], rr[ord[1][1]]]; },
+  (rr, lead, two) => { const mx = (two[0][0] + two[1][0]) / 2, gap = Math.abs(two[0][2] - two[1][2]); return { ox: mx * 0.5, oy: 2.3, lx: mx * 0.7, ly: 1.15, lz: Math.min(two[0][2], two[1][2]) - lead + 0.5 * Math.min(gap, 3), min: 4.6 }; }, F + 12) : null;
+const TRACK_OLD = (() => { const out = []; let p = CAM0b.p.clone(), l = CAM0b.l.clone(); const lead0 = DATA.result.order[0].finish;
   for (let i = 0; i < NF; i++) { const s = i / 30, rr = FR[i].r, zs = rr.map((v) => v[2]), lead = Math.max(...zs), keep = rr.filter((v) => v[2] > lead - 14);
     const tail = Math.min(...keep.map((v) => v[2])), xs = keep.map((v) => v[0]), xspan = Math.max(...xs) - Math.min(...xs), cx = (Math.max(...xs) + Math.min(...xs)) / 2, spread = lead - tail;
     const h = 4.4 + 0.2 * spread, need = (xspan + 1.7) / (2 * HFH), horiz = Math.sqrt(Math.max(9, need * need - (h - 1) * (h - 1)));
     let wp = V(cx * 0.35, h, Math.min(lead + horiz, F + 7.5)), wl = V(cx * 0.6, 0.9, (lead + tail) / 2 + 0.6);
     const k = s < 0.6 ? 0.03 : 0.06; p.lerp(wp, k); l.lerp(wl, k * 1.3); out.push({ p: p.clone(), l: l.clone() }); }
   return out; })();
+// race 2 on: the opening keeps the first camera (frame 0 framing), then blends into the leader-fit path by race time 2.6 s
+const TRACK = FIT ? TRACK_OLD.map((o, i) => { const w = ease(seg(i / 30, 1.3, 2.6)); return { p: o.p.clone().lerp(TRACK_FIT[i].p, w), l: o.l.clone().lerp(TRACK_FIT[i].l, w) }; }) : TRACK_OLD;
 // the close shot of the last 3 s: the leader and the nearest challenger, then the tape from beyond the line
-const CLOSE = (() => { const out = []; let p = null, l = null; const i0 = Math.max(0, Math.round((TL.close - TL.GO) * 30)), win = DATA.result.order[0].bib - 1;
+const CLOSE = FIT ? CLOSE_FIT : (() => { const out = []; let p = null, l = null; const i0 = Math.max(0, Math.round((TL.close - TL.GO) * 30)), win = DATA.result.order[0].bib - 1;
   for (let i = i0; i < NF; i++) { const rr = FR[i].r, ord = rr.map((v, j) => [v[2], j]).sort((a, b) => b[0] - a[0]), a = rr[ord[0][1]], b = rr[ord[1][1]];
     const w = rr[win], mx = (a[0] + b[0]) / 2, mz = Math.max(a[2], b[2]), xspan = Math.abs(a[0] - b[0]), gap = Math.abs(a[2] - b[2]), need = (xspan + 1.5) / (2 * HFH);
     const wp = V(mx * 0.5, 2.3, Math.min(mz + Math.max(4.6, need) + 0.5 * Math.min(gap, 5), F + 6.2)), wl = V(mx * 0.8, 1.15, Math.min(a[2], b[2]) + 0.5 * Math.min(gap, 3));
@@ -270,7 +293,7 @@ function standings(t, a = 1) { const u = t - TL.board, S = DATA.standings; if (a
 // ---------------------------------------------------------------- the film
 function frameOpen(t) {        // race 2: the race already running at frame 0 (PICK over the first second), the loop back to the start line
   if (t < TL.card) { const sR = simT(t); paintStreet(streetT(sR), Math.max(0, sR), camAt(sR));
-    word('PICK', 330, 170, { a: 1 - seg(t, 0.55, 0.95), fill: '#FFD84A' }); orderBoard(sR, seg(t, 0.95, 1.35)); return; }
+    word('PICK', 330, 170, { a: 1 - seg(t, 0.7, 1.0), fill: '#FFD84A' }); orderBoard(sR, seg(t, 1.0, 1.4)); return; }
   if (t < TL.loop) { paintCard(t); if (t < TL.board) cardOverlay(t); else { orderBoard(DATA.result.order[0].finish + 2, 1 - seg(t, TL.board, TL.board + 0.2)); standings(t, seg(t, TL.board, TL.board + 0.15)); } return; }
   // the loop: race time -pre to at, ending one frame before frame 0 (the start line, the green lamp and the beep, the burst off the line)
   const sR = TL.at - (TL.dur - t); paintStreet(streetT(sR), Math.max(0, sR), camAt(sR));
