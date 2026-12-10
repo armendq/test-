@@ -1,0 +1,40 @@
+{
+ "model": "eleven_v4",
+ "narrator": "el:dHd5gvgSOzSfduK4CvEg",
+ "narrator_name": "Ed - Late Night Announcer (community library, CONCEPT.md Y8)",
+ "direction": "[dry, serious news anchor, calm, unhurried]",
+ "set": {
+  "stability": 0.5,
+  "style": 0.15,
+  "similarity": 0.8
+ },
+ "tempo": 1.0,
+ "inner": 0.16,
+ "gap": 0.32,
+ "pause": {
+  "3": 0.6,
+  "4": 0.4,
+  "6": 0.55,
+  "9": 0.5,
+  "11": 0.8,
+  "12": 1.55
+ },
+ "lead": 0.0,
+ "tail": 0.25,
+ "chorus": {
+  "voices": [
+   "el:jSuBIjxMKhqIfb0wCK1F",
+   "el:BFd5oBc2DDna33pSi4Gf",
+   "el:FrS6cKLB1wg4WYgPa9GW"
+  ],
+  "direction": "[flat, deadpan]",
+  "set": {
+   "stability": 0.9,
+   "style": 0.0
+  },
+  "gain": 1.6,
+  "length": 1.6,
+  "dropped": "el:22N9cF8z0o7y23njdyaY (four layered voices were lost by Whisper in the full mix; three are heard, CONCEPT.md Y8 allows three)"
+ },
+ "sentence": 0.32
+}

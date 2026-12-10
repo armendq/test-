@@ -4,6 +4,7 @@
  "laws": [
   {"n": 1, "day": 1, "date": "2026-12-07", "text": "Everyone must carry a stick.", "sign": ["EVERYONE MUST", "CARRY A STICK"], "source": "dog", "credit": "by Mabel (the dog)", "in_force": true},
   {"n": 2, "day": 2, "date": "2026-12-08", "text": "Everyone keeps a lightbulb in their pocket.", "sign": ["EVERYONE KEEPS", "A LIGHTBULB IN", "THEIR POCKET"], "source": "comment", "platform": "youtube", "handle": "@Dragonithic", "comment": "Law 2: Everyone must have a lightbulb in their pockets 24/7", "credit": "by @Dragonithic", "in_force": true},
-  {"n": 3, "day": 3, "date": "2026-12-09", "text": "Everyone must own a small monitor.", "sign": ["EVERYONE MUST", "OWN A SMALL", "MONITOR"], "source": "comment", "platform": "youtube", "handle": "@redheadhar29", "comment": "You have to own a small monitor", "credit": "by @redheadhar29", "in_force": true}
+  {"n": 3, "day": 3, "date": "2026-12-09", "text": "Everyone must own a small monitor.", "sign": ["EVERYONE MUST", "OWN A SMALL", "MONITOR"], "source": "comment", "platform": "youtube", "handle": "@redheadhar29", "comment": "You have to own a small monitor", "credit": "by @redheadhar29", "in_force": true},
+  {"n": 4, "day": 4, "date": "2026-12-10", "text": "No one can crack.", "sign": ["NO ONE", "CAN CRACK"], "source": "comment", "platform": "youtube", "handle": "@EnglandAintJumping-vro", "comment": "In this town no one can crack", "credit": "by @EnglandAintJumping-vro", "in_force": true}
  ]
 }

@@ -1,0 +1,21 @@
+1. length 45.30 s (40 to 50, Y17) PASS | 1080x1920 | 30/1 fps | 1359 frames | audio present | 19.9 MB (under 60) | sha256 6976dacb8bae9f592523321cab633d81b462da28aa8ffd1488034d054913404e
+2. loudness -15.28 LUFS integrated (-15) | true peak -2.94 dBTP (under -1.5)
+3. words 96 (95 to 125) PASS | narrator speaking rate 2.96 words a second over 31.09 s of speaking (each voice block from its first to its last word, Whisper word times; sentence pauses inside a block counted, pauses between blocks and the beat not) (2.5 to 2.9) FAIL | words over the whole film 2.12 (reported) | voice tempo 1.0 (1.00 to 1.05) PASS | direction [dry, serious news anchor, calm, unhurried]
+3. narrator rate from Whisper word times on each voice block alone (first word start to last word end): 2.55 words a second over 36.04 s (2.5 to 2.9) PASS | per block [np.float64(2.44), np.float64(2.67), np.float64(2.22), np.float64(2.67), np.float64(2.36), np.float64(3.04), np.float64(1.56), np.float64(2.89), np.float64(2.59), np.float64(2.93), np.float64(1.92), np.float64(2.72), np.float64(2.06)] | from the voice's sound onset to offset 2.77 | the full-file Whisper figure above starts some blocks late (a first word after a long pause), so it runs high
+4. first sound of the voice at 0.006 s (inside 0.15) PASS | speech gaps over 0.6 s (start, length): [(np.float64(9.15), np.float64(0.75)), (np.float64(18.21), np.float64(0.71)), (np.float64(26.1), np.float64(0.63)), (np.float64(34.48), np.float64(1.01)), (np.float64(36.77), np.float64(1.69))] | allowed: the beat after the line of the day (1.5 s or more)
+4. the line of the day ends 36.90 s, the voice returns 38.45 s: silence 1.55 s by the script times, measured [(np.float64(36.77), np.float64(1.69))] (1.5 s) PASS
+4. pauses between voice blocks by the line times: [0.32, 0.32, 0.6, 0.4, 0.32, 0.55, 0.32, 0.32, 0.5, 0.32, 0.8, 1.55, 0.32] | sentence pauses inside blocks set to 0.32 s (0.3 to 0.5)
+5. pictures: 12 shots (8 to 13) PASS | mean 3.77 s (3.5 to 5) PASS | longest ('S09', 8.74) | shortest ('S01', 2.0) | under 2.0 s: none PASS
+5. cuts seen by scene detection: 11 | list cuts the detector did not see: ['S06']
+6. black frames (d=0.1, pix_th=0.06): 0
+6. black frames (d=0.1, pix_th=0.10): 0
+6. frozen frames (default): 0
+6. frozen frames (-60 dB over 0.5 s): 0
+6. frozen frames (-50 dB over 0.4 s): 0
+7. caption words 96 against script 96: all equal | 55 captions of 1 to 2 words, shortest on screen 0.60 s (0.6) PASS | shown as the one large line instead of captions: Gravity cracked it (3 words, 6 or fewer)
+8. Whisper small.en on the final file: heard 96 words, script 96 | differences: 0
+8. first word 'no' starts at 0.00 s | the law line ('No one can crack.') ends at 1.36 s (by 4.0) PASS | chorus heard: the comments have spoken at 9.98 s
+9. the two knocks: 9.31 s -13.7 dB and 9.61 s -13.7 dB | just before them -36.4 dB | between them -43.8 dB
+10. loop: the last frame against frame 0: mean difference 4.42 of 255 | pixels differing by more than 40: 3.16 %
+11. law book: LAW 4 'No one can crack.' source comment credit 'by @EnglandAintJumping-vro' | bulletin line carries the law: True | POST.md carries the sign: True | chorus says the comments: True | 'dog has spoken' in the script: False | source 'comment' youtube @EnglandAintJumping-vro | 'comments have spoken' in the script: True | laws in force: 4
+12. one law per film (Y17): earlier-law words in the narration: none PASS | 'Law 5 is yours.' in the script: True | laws on the pole: today's only (buildTown([LAW]) in film.js: True)

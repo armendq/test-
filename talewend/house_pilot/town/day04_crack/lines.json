@@ -1,0 +1,100 @@
+[
+ {
+  "i": 1,
+  "text": "No one can crack.",
+  "who": "narrator",
+  "t0": 0.0,
+  "t1": 1.673
+ },
+ {
+  "i": 2,
+  "text": "Not Dad's egg, and not even a smile.",
+  "who": "narrator",
+  "t0": 1.993,
+  "t1": 4.966
+ },
+ {
+  "i": 3,
+  "text": "In this town, your top comment becomes tomorrow's law.",
+  "who": "narrator",
+  "t0": 5.286,
+  "t1": 9.272
+ },
+ {
+  "i": 4,
+  "text": "The comments have spoken.",
+  "who": "chorus",
+  "t0": 9.872,
+  "t1": 11.495
+ },
+ {
+  "i": 5,
+  "text": "Mrs. Pell, the baker, still had a birthday cake to bake.",
+  "who": "narrator",
+  "t0": 11.895,
+  "t1": 15.892
+ },
+ {
+  "i": 6,
+  "text": "She iced the eggs instead.",
+  "who": "narrator",
+  "t0": 16.212,
+  "t1": 18.353
+ },
+ {
+  "i": 7,
+  "text": "Old Gus told his best joke in the square.",
+  "who": "narrator",
+  "t0": 18.903,
+  "t1": 21.828
+ },
+ {
+  "i": 8,
+  "text": "Nobody cracked.",
+  "who": "narrator",
+  "t0": 22.148,
+  "t1": 23.513
+ },
+ {
+  "i": 9,
+  "text": "For once, it was not the joke.",
+  "who": "narrator",
+  "t0": 23.833,
+  "t1": 26.222
+ },
+ {
+  "i": 10,
+  "text": "The sister still wanted her fried egg. Dad held the pan.",
+  "who": "narrator",
+  "t0": 26.722,
+  "t1": 30.85
+ },
+ {
+  "i": 11,
+  "text": "She climbed onto the bench, held it high, and let go.",
+  "who": "narrator",
+  "t0": 31.17,
+  "t1": 34.679
+ },
+ {
+  "i": 12,
+  "text": "Gravity cracked it.",
+  "who": "narrator",
+  "t0": 35.479,
+  "t1": 36.901
+ },
+ {
+  "i": 13,
+  "text": "By lunch, the bench had a long queue.",
+  "who": "narrator",
+  "t0": 38.451,
+  "t1": 41.339
+ },
+ {
+  "i": 14,
+  "text": "Law 5 is yours.",
+  "who": "narrator",
+  "t0": 41.659,
+  "t1": 43.793
+ }
+]
