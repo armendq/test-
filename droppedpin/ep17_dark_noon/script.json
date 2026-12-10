@@ -1,0 +1,21 @@
+[
+ "At noon, the councillor looks out. The sky over Hartford is black.",
+ "Many people believe the day of Judgment has come.",
+ "Candles burn in the houses. Birds go silent. Chickens go to roost.",
+ "The House of Representatives cannot work. It adjourns.",
+ "Now the Council debates adjourning too. They ask his opinion.",
+ {
+  "text": "I am against an adjournment.",
+  "who": "dialogue_m"
+ },
+ "If Judgment is coming, he says, he will be found doing his duty.",
+ {
+  "text": "I wish therefore that candles may be brought.",
+  "who": "dialogue_m"
+ },
+ "In many towns, rain tubs collect black ash of burnt leaves.",
+ "Two centuries later, scientists find fire scars in Ontario trees.",
+ "A massive fire burned there in seventeen eighty.",
+ "Its smoke could rise high and drift hundreds of miles.",
+ "Judgment Day was likely a fire in Canada."
+]

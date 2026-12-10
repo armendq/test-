@@ -1,0 +1,12 @@
+node_modules/
+package.json
+package-lock.json
+.ttscache/
+checks/
+chk/
+*.wav
+*.mp4
+*.jpg
+prov/
+parts/
+fc/
