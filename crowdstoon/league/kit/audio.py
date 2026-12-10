@@ -5,6 +5,12 @@ leader nears the tape, a cheer at the tape, the winner's sting, a wooden clack p
 import sys, json, numpy as np, soundfile as sf
 from scipy.signal import butter, lfilter
 D = json.load(open(sys.argv[1])); OUT = sys.argv[2]; TL = D['timeline']; FR = D['rec']['frames']; EV = D['rec']['events']
+# race 2 (CONCEPT.md L2 exception): frame 0 is race time `at`. The sound is mixed on the lineup timeline (GO at 1.8 s) and then cut:
+# film = [race time at .. the end of the standings] + [race time -pre .. at] (the loop), so the last sample flows into the first.
+OPEN = TL.get('open') == 'running'; TLF = TL
+if OPEN:
+    AT, PRE = TL['at'], TL['pre']; SH = 1.8 + AT
+    TL = dict(TL, GO=1.8, beeps=[0.6, 1.2, 1.8], finish=TL['finish'] + SH, close=TL['close'] + SH, card=TL['card'] + SH, board=TL['board'] + SH, loop=TL['loop'] + SH, dur=TL['loop'] + SH + 0.5)
 SR = 44100; DUR = TL['dur']; N = int(round(DUR * SR)); rng = np.random.default_rng(20261208)
 STRIDE = D['strides']                              # metres per running cycle (racers.js), two footfalls a cycle
 L = np.zeros(N); Rr = np.zeros(N)
@@ -67,6 +73,11 @@ add(band(noise(1.6), 300, 4000) * np.exp(-np.arange(int(1.6 * SR)) / SR / 0.6), 
 for f, g in ((523.25, 0.3), (659.25, 0.25), (783.99, 0.25), (1046.5, 0.2)): add(brass(f), CARD + 0.02, g)          # the sting: C major, our own voicing
 add(band(noise(0.8), 4000, 14000) * np.exp(-np.arange(int(0.8 * SR)) / SR / 0.25), CARD, 0.25)
 for k in range(6): add(clack(), BOARD + 0.05 + k * 0.05, 0.4, pan=0.1 * (k - 2.5))
+# ---------- race 2: cut the lineup-timeline mix into the running-start film (see the top)
+if OPEN:
+    a0, a1, b0 = int(round(SH * SR)), int(round((TLF['loop'] + SH) * SR)), int(round((1.8 - PRE) * SR)); nb = int(round(TLF['dur'] * SR)) - (a1 - a0); x = int(0.015 * SR)
+    def cut(X): A = X[a0:a1].copy(); B = X[b0:b0 + nb].copy(); A[-x:] *= np.linspace(1, 0, x); B[:x] *= np.linspace(0, 1, x); return np.concatenate([A, B])
+    L, Rr = cut(L), cut(Rr); DUR = TLF['dur']; TL = TLF
 # ---------- mix
 out = np.stack([L, Rr], 1); pk = np.abs(out).max(); out = out / pk * 0.9
 fade = int(0.02 * SR); out[:fade] *= np.linspace(0.6, 1, fade)[:, None]; out[-fade:] *= np.linspace(1, 0.6, fade)[:, None]      # soft edges, the loop meets itself

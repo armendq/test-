@@ -29,7 +29,14 @@ const DIR = dirname(coursePath), course = JSON.parse(readFileSync(coursePath, 'u
 if (course.race !== race) { console.error(`course file says race ${course.race}, command says race ${race}`); process.exit(2); }
 const S = seedFor(date, race), P = (f) => join(DIR, f), sh = (cmd, args, o = {}) => { const r = spawnSync(cmd, args, Object.assign({ stdio: 'inherit', cwd: KIT }, o)); if (r.status !== 0) { console.error('FAILED:', cmd, args.join(' ')); process.exit(1); } };
 const GO = 1.8, TAIL = { card: 0.7, cardLen: 2.2, boardLen: 1.9, loopLen: 0.8 };
-const timeline = (W) => { const finish = GO + W, card = finish + TAIL.card, board = card + TAIL.cardLen, loop = board + TAIL.boardLen; return { GO, beeps: [0.6, 1.2, 1.8], close: finish - 3.0, finish, card, board, loop, dur: Math.round((loop + TAIL.loopLen) * 30) / 30 }; };
+// course.film.open "running" (CONCEPT.md L2, the race 2 exception): no standing lineup. Frame 0 is race time `at` (everyone already running),
+// the race runs on from there, and the loop at the end shows race time -pre to `at` (the start line, the GO lamp and beep, the burst off the line),
+// so the last frame flows into frame 0. Nothing of the race is left out; the first `at` seconds sit in the loop. Without course.film: the lineup film (races 0 and 1).
+const OPEN = course.film && course.film.open === 'running' ? { at: course.film.at ?? 0.8, pre: course.film.pre ?? 0.4 } : null;
+const timeline = (W) => {
+  if (OPEN) { const G = -OPEN.at, finish = G + W, card = finish + TAIL.card, board = card + TAIL.cardLen, loop = board + TAIL.boardLen;
+    return { open: 'running', at: OPEN.at, pre: OPEN.pre, GO: G, beeps: [], close: finish - 3.0, finish, card, board, loop, dur: Math.round((loop + OPEN.pre + OPEN.at) * 30) / 30 }; }
+  const finish = GO + W, card = finish + TAIL.card, board = card + TAIL.cardLen, loop = board + TAIL.boardLen; return { GO, beeps: [0.6, 1.2, 1.8], close: finish - 3.0, finish, card, board, loop, dur: Math.round((loop + TAIL.loopLen) * 30) / 30 }; };
 const T0 = Date.now(), log = (...a) => console.log(`[league ${((Date.now() - T0) / 1000).toFixed(1)} s]`, ...a);
 
 async function partSeed() { log(`seed text "${S.text}" -> sha256 first 8 hex ${S.hex} (${S.seed})`); }

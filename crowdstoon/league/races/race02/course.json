@@ -1,0 +1,14 @@
+{
+  "series": "THE LEAGUE (Crowdstoon)",
+  "race": 2,
+  "note": "Race 2 course (build of 2026-12-10). Under race 1 no eligible comment proposed an obstacle (L9), so Mabel the dog picked the new one: a mud patch in slot 1. Race 1's obstacles moved one slot down. film.open running: the race 2 exception of CONCEPT.md L2 (root TODAY line of 2026-12-10, 17c); a later race drops it unless its own order keeps it.",
+  "street": { "length": 55, "lanes": 6, "laneWidth": 1.05 },
+  "obstacles": [
+    { "slot": 1, "type": "mud", "since": 2, "source": { "kind": "dog" } },
+    { "slot": 2, "type": "wet", "since": 1, "source": { "kind": "dog" } },
+    { "slot": 3, "type": "crates", "since": 1, "source": { "kind": "dog" } },
+    { "slot": 4, "type": "sheep", "since": 1, "source": { "kind": "dog" } }
+  ],
+  "rules": [],
+  "film": { "open": "running", "at": 0.8, "pre": 0.4 }
+}

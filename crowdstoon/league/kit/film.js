@@ -13,6 +13,9 @@ const INK = '#221A36', WOOD = '#8A5A32', WOODL = '#B07A46', CREAM = '#FFF3D6';
 const col = (b) => new THREE.Color(BIB_COLORS[b - 1]).getHex();
 const fr = (s) => FR[clamp(Math.round(s * 30), 0, NF - 1)];          // the recorded frame at sim time s
 const simT = (t) => t - TL.GO;
+// race 2 (CONCEPT.md L2 exception, league.js timeline): frame 0 is the race already running; the loop shows the start. Lamps, fans and the
+// other loops run on "street time" = race time + 1.8 s, which equals film time in the lineup opening of races 0 and 1 (their frames do not change).
+const OPEN = TL.open === 'running', GO_ST = 1.8, BEEPS_ST = [0.6, 1.2, 1.8], streetT = (sR) => sR + GO_ST;
 
 // ---------------------------------------------------------------- the street
 const scene = new THREE.Scene();
@@ -75,7 +78,7 @@ const fans = [['kid', -1, 2.6], ['sister', -1, 3.6], ['gus', 1, 2.4], ['brother'
 // ---------------------------------------------------------------- the obstacles (from the course file; moving ones from the recording)
 const plankTex = canvasTex(128, 128, (q, w, h) => { q.fillStyle = '#C98E52'; q.fillRect(0, 0, w, h); q.fillStyle = '#A9703D'; for (let i = 0; i < 4; i++) q.fillRect(0, i * 32 + 28, w, 4); q.strokeStyle = '#7E5129'; q.lineWidth = 10; q.strokeRect(5, 5, w - 10, h - 10); q.beginPath(); q.moveTo(8, 8); q.lineTo(w - 8, h - 8); q.stroke(); });
 const crateM = new THREE.MeshStandardMaterial({ map: plankTex, roughness: 0.85 });
-const crateMeshes = [], sheepMeshes = [], SPRAY = [];
+const crateMeshes = [], sheepMeshes = [], SPRAY = [], MUD = [];
 for (const ob of Lc.obs) {
   if (ob.type === 'wet') {                // dark, glossy wet cobbles, puddles, and a sprinkler on each side spraying across the street
     const wetTex = cobble.clone(); wetTex.needsUpdate = true; wetTex.repeat.set(Lc.fenceX * 2 / 1.6, (ob.z1 - ob.z0) / 1.6);
@@ -85,7 +88,18 @@ for (const ob of Lc.obs) {
     for (const s of [-1, 1]) { const g = grp({ p: [s * (Lc.fenceX + 0.05), 0, ob.z + 0.6], to: scene }); cyl(0.12, 0.16, 0.22, soft(0x3F7F6A, { roughness: 0.5 }), { p: [0, 0.11, 0], to: g }, 14); cyl(0.04, 0.04, 0.2, soft(0xB8BCC4, { metalness: 0.6, roughness: 0.3 }), { p: [0, 0.3, 0], to: g, cast: false }, 8);
       const drops = []; for (let j = 0; j < 90; j++) { const m = mesh(dropG, dropM, { to: scene, cast: false }); m.scale.set(1, 1.8, 1); drops.push({ m, k: j / 90, a: (j % 3 - 1) * 0.12 }); } SPRAY.push({ s, z: ob.z + 0.6, drops }); }
   }
-  if (ob.type === 'mud') mesh(new THREE.PlaneGeometry(Lc.half * 2 + 0.2, ob.z1 - ob.z0), soft(0x6B4A2E, { roughness: 1 }), { r: [-PI / 2, 0, 0], p: [0, 0.012, ob.z], to: scene, cast: false });
+  if (ob.type === 'mud') {                // a puddly mud patch with ragged edges and wet shine; racers in it kick up brown splashes (render only, from the recording)
+    const mw = Lc.half * 2 + 0.6, ml = ob.z1 - ob.z0 + 0.5, mudTex = canvasTex(1024, Math.round(1024 * ml / mw), (q, w, h) => { const r = rnd(41); q.clearRect(0, 0, w, h);
+      const blob = (x, y, rx, ry, c) => { q.fillStyle = c; q.beginPath(); for (let k = 0; k <= 24; k++) { const a = k / 24 * 2 * PI, j = 0.78 + 0.22 * r(); const px = x + Math.cos(a) * rx * j, py = y + Math.sin(a) * ry * j; k ? q.lineTo(px, py) : q.moveTo(px, py); } q.closePath(); q.fill(); };
+      const ex = w * 0.035, ey = h * 0.14; blob(w / 2, h / 2, w / 2 - ex, h / 2 - ey, '#5B3B22');
+      for (let i = 0; i < 26; i++) blob(ex + r() * (w - 2 * ex), ey + r() * (h - 2 * ey), 30 + r() * 70, 14 + r() * 30, i % 3 ? '#4A2F1A' : '#6E4A2C');
+      for (let i = 0; i < 16; i++) blob(ex * 2 + r() * (w - 4 * ex), ey * 1.6 + r() * (h - 3.2 * ey), 24 + r() * 46, 8 + r() * 16, 'rgba(150,118,84,0.55)');
+      for (let i = 0; i < 40; i++) blob(r() * w, ey * 0.5 + r() * (h - ey), 6 + r() * 14, 4 + r() * 8, '#5B3B22'); });
+    mesh(new THREE.PlaneGeometry(mw, ml), new THREE.MeshStandardMaterial({ map: mudTex, transparent: true, alphaTest: 0.4, roughness: 0.42, metalness: 0.08 }), { r: [-PI / 2, 0, 0], p: [0, 0.012, ob.z], to: scene, cast: false });
+    const dropM = soft(0x4E3220, { roughness: 0.6 }), dropG = new THREE.SphereGeometry(0.045, 6, 4), drops = [];
+    for (let b = 0; b < 6; b++) for (let j = 0; j < 9; j++) { const m = mesh(dropG, dropM, { to: scene, cast: false }); m.visible = false; drops.push({ m, b, k: j / 9, a: ((j * 7) % 9) / 8 - 0.5 }); }
+    MUD.push({ z0: ob.z0, z1: ob.z1, drops });
+  }
   if (ob.type === 'bump') { const tx = canvasTex(256, 32, (q, w, h) => { for (let i = 0; i < 8; i++) { q.fillStyle = i % 2 ? '#FFFFFF' : '#F7C948'; q.fillRect(i * 32, 0, 32, h); } }); tx.wrapS = THREE.RepeatWrapping; tx.repeat.set(3, 1);
     const a = Math.acos((ob.p.r - ob.p.h) / ob.p.r), geo = new THREE.CylinderGeometry(ob.p.r, ob.p.r, Lc.half * 2 + 0.2, 40, 1, true, PI / 2 - a, 2 * a); geo.rotateZ(PI / 2);
     mesh(geo, new THREE.MeshStandardMaterial({ map: tx, roughness: 0.7 }), { p: [0, ob.p.h - ob.p.r, ob.z], to: scene, cast: false }); }
@@ -155,11 +169,14 @@ function placeRacers(s, t) {
   racers.forEach((R0, i) => { const v = fr0.r[i]; const spin = poseRace(R0, v, t, i, R0.b === win); R0.f.at(v[0], v[1] - 0.825, v[2], HEAD[i][ix] + spin); });
   fr0.c.forEach((c, i) => { const m = crateMeshes[i]; m.position.set(c[0], c[1], c[2]); m.quaternion.set(c[3], c[4], c[5], c[6]); });
   fr0.s.forEach((p, i) => { const S = sheepMeshes[i]; S.g.position.set(p[0], 0, p[1]); S.g.rotation.y = S.dir > 0 ? 0 : PI; const ph = p[0] * 7; S.legs.forEach((l, j) => (l.rotation.z = Math.sin(ph + (j === 0 || j === 3 ? 0 : PI)) * 0.4)); });
+  // mud splashes: drops arc up behind the feet of every racer that is in the mud in this recorded frame (picture only)
+  for (const M of MUD) for (const d of M.drops) { const v = fr0.r[d.b], inMud = v[2] > M.z0 - 0.1 && v[2] < M.z1 + 0.2 && Math.hypot(v[3], v[4]) > 0.4;
+    d.m.visible = inMud; if (!inMud) continue; const u = (d.k + s * 2.6) % 1; d.m.position.set(v[0] + d.a * 0.5 * u, 0.05 + 0.75 * u * (1 - u) * 2, v[2] - 0.15 - 0.55 * u); }
   // the tape breaks at the winner's crossing
   const tw = DATA.result.order[0].finish, ts = s - tw;
   if (ts < 0) { tapeL.rotation.set(0, 0, 0); tapeR.rotation.set(0, 0, 0); tapeL.scale.x = tapeR.scale.x = 1; }
   else { const u = eout(seg(ts, 0, 0.5)); tapeL.rotation.set(0.3 * u, -1.0 * u, -1.1 * u); tapeR.rotation.set(0.3 * u, 1.0 * u, 1.1 * u); }
-  fans.forEach((F0, i) => { const w = Math.sin(t * 6 + F0.ph), up = t > TL.GO ? 1 : 0.4; F0.f.pose({ armL: { f: 2.6 * up + 0.3 * w, o: 0.3, e: 0.3 }, armR: { f: 2.6 * up - 0.3 * w, o: 0.3, e: 0.3 }, drop: -0.02 * Math.abs(w), joy: up > 0.5 ? 1 : 0, smile: 0.9, gape: up > 0.5 ? 0.5 : 0 }); });
+  fans.forEach((F0, i) => { const w = Math.sin(t * 6 + F0.ph), up = t > GO_ST ? 1 : 0.4; F0.f.pose({ armL: { f: 2.6 * up + 0.3 * w, o: 0.3, e: 0.3 }, armR: { f: 2.6 * up - 0.3 * w, o: 0.3, e: 0.3 }, drop: -0.02 * Math.abs(w), joy: up > 0.5 ? 1 : 0, smile: 0.9, gape: up > 0.5 ? 0.5 : 0 }); });
   for (const sp of SPRAY) for (const d of sp.drops) { const u = (d.k + t * 0.9) % 1, reach = Lc.fenceX * 1.1; d.m.position.set(-sp.s * reach * u + sp.s * Lc.fenceX, 0.3 + 3.6 * u * (1 - u), sp.z + d.a * u * 1.2); }
   mabel.pose({ sit: 1, tail: 0.6, wag: Math.sin(t * 9) * 0.6, head: [0.4, 0.1], tongue: s > tw ? 1 : 0, earUp: 0.2 });
 }
@@ -180,9 +197,10 @@ const CLOSE = (() => { const out = []; let p = null, l = null; const i0 = Math.m
     const w = rr[win], mx = (a[0] + b[0]) / 2, mz = Math.max(a[2], b[2]), xspan = Math.abs(a[0] - b[0]), gap = Math.abs(a[2] - b[2]), need = (xspan + 1.5) / (2 * HFH);
     const wp = V(mx * 0.5, 2.3, Math.min(mz + Math.max(4.6, need) + 0.5 * Math.min(gap, 5), F + 6.2)), wl = V(mx * 0.8, 1.15, Math.min(a[2], b[2]) + 0.5 * Math.min(gap, 3));
     if (!p) { p = wp.clone(); l = wl.clone(); } p.lerp(wp, 0.12); l.lerp(wl, 0.15); out[i] = { p: p.clone(), l: l.clone() }; } return out; })();
-function raceCam(t) { const s = simT(t), i = clamp(Math.round(s * 30), 0, NF - 1);
-  if (t < TL.GO) { const u = ease(seg(t, 0, TL.GO)); return { p: CAM0.p.clone().lerp(CAM0b.p, u), l: CAM0.l.clone().lerp(CAM0b.l, u) }; }
-  if (t >= TL.close && CLOSE[i]) return CLOSE[i]; return TRACK[i]; }
+function camAt(s) { const i = clamp(Math.round(s * 30), 0, NF - 1);           // s: race time (negative before GO)
+  if (s < 0) { if (OPEN) return { p: CAM0b.p.clone(), l: CAM0b.l.clone() }; const u = ease(seg(s + GO_ST, 0, GO_ST)); return { p: CAM0.p.clone().lerp(CAM0b.p, u), l: CAM0.l.clone().lerp(CAM0b.l, u) }; }
+  if (s + TL.GO >= TL.close && CLOSE[i]) return CLOSE[i]; return TRACK[i]; }
+function raceCam(t) { return camAt(simT(t)); }
 
 // ---------------------------------------------------------------- the live order (a wooden town scoreboard, L7)
 const placeAt = (s) => { const fr0 = fr(s), res = DATA.result.order; return fr0.r.map((v, i) => ({ b: i + 1, z: v[2], fin: res.find((o) => o.bib === i + 1).finish })).sort((a, b) => {
@@ -207,7 +225,7 @@ const vg = (() => { const c = document.createElement('canvas'); c.width = W / 4;
 // ---------------------------------------------------------------- the race and the lineup
 function paintStreet(t, s, camPose, o = {}) {
   placeRacers(s, t);
-  lamps.forEach((m, k) => { const on = t >= TL.beeps[k] && t < TL.GO + 0.9 && !o.loop; m.emissive.setHex(on ? (k === 2 ? 0x2FE06A : 0xFFB020) : 0x000000); m.color.setHex(on ? (k === 2 ? 0x2FE06A : 0xFFB020) : 0x5A5048); });
+  lamps.forEach((m, k) => { const on = t >= BEEPS_ST[k] && t < GO_ST + 0.9 && !o.loop; m.emissive.setHex(on ? (k === 2 ? 0x2FE06A : 0xFFB020) : 0x000000); m.color.setHex(on ? (k === 2 ? 0x2FE06A : 0xFFB020) : 0x5A5048); });
   aim(cam, camPose.p, camPose.l); setSun(camPose.l.x, camPose.l.z); R.render(scene, cam); ctx.drawImage(R.domElement, 0, 0); ctx.drawImage(vg, 0, 0, W, H);
 }
 // ---------------------------------------------------------------- the winner card: the winner on a wooden podium past the line, confetti in its colour (L8)
@@ -250,8 +268,17 @@ function standings(t, a = 1) { const u = t - TL.board, S = DATA.standings; if (a
   ctx.restore(); }
 
 // ---------------------------------------------------------------- the film
+function frameOpen(t) {        // race 2: the race already running at frame 0 (PICK over the first second), the loop back to the start line
+  if (t < TL.card) { const sR = simT(t); paintStreet(streetT(sR), Math.max(0, sR), camAt(sR));
+    word('PICK', 330, 170, { a: 1 - seg(t, 0.55, 0.95), fill: '#FFD84A' }); orderBoard(sR, seg(t, 0.95, 1.35)); return; }
+  if (t < TL.loop) { paintCard(t); if (t < TL.board) cardOverlay(t); else { orderBoard(DATA.result.order[0].finish + 2, 1 - seg(t, TL.board, TL.board + 0.2)); standings(t, seg(t, TL.board, TL.board + 0.15)); } return; }
+  // the loop: race time -pre to at, ending one frame before frame 0 (the start line, the green lamp and the beep, the burst off the line)
+  const sR = TL.at - (TL.dur - t); paintStreet(streetT(sR), Math.max(0, sR), camAt(sR));
+  standings(TL.loop, 1 - seg(t, TL.loop, TL.loop + 0.22)); word('PICK', 330, 170, { a: seg(sR, -0.12, 0.08), fill: '#FFD84A' });
+}
 function frame(t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
+  if (OPEN) return frameOpen(t);
   if (t < TL.card) { const s = Math.max(0, simT(t)); paintStreet(t, s, raceCam(t));
     if (t < TL.GO + 0.35) word('PICK', 330, 170, { a: 1 - seg(t, TL.GO, TL.GO + 0.35), fill: '#FFD84A' });
     orderBoard(s, seg(t, TL.GO + 0.8, TL.GO + 1.2)); return; }
