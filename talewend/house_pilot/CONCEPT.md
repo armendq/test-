@@ -27,7 +27,7 @@ Status 2026-12-04: CONCEPT ONLY. Nothing written, built or scheduled. No task pr
 22. Fear holds until the last third, campfire level. No line explains the threat away before the twist (F2).
 23. All six act: the narrator, the brother, the sister, Mom, Dad and Mabel each do one thing only they would do (F3).
 24. The last line is a short punchline that calls back the nickname or a setup line. The last picture loops into frame 0 (F11).
-25. 340 to 460 words, 95 to 125 s, 3.5 to 3.8 words a second on the final file. A new picture every 1.2 to 1.5 s. No pause over 0.4 s and no picture over 2 s, except one hold at the twist (F5, F12).
+25. 340 to 460 words, 95 to 125 s, 3.5 to 3.8 words a second on the final file. EXCEPTION for house story 8 (built 2026-12-10 15:07): 190 to 250 words, 55 to 75 s, by the root TODAY line of 2026-12-10 (H28, a one-film test of percentage viewed). A new picture every 1.2 to 1.5 s. No pause over 0.4 s and no picture over 2 s, except one hold at the twist (F5, F12).
 26. The series music-box phrase of 1 to 2 s under sentence one and again at the loop. Faces and a music bed carry the feeling (F6, F13).
 27. Title: the micro-story, concrete noun first, no number in front (LEAD PLAN 26b).
 28. NEVER a law pole, law sign, bulletin, crowd chorus or "Day N". They belong to Crowdstoon. Talewend is the family at home with the framed serif card and warm lamp light.
