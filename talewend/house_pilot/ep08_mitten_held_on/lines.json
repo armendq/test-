@@ -1,0 +1,100 @@
+[
+ {
+  "i": 1,
+  "text": "In our town, eleven-year-olds walked to school alone.",
+  "who": "narrator",
+  "t0": 0.03,
+  "t1": 2.589
+ },
+ {
+  "i": 2,
+  "text": "Then our house gave back a mitten. It held my hand.",
+  "who": "narrator",
+  "t0": 2.649,
+  "t1": 5.386
+ },
+ {
+  "i": 3,
+  "text": "Miss Snip watched the crossing. Holding hands? Back on the baby rope.",
+  "who": "narrator",
+  "t0": 5.446,
+  "t1": 8.97
+ },
+ {
+  "i": 4,
+  "text": "Mom tried the freezer. It held the ice tray.",
+  "who": "narrator",
+  "t0": 9.03,
+  "t1": 11.249
+ },
+ {
+  "i": 5,
+  "text": "It grabbed my brother's nose. My sister drew it a face.",
+  "who": "narrator",
+  "t0": 11.309,
+  "t1": 14.221
+ },
+ {
+  "i": 6,
+  "text": "It kept tugging me toward the hedge. Something in it sniffled.",
+  "who": "narrator",
+  "t0": 14.281,
+  "t1": 17.289
+ },
+ {
+  "i": 7,
+  "text": "Mabel wagged at the hedge. Dad said Mom was shopping.",
+  "who": "narrator",
+  "t0": 17.349,
+  "t1": 20.095
+ },
+ {
+  "i": 8,
+  "text": "Monday, Miss Snip raised her whistle. Alone?",
+  "who": "narrator",
+  "t0": 20.155,
+  "t1": 22.501
+ },
+ {
+  "i": 9,
+  "text": "The mitten let go, dove into the hedge, and came out holding Mom.",
+  "who": "narrator",
+  "t0": 22.561,
+  "t1": 25.678
+ },
+ {
+  "i": 10,
+  "text": "Every morning, she'd walked me to school. From the bushes.",
+  "who": "narrator",
+  "t0": 26.798,
+  "t1": 29.728
+ },
+ {
+  "i": 11,
+  "text": "Mom lost it here when she was eleven. She couldn't hold my hand anymore. So it did.",
+  "who": "narrator",
+  "t0": 29.788,
+  "t1": 33.417
+ },
+ {
+  "i": 12,
+  "text": "Miss Snip's own mom was in the next hedge.",
+  "who": "narrator",
+  "t0": 33.477,
+  "t1": 35.748
+ },
+ {
+  "i": 13,
+  "text": "I thought I was learning to let go. So was Mom.",
+  "who": "narrator",
+  "t0": 35.808,
+  "t1": 38.161
+ },
+ {
+  "i": 14,
+  "text": "Now I walk alone. The hedge behind me sniffles.",
+  "who": "narrator",
+  "t0": 38.221,
+  "t1": 40.97
+ }
+]

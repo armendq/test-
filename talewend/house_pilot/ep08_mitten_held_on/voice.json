@@ -1,0 +1,43 @@
+{
+ "tempo": 1.22,
+ "inner": 0.07,
+ "gap": 0.06,
+ "tail": 0.3,
+ "lead": 0.03,
+ "set": {
+  "stability": 0.3,
+  "style": 0.55,
+  "similarity": 0.8
+ },
+ "line": {
+  "6": {
+   "gain": 0.92
+  },
+  "8": {
+   "gain": 0.92
+  }
+ },
+ "take": {
+  "6": 3,
+  "12": 2
+ },
+ "pause": {
+  "9": 1.12
+ },
+ "say": {
+  "1": "[dry, amused] In our town, eleven-year-olds walked to school alone.",
+  "2": "[dry, a little spooky] Then our house gave back a mitten. It held my hand.",
+  "3": "[dry, amused] Miss Snip watched the crossing. Holding hands? Back on the baby rope.",
+  "4": "[dry, amused] Mom tried the freezer. It held the ice tray.",
+  "5": "[dry, amused] It grabbed my brother's nose. My sister drew it a face.",
+  "6": "[hushed, a little spooky, clearly, crisp T] It kept tugging me toward the hedge. Something in it sniffled.",
+  "7": "[dry, amused] Mabel wagged at the hedge. Dad said Mom was shopping.",
+  "8": "[hushed, tense] Monday, Miss Snip raised her whistle. Alone?",
+  "9": "[quick, surprised] The mitten let go, dove into the hedge, and came out holding Mom.",
+  "10": "[soft, amazed] Every morning, she'd walked me to school. From the bushes.",
+  "11": "[soft, warm] Mom lost it here when she was eleven. She couldn't hold my hand anymore. So it did.",
+  "12": "[dry, amused, clearly] Miss Snip's own mom was in the next hedge.",
+  "13": "[soft, warm] I thought I was learning to let go. So was Mom.",
+  "14": "[warm, a small smile] Now I walk alone. The hedge behind me sniffles."
+ }
+}
