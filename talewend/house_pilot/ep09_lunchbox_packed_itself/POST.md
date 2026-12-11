@@ -1,6 +1,6 @@
 Post data for story 9, The Lunchbox That Packed Itself. The build run schedules it itself once every check passes (WORKORDER.md point 13). No review step (owner order of 2026-12-05 about 12:00).
 
-Slot: 2026-12-13 03:30 Europe/Budapest on Talewend, a NEW post (createScheduledPost). Read the queue first: never a second post between 02:45 and 04:15.
+Slot: first scheduled for 2026-12-13 03:30 Europe/Budapest on Talewend (createScheduledPost). MOVED to 2026-12-13 14:00 the same evening by this run, in the same queue item, under the read-first line POSTING SLOTS (owner order of 2026-12-11 15:06: Talewend posts at 14:00). Never a second Talewend post within 45 minutes of 14:00 that day.
 
 Talewend, Metricool blogId 8346815, providers instagram, tiktok and youtube.
 

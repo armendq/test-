@@ -1,6 +1,6 @@
 # The House That Keeps Things, story 9: The Lunchbox That Packed Itself (Talewend, fiction)
 
-Built and hosted on 2026-12-11 by the recurring task "Talewend: house story daily" (15:07 Prague run) for 2026-12-13 03:30 Europe/Budapest on Talewend (Instagram Reel, TikTok, YouTube Short), no review step (owner order of 2026-12-05, CONCEPT.md F7). Written on story 5's package (root STATE.md read-first line TALEWEND: STORY 5 IS A WINNER) with story 8's length by the TODAY line of 2026-12-11 (30 to 45 s, 105 to 170 words; H28 sample 2). The post identifier sits in the private project doc, not here.
+Built and hosted on 2026-12-11 by the recurring task "Talewend: house story daily" (15:07 Prague run) for Talewend (Instagram Reel, TikTok, YouTube Short): first scheduled for 2026-12-13 03:30 Europe/Budapest by the task prompt, then moved in place to 2026-12-13 14:00 by the read-first line POSTING SLOTS (owner order of 2026-12-11 15:06, committed during this run), no review step (owner order of 2026-12-05, CONCEPT.md F7). Written on story 5's package (root STATE.md read-first line TALEWEND: STORY 5 IS A WINNER) with story 8's length by the TODAY line of 2026-12-11 (30 to 45 s, 105 to 170 words; H28 sample 2). The post identifier sits in the private project doc, not here.
 
 SCRIPT REVIEW UNAVAILABLE: gate 2 could not reach ChatGPT or Grok (the server browser failed every action, two tries each). The run scored the script itself against the series rules; record in `script_final.md`.
 
