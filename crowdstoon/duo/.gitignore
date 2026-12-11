@@ -1,0 +1,8 @@
+# never committed: media, renders, stills, sound files, node modules
+node_modules/
+*.mp4
+*.wav
+*.jpg
+*.png
+*.log
+parts.txt

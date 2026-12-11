@@ -1,0 +1,12 @@
+1. length 20.50 s (15 to 30) PASS | 1080x1920 PASS | 30/1 fps PASS | 615 frames | yuv420p | audio AAC 44100 Hz 2 ch PASS | 11.46 MB | sha256 61df9415f677c71cc136fb9e087fbd2da64d3b9026f942f74b17fde1be59988e
+2. loudness -14.88 LUFS integrated (-15 +/- 1) PASS | true peak -2.89 dBTP (under -1.5) PASS
+3. black frames (d=0.1, pix_th=0.06): 0 PASS
+3. black frames (d=0.1, pix_th=0.10): 0 PASS
+4. frozen frames (default -60 dB over 2 s): 0 PASS
+4. frozen frames (-60 dB over 0.5 s): 0 PASS
+4. frozen frames (-50 dB over 0.4 s): 0 PASS
+5. loop: last frame against frame 0: mean difference 4.76 of 255 | pixels differing by more than 40: 4.43 % PASS
+6. motion at 0.0 s: frame 0 against frame 1 mean difference 5.00 of 255 PASS | frame 0 mean brightness 143 of 255 (lit)
+7. words on screen: THE LAST SLICE (3 words, 5 or fewer) PASS | narration: none (no voice service) | vocal sounds: ['Pilo: mmm (hummed, synthesized)'] (1, 2 or fewer)
+8. shots 7: lengths [2.7, 2.8, 2.6, 4.3, 2.5, 2.3, 3.3] | shortest 2.3 s | punchline (the pop) at 17.60 s, inside the last 3 s (from 17.50) PASS
+9. frames for the eye: cold_0.00.png cold_0.50.png cold_1.00.png mid.png last_1.png loop_first.png loop_last.png

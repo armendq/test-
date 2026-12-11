@@ -1,0 +1,65 @@
+{
+  "dur": 20.5,
+  "names": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "cuts": [
+    0.0,
+    2.7,
+    5.5,
+    8.1,
+    12.4,
+    14.9,
+    17.2
+  ],
+  "ev": {
+    "titleOut": 2.3,
+    "stop": 2.78,
+    "rulerOut": 3.45,
+    "rulerFlourish": 3.95,
+    "rulerDown": 4.75,
+    "eyeRoll": 4.35,
+    "drum": [
+      4.6,
+      4.75,
+      4.9,
+      5.05,
+      5.2
+    ],
+    "cutStart": 5.9,
+    "cutEnd": 7.0,
+    "apart": 7.3,
+    "lift": 8.25,
+    "walk0": 8.45,
+    "walk1": 10.15,
+    "tug1": 10.65,
+    "tug2": 11.35,
+    "idea": 12.95,
+    "popOwn": 13.55,
+    "slurp0": 15.0,
+    "drag0": 15.2,
+    "drag1": 16.55,
+    "release": 16.85,
+    "land": 17.6,
+    "mmm0": 18.0,
+    "mmm1": 19.0,
+    "pat": 18.6,
+    "twitch": 19.2,
+    "gulp": 19.75,
+    "reach": 19.8
+  },
+  "words": [
+    "THE",
+    "LAST",
+    "SLICE"
+  ],
+  "vocals": [
+    "Pilo: mmm (hummed, synthesized)"
+  ]
+}

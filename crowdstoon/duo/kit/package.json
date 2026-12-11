@@ -1,0 +1,8 @@
+{
+  "name": "crowdstoon-duo-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THE DUO kit: the two characters, their flat, render, sound helpers, mux and checks (crowdstoon/duo/CONCEPT.md).",
+  "dependencies": { "three": "0.170.0" }
+}
