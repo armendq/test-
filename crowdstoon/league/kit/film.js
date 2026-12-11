@@ -100,7 +100,7 @@ for (const ob of Lc.obs) {
     for (let b = 0; b < 6; b++) for (let j = 0; j < 9; j++) { const m = mesh(dropG, dropM, { to: scene, cast: false }); m.visible = false; drops.push({ m, b, k: j / 9, a: ((j * 7) % 9) / 8 - 0.5 }); }
     MUD.push({ z0: ob.z0, z1: ob.z1, drops });
   }
-  if (ob.type === 'bump') { const tx = canvasTex(256, 32, (q, w, h) => { for (let i = 0; i < 8; i++) { q.fillStyle = i % 2 ? '#FFFFFF' : '#F7C948'; q.fillRect(i * 32, 0, 32, h); } }); tx.wrapS = THREE.RepeatWrapping; tx.repeat.set(3, 1);
+  if (ob.type === 'bump') { const hz = ob.p.look === 'hazard', tx = canvasTex(256, 32, (q, w, h) => { for (let i = 0; i < 8; i++) { q.fillStyle = hz ? (i % 2 ? '#22201E' : '#FFC20E') : (i % 2 ? '#FFFFFF' : '#F7C948'); q.fillRect(i * 32, 0, 32, h); } }); tx.wrapS = THREE.RepeatWrapping; tx.repeat.set(hz ? 4 : 3, 1);   // look "hazard" (race 3 on): dark and yellow stripes that read on the cobbles in frame 0; races 0 to 2 keep the old look
     const a = Math.acos((ob.p.r - ob.p.h) / ob.p.r), geo = new THREE.CylinderGeometry(ob.p.r, ob.p.r, Lc.half * 2 + 0.2, 40, 1, true, PI / 2 - a, 2 * a); geo.rotateZ(PI / 2);
     mesh(geo, new THREE.MeshStandardMaterial({ map: tx, roughness: 0.7 }), { p: [0, ob.p.h - ob.p.r, ob.z], to: scene, cast: false }); }
   if (ob.type === 'hedges') for (const b of ob.boxes) { const w = b.x1 - b.x0; rbox(w, 1.15, ob.p.len, soft(T.leaf, { roughness: 0.95 }), { p: [(b.x0 + b.x1) / 2, 0.6, ob.z], to: scene, rad: 0.22 }); const r = rnd(3); for (let i = 0; i < w * 3; i++) rbox(0.3, 0.26, 0.3, soft(i % 2 ? T.leafL : T.leaf), { p: [b.x0 + 0.15 + r() * (w - 0.3), 1.12 + r() * 0.08, ob.z + (r() - 0.5) * (ob.p.len - 0.3)], r: [r(), r(), r()], to: scene, rad: 0.06, cast: false }); }

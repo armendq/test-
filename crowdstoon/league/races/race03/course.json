@@ -1,0 +1,63 @@
+{
+  "series": "THE LEAGUE (Crowdstoon)",
+  "race": 3,
+  "note": "Race 3 course (build of 2026-12-11). Under race 2 no comment existed on YouTube (public page), TikTok or Instagram at the read (YouTube Studio unread: the server browser failed), so no comment was eligible (L9) and Mabel the dog picked the new one: a speed bump in slot 1, the one kit type the course lacked that passed the balance check (a hedge gap failed it). Bump params r 1.6, h 0.2 (some racers stumble, most do not; the default 0.16 high bump changed almost nothing) and the look hazard (dark and yellow stripes: the default pale stripes did not read in frame 0). Race 2's obstacles moved one slot down. film.open running: race 2's running frame 0 repeats by the root TODAY line of 2026-12-11.",
+  "street": {
+    "length": 55,
+    "lanes": 6,
+    "laneWidth": 1.05
+  },
+  "obstacles": [
+    {
+      "slot": 1,
+      "type": "bump",
+      "since": 3,
+      "source": {
+        "kind": "dog"
+      },
+      "params": {
+        "r": 1.6,
+        "h": 0.2,
+        "look": "hazard"
+      }
+    },
+    {
+      "slot": 2,
+      "type": "mud",
+      "since": 2,
+      "source": {
+        "kind": "dog"
+      }
+    },
+    {
+      "slot": 3,
+      "type": "wet",
+      "since": 1,
+      "source": {
+        "kind": "dog"
+      }
+    },
+    {
+      "slot": 4,
+      "type": "crates",
+      "since": 1,
+      "source": {
+        "kind": "dog"
+      }
+    },
+    {
+      "slot": 5,
+      "type": "sheep",
+      "since": 1,
+      "source": {
+        "kind": "dog"
+      }
+    }
+  ],
+  "rules": [],
+  "film": {
+    "open": "running",
+    "at": 0.8,
+    "pre": 0.4
+  }
+}
