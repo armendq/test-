@@ -1,0 +1,114 @@
+[
+ {
+  "i": 1,
+  "text": "In our town, Mr. Crumb tasted every lunch first.",
+  "who": "narrator",
+  "t0": 0.03,
+  "t1": 2.7
+ },
+ {
+  "i": 2,
+  "text": "Then our house gave back a lunchbox. It packed itself.",
+  "who": "narrator",
+  "t0": 2.74,
+  "t1": 5.662
+ },
+ {
+  "i": 3,
+  "text": "Every lunch came with a note. For my boy.",
+  "who": "narrator",
+  "t0": 5.702,
+  "t1": 7.861
+ },
+ {
+  "i": 4,
+  "text": "My brother called dibs. So did Mr. Crumb.",
+  "who": "narrator",
+  "t0": 7.901,
+  "t1": 10.09
+ },
+ {
+  "i": 5,
+  "text": "Mom froze it. It packed hot soup.",
+  "who": "narrator",
+  "t0": 10.13,
+  "t1": 12.201
+ },
+ {
+  "i": 6,
+  "text": "My sister drew it a mustache. Mabel carried it to Dad's shoes.",
+  "who": "narrator",
+  "t0": 12.241,
+  "t1": 15.281
+ },
+ {
+  "i": 7,
+  "text": "It hopped into Dad's bag. Dad moved it to mine.",
+  "who": "narrator",
+  "t0": 15.321,
+  "t1": 17.737
+ },
+ {
+  "i": 8,
+  "text": "Dad packed our lunches. He ate our crusts.",
+  "who": "narrator",
+  "t0": 17.777,
+  "t1": 20.0
+ },
+ {
+  "i": 9,
+  "text": "Monday, Mr. Crumb raised his fork.",
+  "who": "narrator",
+  "t0": 20.04,
+  "t1": 22.127
+ },
+ {
+  "i": 10,
+  "text": "The lunchbox snapped shut, jumped the gate, and landed in Dad's arms.",
+  "who": "narrator",
+  "t0": 22.167,
+  "t1": 25.068
+ },
+ {
+  "i": 11,
+  "text": "It was Dad's, when he was ten. His mom wrote that note.",
+  "who": "narrator",
+  "t0": 25.918,
+  "t1": 28.59
+ },
+ {
+  "i": 12,
+  "text": "Dad packed every lunch. Nobody ever packed his.",
+  "who": "narrator",
+  "t0": 28.63,
+  "t1": 31.17
+ },
+ {
+  "i": 13,
+  "text": "Mr. Crumb lowered his fork. Nobody packed his either.",
+  "who": "narrator",
+  "t0": 31.21,
+  "t1": 33.8
+ },
+ {
+  "i": 14,
+  "text": "That night, we packed both. My sister wrote the notes.",
+  "who": "narrator",
+  "t0": 33.84,
+  "t1": 36.279
+ },
+ {
+  "i": 15,
+  "text": "Someone in your house packs every lunch. Pack theirs.",
+  "who": "narrator",
+  "t0": 36.319,
+  "t1": 38.957
+ },
+ {
+  "i": 16,
+  "text": "They both say For my boy. My brother still calls dibs.",
+  "who": "narrator",
+  "t0": 38.997,
+  "t1": 41.715
+ }
+]

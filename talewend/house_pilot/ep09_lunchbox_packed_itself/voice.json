@@ -1,0 +1,39 @@
+{
+ "tempo": 1.22,
+ "inner": 0.05,
+ "gap": 0.04,
+ "tail": 0.3,
+ "lead": 0.03,
+ "set": {
+  "stability": 0.3,
+  "style": 0.55,
+  "similarity": 0.8
+ },
+ "line": {
+  "9": {
+   "gain": 0.92
+  }
+ },
+ "take": {},
+ "pause": {
+  "10": 0.85
+ },
+ "say": {
+  "1": "[brisk, dry, amused] In our town, Mr. Crumb tasted every lunch first.",
+  "2": "[brisk, a little spooky] Then our house gave back a lunchbox. It packed itself.",
+  "3": "[dry, curious] Every lunch came with a note. For my boy.",
+  "4": "[brisk, dry, amused] My brother called dibs. So did Mr. Crumb.",
+  "5": "[brisk, dry, amused] Mom froze it. It packed hot soup.",
+  "6": "[brisk, dry, amused] My sister drew it a mustache. Mabel carried it to Dad's shoes.",
+  "7": "[brisk, dry, amused] It hopped into Dad's bag. Dad moved it to mine.",
+  "8": "[brisk, dry, deadpan] Dad packed our lunches. He ate our crusts.",
+  "9": "[hushed, tense] Monday, Mr. Crumb raised his fork.",
+  "10": "[quick, surprised, brisk] The lunchbox snapped shut, jumped the gate, and landed in Dad's arms.",
+  "11": "[soft, amazed] It was Dad's, when he was ten. His mom wrote that note.",
+  "12": "[soft, warm, steady, brisk] Dad packed every lunch. Nobody ever packed his.",
+  "13": "[soft, warm, brisk] Mr. Crumb lowered his fork. Nobody packed his either.",
+  "14": "[warm] That night, we packed both. My sister wrote the notes.",
+  "15": "[soft, warm] Someone in your house packs every lunch. Pack theirs.",
+  "16": "[warm, a small smile, brisk] They both say For my boy. My brother still calls dibs."
+ }
+}

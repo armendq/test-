@@ -1,0 +1,6 @@
+file 'keep_0000.mp4'
+file 'fix_0416.mp4'
+file 'keep_0495.mp4'
+file 'fix_0935.mp4'
+file 'keep_0980.mp4'
+file 'fix_1224.mp4'
