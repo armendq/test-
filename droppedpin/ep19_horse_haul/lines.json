@@ -1,0 +1,107 @@
+[
+ {
+  "i": 1,
+  "text": "A Canadian customs agent scolds an American pilot whose bomber crossed the border.",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 4.699
+ },
+ {
+  "i": 2,
+  "text": "Canada is at war. America is neutral, and its pilots may not fly warplanes across.",
+  "who": "narrator",
+  "t0": 5.099,
+  "t1": 10.904
+ },
+ {
+  "i": 3,
+  "text": "A shift in the wind carried his bomber over the line before he landed.",
+  "who": "narrator",
+  "t0": 11.304,
+  "t1": 14.908
+ },
+ {
+  "i": 4,
+  "text": "They argue. The weather takes the blame.",
+  "who": "narrator",
+  "t0": 15.258,
+  "t1": 17.701
+ },
+ {
+  "i": 5,
+  "text": "Every bomber here lands a few yards short of Canada.",
+  "who": "narrator",
+  "t0": 18.101,
+  "t1": 21.116
+ },
+ {
+  "i": 6,
+  "text": "On American soil, the pilot hands ownership to a Canadian agent.",
+  "who": "narrator",
+  "t0": 21.416,
+  "t1": 25.399
+ },
+ {
+  "i": 7,
+  "text": "Then a Canadian farmer hitches his horses to the idling bomber and hauls it across.",
+  "who": "narrator",
+  "t0": 25.749,
+  "t1": 30.501
+ },
+ {
+  "i": 8,
+  "text": "A Canadian pilot climbs in and flies it north.",
+  "who": "narrator",
+  "t0": 30.851,
+  "t1": 33.787
+ },
+ {
+  "i": 9,
+  "text": "The farmer charges three dollars a plane.",
+  "who": "narrator",
+  "t0": 34.087,
+  "t1": 36.34
+ },
+ {
+  "i": 10,
+  "text": "Washington tells reporters no American planes have been flown across the border.",
+  "who": "narrator",
+  "t0": 36.79,
+  "t1": 41.139
+ },
+ {
+  "i": 11,
+  "text": "One had. By accident.",
+  "who": "narrator",
+  "t0": 41.539,
+  "t1": 43.547
+ },
+ {
+  "i": 12,
+  "text": "Months later, the farmer's ledger counts thirty-three planes hauled.",
+  "who": "narrator",
+  "t0": 44.047,
+  "t1": 47.827
+ },
+ {
+  "i": 13,
+  "text": "The ban was on delivery by air, by American pilots.",
+  "who": "narrator",
+  "t0": 48.277,
+  "t1": 51.744
+ },
+ {
+  "i": 14,
+  "text": "The horses delivered on the ground.",
+  "who": "narrator",
+  "t0": 52.044,
+  "t1": 53.998
+ },
+ {
+  "i": 15,
+  "text": "The horses were legal. The wind was not.",
+  "who": "narrator",
+  "t0": 54.398,
+  "t1": 57.219
+ }
+]

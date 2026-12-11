@@ -1,7 +1,7 @@
 """caps.py -> captions.json [{text,t0,t1,hi}] and timing.json {lines:[...], w:{key:time}} from words.json"""
 import json, re
 W = json.load(open('words.json')); L = json.load(open('lines.json'))
-NUM = [(["three", "dollars"], "$3")]
+NUM = [(["three", "dollars"], "$3"), (["thirty-three"], "33")]
 toks = []; i = 0
 while i < len(W):
     for seq, rep in NUM:
@@ -9,7 +9,7 @@ while i < len(W):
             toks.append(dict(w=rep, t0=W[i]['t0'], t1=W[i + len(seq) - 1]['t1'], line=W[i]['line'])); i += len(seq); break
     else:
         toks.append(dict(W[i])); i += 1
-KEY = {'customs', 'scolds', 'pilot', 'flying', 'canada', 'war', 'warplane', 'wind', 'line', 'bomber', 'yards', 'border', 'farmer', 'horses', 'hauls', '3', 'washington', 'flown', 'one', 'accident'}
+KEY = {'customs', 'scolds', 'pilot', 'canada', 'war', 'neutral', 'wind', 'line', 'bomber', 'yards', 'border', 'farmer', 'horses', 'hauls', '3', 'washington', 'flown', 'one', 'accident', 'ownership', 'ledger', '33', 'air', 'ground', 'legal'}
 caps = []; i = 0
 while i < len(toks):
     a = toks[i]; grp = [a]

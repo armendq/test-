@@ -20,11 +20,14 @@ def sweep(f0, f1, d, dec=0, shape=1.0):
     t = tt(d); f = f0 + (f1 - f0) * (t / d) ** shape; s = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.hanning(len(t))
     return s * np.exp(-t * dec) if dec else s
 
+mtof = lambda m: 440.0 * 2 ** ((m - 69) / 12)
+def pad(notes, d, a=0.6, r=0.8): t = tt(d); return sum(np.sin(2 * np.pi * mtof(n) * t) + 0.35 * np.sin(2 * np.pi * mtof(n + 12) * t + 1) + 0.2 * np.sin(2 * np.pi * mtof(n) * 1.004 * t) for n in notes) * env(d, a, r) / len(notes)
+
 # ------------------------------------------------ music: 84 bpm, G major, light pizzicato plucks and a soft pad; dry wit, winter air.
 # The stop: two dry stabs; the stakes: low pad; the gust: a rising whoosh; the wide: light plucks; the haul (hero): walking plucks with hooves;
 # the three dollars: a small clink; the lift-off: the engines swell; Washington: one dry chord; the last line: a sly two-note pluck; the postcard: soft.
 L = TM['lines']; LT = lambda i: L[i - 1]['t0']; LE = lambda i: L[i - 1]['t1']
-C_ = dict(b=LT(2) - 0.12, c=LT(3) - 0.12, d=LT(4) - 0.12, e=LT(5) - 0.12, f=LT(6) - 0.12, g=LT(7) - 0.12, h=LT(8) - 0.25)
+C_ = dict(b=LT(2) - 0.12, c=LT(3) - 0.12, a4=LT(4) - 0.12, d=LT(5) - 0.12, t6=LT(6) - 0.12, e=LT(7) - 0.12, f=LT(8) - 0.12, g=LT(10) - 0.12, o11=LT(11) - 0.12, l12=LT(12) - 0.2, m13=LT(13) - 0.12, h=LT(15) - 0.25)
 beat = 60 / 84; bar = 4 * beat
 G_, D_, Em, C4, Am = (43, 47, 50), (50, 54, 57), (52, 55, 59), (48, 52, 55), (45, 48, 52)
 pat = [0, 2, 1, 2, 0, 2, 1, 2]
@@ -78,18 +81,26 @@ def cut(t, seed, g=0.09): whoosh(t - 0.1, 0.32, 300, 6000, g, seed)
 def crowd(t0, t1, g=0.02, seed=7): d = t1 - t0; add(bnoise(d, 180, 900, seed) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.9 * tt(d)) ** 2) * env(d, 0.3, 0.5), t0, g)
 # ------------------------------------------------ effects
 wind(0.0, DUR, 0.03, 18)
-engine(0.0, C_['e'], 0.06, seed=5); engine(C_['e'], C_['f'], 0.04, seed=6); engine(C_['f'], C_['g'], 0.05, seed=8, swell=0.4); engine(C_['g'], C_['h'], 0.09, seed=9, swell=1.0); engine(C_['h'], DUR, 0.06, seed=10)
+engine(0.0, C_['e'], 0.06, seed=5); engine(C_['e'], C_['f'], 0.04, seed=6); engine(C_['f'], C_['g'], 0.05, seed=8, swell=0.4); engine(C_['g'], C_['o11'], 0.09, seed=9, swell=1.0)
+engine(C_['m13'], C_['h'], 0.04, seed=12); engine(C_['h'], DUR, 0.06, seed=10)
 add(pluck(mtof(43), 0.4, 9, 1.0), 0.02, 0.05)
-cut(C_['b'], 11, 0.035); cut(C_['c'], 12, 0.035)
+for k_, sd in (('b', 11), ('c', 12), ('a4', 19), ('d', 14), ('t6', 20), ('e', 15), ('f', 16), ('g', 17), ('o11', 21), ('l12', 22), ('m13', 23), ('h', 18)): cut(C_[k_], sd, 0.035)
 whoosh(LT(3) + 0.2, 2.2, 400, 5000, 0.06, 13)
-cut(C_['d'], 14, 0.05); crowd(C_['d'], C_['e'] + 0.5, 0.025, 7); pop_(T(4, 'few') - 0.03, 760, 0.035)
-cut(C_['e'], 15, 0.035); creak(C_['e'] + 0.6, 0.05); creak(C_['e'] + 2.4, 0.04)
+whoosh(T(4, 'weather') - 0.7, 1.0, 300, 6000, 0.1, 24); wind(T(4, 'weather') - 0.2, C_['d'], 0.06, 25)
+crowd(C_['d'], C_['t6'] + 0.5, 0.025, 7); pop_(T(5, 'few') - 0.03, 760, 0.035)
+add(bnoise(0.25, 2000, 9000, 26) * env(0.25, 0.02, 0.15), T(6, 'hands') - 0.1, 0.03); pop_(T(6, 'canadian') + 0.1, 700, 0.025)
+creak(C_['e'] + 0.6, 0.05); creak(C_['e'] + 2.4, 0.04)
 hs = C_['e'] + 0.7; i = 0
 while hs < C_['f'] - 0.2: hoof(hs, 0.045 if i % 2 else 0.035); hs += 0.31; i += 1
-cut(C_['f'], 16, 0.035); clink(T(6, 'three') + 0.05, 0.06); pop_(LT(6) + 0.6, 660, 0.02)
-cut(C_['g'], 17, 0.04)
-cut(C_['h'], 18, 0.04); pop_(T(8, 'one') + 0.02, 620, 0.04); pop_(T(8, 'accident') - 0.05, 830, 0.035)
-pc = T(8, 'by') - 0.2; whoosh(pc - 0.05, 0.4, 300, 6000, 0.09, 31); thunk(pc + 0.42, 0.14)
+clink(T(9, 'three') + 0.05, 0.06)
+pop_(T(11, 'one') + 0.02, 620, 0.04); pop_(T(11, 'accident') - 0.05, 830, 0.035)
+ta, tb = LT(12) + 0.3, T(12, 'thirty-three') + 0.25
+for n in range(33): x_ = (n + 0.5) / 33; add(bnoise(0.06, 1500, 7000, 40 + n) * np.exp(-tt(0.06) * 50), ta + (tb - ta) * x_, 0.018)
+pop_(T(13, 'air') - 0.1, 520, 0.04)
+hs = LT(14) - 0.6; i = 0
+while hs < T(14, 'ground') + 0.2: hoof(hs, 0.04 if i % 2 else 0.03); hs += 0.31; i += 1
+pop_(T(14, 'ground') + 0.12, 990, 0.035)
+pc = T(15, 'wind') - 0.15; whoosh(pc - 0.05, 0.4, 300, 6000, 0.09, 31); thunk(pc + 0.42, 0.14)
 LAST = TM['lines'][-1]['t1']; pop_(LAST + 0.05, 880, 0.035)
 bed = buf[:NS]; bed *= np.minimum(1, (DUR - np.arange(NS) / SR) / 0.5)[:, None]; bed /= max(1e-6, np.abs(bed).max()) / 0.8
 sf.write('bed.wav', bed, SR)
