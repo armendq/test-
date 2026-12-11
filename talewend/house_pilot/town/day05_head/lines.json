@@ -1,0 +1,114 @@
+[
+ {
+  "i": 1,
+  "text": "Everything must be carried on heads.",
+  "who": "narrator",
+  "t0": 0.0,
+  "t1": 2.332
+ },
+ {
+  "i": 2,
+  "text": "Mr. Dill, the clerk, carried the town's paperwork.",
+  "who": "narrator",
+  "t0": 2.652,
+  "t1": 6.239
+ },
+ {
+  "i": 3,
+  "text": "In this town, the comments write the laws.",
+  "who": "narrator",
+  "t0": 6.659,
+  "t1": 9.533
+ },
+ {
+  "i": 4,
+  "text": "Today, the mayor picked it.",
+  "who": "narrator",
+  "t0": 10.233,
+  "t1": 12.149
+ },
+ {
+  "i": 5,
+  "text": "The dog has spoken.",
+  "who": "chorus",
+  "t0": 12.599,
+  "t1": 14.239
+ },
+ {
+  "i": 6,
+  "text": "Mr. Dill reached the office door.",
+  "who": "narrator",
+  "t0": 14.639,
+  "t1": 17.122
+ },
+ {
+  "i": 7,
+  "text": "The paperwork did not fit through.",
+  "who": "narrator",
+  "t0": 17.442,
+  "t1": 19.794
+ },
+ {
+  "i": 8,
+  "text": "He works outside now.",
+  "who": "narrator",
+  "t0": 20.294,
+  "t1": 22.016
+ },
+ {
+  "i": 9,
+  "text": "Old Gus made his morning tea.",
+  "who": "narrator",
+  "t0": 22.816,
+  "t1": 25.011
+ },
+ {
+  "i": 10,
+  "text": "So he found a very long straw.",
+  "who": "narrator",
+  "t0": 25.361,
+  "t1": 28.159
+ },
+ {
+  "i": 11,
+  "text": "The kid bought the biggest watermelon in town.",
+  "who": "narrator",
+  "t0": 28.759,
+  "t1": 31.782
+ },
+ {
+  "i": 12,
+  "text": "It would not go on her head.",
+  "who": "narrator",
+  "t0": 32.102,
+  "t1": 34.028
+ },
+ {
+  "i": 13,
+  "text": "So she asked her brother to bend down.",
+  "who": "narrator",
+  "t0": 34.628,
+  "t1": 37.454
+ },
+ {
+  "i": 14,
+  "text": "Nobody said whose head.",
+  "who": "narrator",
+  "t0": 37.904,
+  "t1": 39.933
+ },
+ {
+  "i": 15,
+  "text": "She walked home with empty hands.",
+  "who": "narrator",
+  "t0": 41.483,
+  "t1": 43.959
+ },
+ {
+  "i": 16,
+  "text": "Law 6 is yours.",
+  "who": "narrator",
+  "t0": 44.459,
+  "t1": 46.254
+ }
+]

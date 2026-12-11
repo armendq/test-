@@ -1,0 +1,21 @@
+1. length 47.80 s (40 to 50, Y17) PASS | 1080x1920 | 30/1 fps | 1434 frames | audio present | 24.8 MB (under 60) | sha256 40bb0c65c1517f5cf75a43312db7b0bf26a99d0161b7556f8b63ee4599428c5a
+2. loudness -15.19 LUFS integrated (-15) | true peak -2.73 dBTP (under -1.5)
+3. words 97 (95 to 125) PASS | narrator speaking rate 2.91 words a second over 31.93 s of speaking (each voice block from its first to its last word, Whisper word times; sentence pauses inside a block counted, pauses between blocks and the beat not) (2.5 to 2.9) FAIL | words over the whole film 2.03 (reported) | voice tempo 1.03 (1.00 to 1.05) PASS | direction [dry, serious news anchor, calm, unhurried]
+3. narrator rate from Whisper word times on each voice block alone (first word start to last word end): 2.52 words a second over 36.92 s (2.5 to 2.9) PASS | per block [np.float64(2.61), np.float64(2.21), np.float64(2.8), np.float64(2.45), np.float64(2.34), np.float64(2.5), np.float64(2.13), np.float64(2.63), np.float64(2.5), np.float64(2.68), np.float64(3.54), np.float64(2.78), np.float64(1.92), np.float64(2.38), np.float64(2.3)] | from the voice's sound onset to offset 2.75 | the full-file Whisper figure above starts some blocks late (a first word after a long pause), so it runs high
+4. first sound of the voice at 0.012 s (inside 0.15) PASS | speech gaps over 0.6 s (start, length): [(np.float64(6.0), np.float64(0.67)), (np.float64(9.44), np.float64(0.81)), (np.float64(11.98), np.float64(0.63)), (np.float64(19.53), np.float64(0.8)), (np.float64(21.82), np.float64(1.01)), (np.float64(24.72), np.float64(0.65)), (np.float64(28.04), np.float64(0.72)), (np.float64(33.89), np.float64(0.76)), (np.float64(39.81), np.float64(1.71))] | allowed: the beat after the line of the day (1.5 s or more)
+4. the line of the day ends 39.93 s, the voice returns 41.48 s: silence 1.55 s by the script times, measured [(np.float64(39.81), np.float64(1.71))] (1.5 s) PASS
+4. pauses between voice blocks by the line times: [0.32, 0.42, 0.7, 0.45, 0.4, 0.32, 0.5, 0.8, 0.35, 0.6, 0.32, 0.6, 0.45, 1.55, 0.5] | sentence pauses inside blocks set to 0.32 s (0.3 to 0.5)
+5. pictures: 13 shots (8 to 13) PASS | mean 3.68 s (3.5 to 5) PASS | longest ('S03', 5.96) | shortest ('S01', 2.0) | under 2.0 s: none PASS
+5. cuts seen by scene detection: 13 | list cuts the detector did not see: []
+6. black frames (d=0.1, pix_th=0.06): 0
+6. black frames (d=0.1, pix_th=0.10): 0
+6. frozen frames (default): 0
+6. frozen frames (-60 dB over 0.5 s): 0
+6. frozen frames (-50 dB over 0.4 s): 0
+7. caption words 97 against script 97: all equal | 52 captions of 1 to 2 words, shortest on screen 0.60 s (0.6) PASS | shown as the one large line instead of captions: Nobody said whose head (4 words, 6 or fewer)
+8. Whisper small.en on the final file: heard 97 words, script 97 | differences: 0
+8. first word 'everything' starts at 0.00 s | the law line ('Everything must be carried on heads.') ends at 2.04 s (by 4.0) PASS | chorus heard: the dog has spoken at 12.62 s
+9. the two knocks: 9.65 s -13.7 dB and 9.95 s -12.7 dB | just before them -30.2 dB | between them -43.4 dB
+10. loop: the last frame against frame 0: mean difference 5.53 of 255 | pixels differing by more than 40: 4.35 %
+11. law book: LAW 5 'Everything must be carried on heads.' source dog credit 'by Mabel (the dog)' | bulletin line carries the law: True | POST.md carries the sign: True | chorus says the comments: False | 'dog has spoken' in the script: True | source 'dog'   | 'comments have spoken' in the script: False | laws in force: 5
+12. one law per film (Y17): earlier-law words in the narration: none PASS | 'Law 6 is yours.' in the script: True | laws on the pole: today's only (buildTown([LAW]) in film.js: True)
