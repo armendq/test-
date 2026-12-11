@@ -1,0 +1,65 @@
+[
+ {
+  "i": 1,
+  "text": "What happens if you blink while watching this?",
+  "who": "narrator",
+  "t0": 0.12,
+  "t1": 2.47
+ },
+ {
+  "i": 2,
+  "text": "Hugo blinks every few seconds, but the screen never goes dark.",
+  "who": "narrator",
+  "t0": 2.65,
+  "t1": 6.445
+ },
+ {
+  "i": 3,
+  "text": "Scientists lit the eye from inside, through the roof of the mouth.",
+  "who": "narrator",
+  "t0": 6.705,
+  "t1": 10.501
+ },
+ {
+  "i": 4,
+  "text": "The eyelid couldn't block it.",
+  "who": "narrator",
+  "t0": 10.701,
+  "t1": 12.39
+ },
+ {
+  "i": 5,
+  "text": "Blinks still quieted the brain areas that notice change.",
+  "who": "narrator",
+  "t0": 12.65,
+  "t1": 15.875
+ },
+ {
+  "i": 6,
+  "text": "That may be why you never see the dark.",
+  "who": "narrator",
+  "t0": 16.095,
+  "t1": 18.296
+ },
+ {
+  "i": 7,
+  "text": "In Japan, researchers tracked blinks while people watched the same silent comedy.",
+  "who": "narrator",
+  "t0": 18.636,
+  "t1": 23.422
+ },
+ {
+  "i": 8,
+  "text": "Their blinks tended to land together, when the action paused.",
+  "who": "narrator",
+  "t0": 23.642,
+  "t1": 26.729
+ },
+ {
+  "i": 9,
+  "text": "You decide when to blink. Less than you think.",
+  "who": "narrator",
+  "t0": 27.069,
+  "t1": 29.83
+ }
+]

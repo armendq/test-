@@ -1,0 +1,16 @@
+What happens if you blink while watching this?
+Hugo blinks every few seconds, and the screen never goes dark for him.
+
+Dramatized: Hugo, his sofa and TV, the lab and the six viewers are invented.
+
+What's real
+- D. Bristow, J.-D. Haynes, R. Sylvester, C. D. Frith, G. Rees (University College London), "Blinking suppresses the neural response to unchanging retinal stimulation", Current Biology 15(14), 2005: volunteers wore light-proof goggles while a light-emitting fibre in the mouth lit the retina through the roof of the mouth, so the eyelid could not block the light. In the brain scanner, blinking still suppressed activity in visual cortex and in parietal and prefrontal areas linked to noticing change. The authors suggest this may explain why blinks usually go unnoticed.
+- T. Nakano, Y. Yamamoto, K. Kitajo, T. Takahashi, S. Kitazawa (University of Tokyo, Juntendo University and RIKEN, Japan), "Synchronization of spontaneous eyeblinks while viewing video stories", Proceedings of the Royal Society B 276, 2009: 14 adults in the analysis each watched the same silent comedy clip of about 3.5 minutes. They blinked about 16.6 times a minute, and their blinks tended to line up across viewers at implicit breakpoints, such as when the main character was off screen or an action ended. A landscape video without a story, and an audio story without pictures, gave no such synchrony. It is a statistical tendency, not everyone at once.
+
+What's made up: Hugo, his face, his sofa, the TV, the lab, the five other viewers, the cartoon on the screens, the see-through head, the light path, the brain glow and the blink timeline (schematic). All animation, not to scale.
+
+Sources: Current Biology 15(14) 1296-1300 (2005), doi:10.1016/j.cub.2005.06.025; Proceedings of the Royal Society B 276(1673) 3635-3644 (2009), doi:10.1098/rspb.2009.0828.
+
+You decide when to blink. Less than you think.
+
+#whathappensif #blinking #neuroscience
