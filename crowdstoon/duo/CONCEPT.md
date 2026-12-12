@@ -48,3 +48,4 @@ STANDING RULES: faceless, no real people, no known characters, no gore, no child
 | Ep | Date | Gag | Winner | Running prop |
 |---|---|---|---|---|
 | 1 | 2026-12-11 16:00 | THE LAST SLICE: Tam measures and cuts it exactly in half; a cheese string joins the halves; Pilo slurps it and reels Tam's half into his mouth | Pilo | the ruler (measures the cut) |
+| 2 | 2026-12-12 19:00 | THE LAST COOKIE (engine: race or grab): Tam's ruler lies under the cookie like a seesaw; Pilo dives for it eyes shut; one finger on the raised end flips it into Tam's mouth as Pilo bites the empty plate | Tam | the ruler (the seesaw) |

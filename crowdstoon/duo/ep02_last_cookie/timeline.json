@@ -1,0 +1,67 @@
+{
+  "dur": 18.0,
+  "names": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+  ],
+  "cuts": [
+    0.0,
+    2.4,
+    4.8,
+    7.0,
+    9.6,
+    12.2,
+    14.8
+  ],
+  "ev": {
+    "titleOut": 2.0,
+    "glint": 3.2,
+    "fingerStep": [
+      0.35,
+      0.8,
+      1.25,
+      1.7,
+      2.15,
+      2.9,
+      3.35,
+      3.8,
+      4.25
+    ],
+    "narrow": 5.0,
+    "sweat": 5.3,
+    "crouch": 5.5,
+    "wiggle0": 6.0,
+    "wiggle1": 6.75,
+    "launch": 7.0,
+    "press0": 7.72,
+    "press1": 7.8,
+    "release": 8.25,
+    "settle": 8.4,
+    "slow0": 8.6,
+    "apex": 9.4,
+    "drift0": 12.0,
+    "snap0": 14.9,
+    "land": 15.2,
+    "crunch": 15.45,
+    "lift": 16.45,
+    "mmm0": 16.0,
+    "mmm1": 16.85,
+    "reset0": 17.15,
+    "reset1": 17.75,
+    "lift0": 15.38,
+    "bite": 15.78
+  },
+  "words": [
+    "THE",
+    "LAST",
+    "COOKIE"
+  ],
+  "vocals": [
+    "Tam: mmm (hummed, synthesized)"
+  ]
+}
